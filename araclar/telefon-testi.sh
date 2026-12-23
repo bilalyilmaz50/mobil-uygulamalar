@@ -8,7 +8,7 @@ for u in gunluk-hesap:gunlukhesap myk-deneme:ustasinav; do
   adb logcat -c
   adb install -r "$f" > sonuc/$d-kurulum.txt 2>&1 || hata=1
   adb shell am start -W -n $p/${p%.deneme}.MainActivity > sonuc/$d-acilis.txt 2>&1
-  sleep 25
+  sleep 45
   adb shell pidof $p >> sonuc/$d-acilis.txt || { echo "UYGULAMA KAPANDI" >> sonuc/$d-acilis.txt; hata=1; }
   adb exec-out screencap -p > sonuc/$d.png
   adb logcat -d | grep -E "FATAL|AndroidRuntime|Capacitor|Ads *:|INSTALL_" | tail -80 > sonuc/$d-log.txt

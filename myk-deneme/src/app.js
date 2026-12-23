@@ -1,3 +1,4 @@
+import './eski.js';
 import { App } from '@capacitor/app';
 import gomulu from '../../veri/sorular.json' with { type: 'json' };
 import { yukle, yenile, KOK, esc } from './veri.js';

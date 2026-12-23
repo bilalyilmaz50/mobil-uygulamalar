@@ -9,7 +9,7 @@ h1,h2{line-height:1.1;margin:0;font-weight:700}h1{font-size:34px}h2{font-size:24
 .tepe{background:var(--mavi);color:#fff;padding:calc(var(--safe-area-inset-top,env(safe-area-inset-top,0px)) + 18px) 0 22px}
 .meslek{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
 .meslek button{background:none;border:0;color:#fff;padding:6px 2px;border-radius:14px;font-size:16px;line-height:1.15;display:flex;flex-direction:column;align-items:center;gap:8px}
-.levha{width:min(84px,24vw);aspect-ratio:1;border-radius:50%;background:var(--mavi2);display:grid;place-items:center;border:4px solid transparent}
+.levha{width:21vw;height:21vw;max-width:84px;max-height:84px;border-radius:50%;background:var(--mavi2);display:grid;place-items:center;border:4px solid transparent}
 .levha svg{width:62%;fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .meslek [aria-pressed=true]{font-weight:700}[aria-pressed=true] .levha{background:#fff;border-color:#ffb700}[aria-pressed=true] .levha svg{stroke:var(--mavi)}
 .btn{display:grid;place-items:center;background:var(--mavi);color:#fff;border:2px solid var(--mavi);border-radius:14px;min-height:54px;padding:6px 20px;font-weight:700;font-size:19px;width:100%;text-decoration:none;text-align:center}

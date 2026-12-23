@@ -1,3 +1,4 @@
+import './eski.js';
 import { App } from '@capacitor/app';
 import * as H from './hesap.js';
 import { yukle, yenile, KOK, esc } from './veri.js';
