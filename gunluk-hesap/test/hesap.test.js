@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as h from '../src/hesap.js';
+import sabit from './sabit-veri.json' with { type: 'json' };
+h.veriKur(sabit); // testler canlı veriden bağımsızdır; bu dosya güncellenmez
 const yakin = (a, b, t = .02) => assert.ok(Math.abs(a - b) <= t, `${a} != ${b}`);
 
 test('asgari ücret 2026 her ay net 28.075,50', () => {

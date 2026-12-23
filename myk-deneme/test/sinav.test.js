@@ -24,5 +24,5 @@ test('puan ve yanlış listesi', () => {
   const k = { cozulen: {}, yanlis: [] }; S.isle(k, q[0], false); S.isle(k, q[0], false); assert.deepEqual(k.yanlis, [q[0].id]); S.isle(k, q[0], true); assert.deepEqual(k.yanlis, []);
 });
 test('şık yeri tahmin ettirmez', () => {
-  const n = [0, 0, 0, 0]; for (let i = 0; i < 8000; i++) n[S.hazirla(v.sorular[i % 304]).dogru]++; assert.ok(n.every(x => x > 1800 && x < 2200), String(n));
+  const n = [0, 0, 0, 0]; for (let i = 0; i < 8000; i++) n[S.hazirla(v.sorular[i % v.sorular.length]).dogru]++; assert.ok(n.every(x => x > 1800 && x < 2200), String(n));
 });
