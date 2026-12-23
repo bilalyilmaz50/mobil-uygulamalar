@@ -1,0 +1,36 @@
+:root{--bg:#fff;--ink:#0a1c33;--soluk:#4c5d73;--mavi:#0057b8;--mavi2:#003e85;--alan:#e5eefa;--cizgi:#b4c7e0;--yesil:#00713d;--yesilbg:#dcf3e6;--kirmizi:#b5121b;--kirmizibg:#fde4e4;--baglanti:#0057b8;--reklam:0px;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#071425;--ink:#eaf2fc;--soluk:#a4b8d0;--alan:#12294a;--cizgi:#35537c;--yesil:#5fd99a;--yesilbg:#0d3a26;--kirmizi:#ff9a9a;--kirmizibg:#4a1519;--baglanti:#8fc1ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#071425;--ink:#eaf2fc;--soluk:#a4b8d0;--alan:#12294a;--cizgi:#35537c;--yesil:#5fd99a;--yesilbg:#0d3a26;--kirmizi:#ff9a9a;--kirmizibg:#4a1519;--baglanti:#8fc1ff;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.4 "Barlow Semi Condensed",system-ui,sans-serif;padding-bottom:calc(var(--reklam) + var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px)));-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #ffb700;outline-offset:2px}a{color:var(--baglanti)}
+h1,h2{line-height:1.1;margin:0;font-weight:700}h1{font-size:34px}h2{font-size:24px}p{margin:8px 0}
+.ic{max-width:600px;margin:auto;padding:0 16px}
+.tepe{background:var(--mavi);color:#fff;padding:calc(var(--safe-area-inset-top,env(safe-area-inset-top,0px)) + 18px) 0 22px}
+.meslek{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.meslek button{background:none;border:0;color:#fff;padding:6px 2px;border-radius:14px;font-size:16px;line-height:1.15;display:flex;flex-direction:column;align-items:center;gap:8px}
+.levha{width:min(84px,24vw);aspect-ratio:1;border-radius:50%;background:var(--mavi2);display:grid;place-items:center;border:4px solid transparent}
+.levha svg{width:62%;fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.meslek [aria-pressed=true]{font-weight:700}[aria-pressed=true] .levha{background:#fff;border-color:#ffb700}[aria-pressed=true] .levha svg{stroke:var(--mavi)}
+.btn{display:grid;place-items:center;background:var(--mavi);color:#fff;border:2px solid var(--mavi);border-radius:14px;min-height:54px;padding:6px 20px;font-weight:700;font-size:19px;width:100%;text-decoration:none;text-align:center}
+.cizgi{background:none;color:var(--ink);border-color:var(--cizgi)}.sari{background:#ffb700;border-color:#ffb700;color:#0a1c33}
+.tepe .btn{margin-top:18px}.kucuk{font-size:16px;color:var(--soluk)}.tepe .kucuk{color:#dbe9fb;margin:8px 0 0}
+section{margin:24px 0}section h2{margin-bottom:8px}
+.liste{list-style:none;margin:0;padding:0}.liste button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--cizgi);min-height:60px;padding:8px 0;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.liste i{font-style:normal;color:var(--soluk);font-size:16px}.liste u{grid-column:1/-1;height:6px;border-radius:3px;background:var(--alan);text-decoration:none;overflow:hidden}.liste u::before{content:"";display:block;height:100%;width:var(--y);background:var(--mavi)}
+.kart{background:var(--alan);border-radius:16px;padding:18px}.kart .btn{margin-top:12px}
+.cubuk{position:sticky;top:0;background:var(--mavi);color:#fff;padding:calc(var(--safe-area-inset-top,env(safe-area-inset-top,0px)) + 6px) 0 8px;z-index:2}
+.cubuk .ic{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}.cubuk button{background:none;border:0;min-height:44px;padding:0 8px 0 0;text-decoration:underline;text-underline-offset:3px}
+.ilerle{height:6px;background:var(--mavi2)}.ilerle::before{content:"";display:block;height:100%;width:var(--y);background:#ffb700}
+.soru{font-size:24px;line-height:1.25;font-weight:700;margin:22px 0 18px}
+.sik{display:grid;gap:10px}.sik button{display:flex;gap:12px;align-items:center;text-align:left;width:100%;min-height:60px;padding:10px 14px;background:var(--alan);border:2px solid transparent;border-radius:14px}
+.sik b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--bg);display:grid;place-items:center}
+.sik .sec{border-color:var(--baglanti)}.sik .sec b{background:var(--mavi);color:#fff}
+.sik .d{background:var(--yesilbg);border-color:var(--yesil)}.sik .y{background:var(--kirmizibg);border-color:var(--kirmizi)}.sik span{flex:1}.sik em{font-style:normal;font-weight:700;margin-left:auto}.d em{color:var(--yesil)}.y em{color:var(--kirmizi)}
+.acik{border-radius:14px;padding:14px 16px;background:var(--alan);margin:14px 0}.alt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 24px}.alt.tek{grid-template-columns:1fr}
+.sonuc{background:var(--sr);color:#fff;padding:calc(var(--safe-area-inset-top,env(safe-area-inset-top,0px)) + 28px) 0 26px;text-align:center}.sonuc strong{display:block;font-size:92px;line-height:1;letter-spacing:-.03em}
+.ince{border-bottom:1px solid var(--cizgi);padding:14px 0}.ince p{margin:4px 0}.ince .dy{color:var(--yesil);font-weight:700}.ince .yy{color:var(--kirmizi)}
+footer{border-top:1px solid var(--cizgi);padding:18px 0 28px;font-size:16px;color:var(--soluk)}footer button{background:none;border:0;padding:0;min-height:44px;color:var(--baglanti);text-decoration:underline}
+dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);max-width:440px;width:calc(100% - 32px);padding:22px}dialog::backdrop{background:#0009}.dug{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.reklam-ornek{position:fixed;inset:auto 0 0;height:56px;display:grid;place-items:center;background:#d8d8d8;color:#333;font-size:15px;z-index:3}
+.reklam-tam{min-height:60vh;text-align:center;background:#d8d8d8;color:#222}.reklam-tam p{margin:20vh 0 24px}

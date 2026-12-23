@@ -1,0 +1,40 @@
+# Play Store metinleri
+
+## Günlük Hesap
+**Ad (30):** Günlük Hesap: Maaş, Kıdem, KDV
+**Kısa açıklama (80):** Brütten nete maaş, kıdem ve ihbar, KDV, kredi taksiti. Hızlı ve ücretsiz.
+**Kategori:** Finans  **Hedef kitle:** 18+
+
+Maaşınızın neti ne kadar? İşten ayrılırsanız kıdeminiz ne tutar? Kredinin aylık taksiti kaç lira? Tutarı yazın, sonuç anında çıksın.
+
+- Maaş: brütten nete ve netten brüte. 12 ayın net maaşı, vergi dilimi ve işverene maliyeti.
+- Kıdem ve ihbar: giriş ve çıkış tarihine göre, dönem tavanıyla.
+- KDV: %1, %10 ve %20 için ekleme ve ayırma.
+- Kredi: ihtiyaç, taşıt, konut ve ticari kredi; KKDF ve BSMV ayrı, tam ödeme planı.
+
+Rakamlar internet varken güncellenir. İnternet yokken son rakamlarla çalışır. Kayıt gerekmez, yazdığınız tutarlar telefonunuzdan çıkmaz.
+
+Bu uygulama bir kamu kurumuna ait değildir. Sonuçlar bilgi amaçlıdır; resmî bordro, hukuki görüş veya kredi teklifi yerine geçmez. Kaynaklar: Resmî Gazete (resmigazete.gov.tr), Gelir İdaresi Başkanlığı (gib.gov.tr), Çalışma ve Sosyal Güvenlik Bakanlığı (csgb.gov.tr), Hazine ve Maliye Bakanlığı (hmb.gov.tr).
+
+## Usta Sınav
+**Ad (30):** Usta Sınav: MYK'ya Hazırlık
+**Kısa açıklama (80):** Kaynakçı, iskeleci ve kalıpçılar için deneme sınavı ve konu testleri.
+**Kategori:** Eğitim  **Hedef kitle:** 18+
+
+Mesleki yeterlilik sınavına mı gireceksiniz? Mesleğinizi seçin, denemeyi çözün, eksiğinizi görün.
+
+- Üç meslek: çelik kaynakçısı, iskele kurulum elemanı, ahşap kalıpçı.
+- 300'den fazla özgün soru, her birinde kısa açıklama.
+- Süreli deneme: 20 soru, 30 dakika.
+- Konu testleri: kişisel koruyucular, yangın, uyarı işaretleri ve mesleğinizin konuları.
+- Yanlışlarım: yanlış yaptığınız soruları doğru cevaplayana kadar tekrar edin.
+
+Sorular internet varken güncellenir, internet yokken de çalışır. Üyelik yoktur.
+
+Bu uygulama Mesleki Yeterlilik Kurumuna veya başka bir kamu kurumuna ait değildir. Sorular özgündür, resmî sınav sorusu değildir ve sınavı geçme garantisi vermez. Bazı mesleklerde teorik sınav sözlü yapılabilir. Kaynaklar: myk.gov.tr, mevzuat.gov.tr, csgb.gov.tr.
+
+## Play Console formları (iki uygulama için)
+- Reklam içerir: Evet. Reklam kimliği (AD_ID) kullanır: Evet, reklam amacıyla.
+- Veri güvenliği: Google Mobile Ads SDK'nın topladıkları beyan edilir (yaklaşık konum/IP, cihaz kimliği, uygulama etkileşimi, tanılama). Güncel listeyi Google'ın AdMob veri açıklaması sayfasından işaretleyin.
+- Günlük Hesap için "Finansal özellikler" formunda kredi veya ödeme hizmeti sunmadığını, yalnız hesaplama yaptığını belirtin.
+- Kamu kurumu uygulaması: Hayır.

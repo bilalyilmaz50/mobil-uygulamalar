@@ -1,0 +1,49 @@
+name: Android
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['gunluk-hesap/**', 'myk-deneme/**', '.github/workflows/android.yml']
+permissions: { contents: read }
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { uygulama: [gunluk-hesap, myk-deneme] }
+    defaults: { run: { working-directory: '${{ matrix.uygulama }}' } }
+    env:
+      SURUM_KODU: ${{ github.run_number }}
+      IMZA_B64: ${{ secrets.IMZA_B64 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci
+      - run: npm test
+      - run: npm run sync
+      - name: Deneme APK
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.uygulama }}-deneme-apk
+          path: ${{ matrix.uygulama }}/android/app/build/outputs/apk/debug/*.apk
+      - name: Mağaza paketi (AAB)
+        if: env.IMZA_B64 != ''
+        env:
+          IMZA_SIFRE: ${{ secrets.IMZA_SIFRE }}
+          IMZA_AD: ${{ secrets.IMZA_AD }}
+          IMZA_DOSYASI: ${{ runner.temp }}/imza.jks
+        run: |
+          echo "$IMZA_B64" | base64 -d > "$IMZA_DOSYASI"
+          if grep -q 'TEST = true' src/reklam-ayar.js || grep -q '3940256099942544' src/reklam-ayar.js android/app/src/main/res/values/strings.xml; then
+            echo "::warning::Bu paket TEST reklam kimlikleri içeriyor. Kapalı test için uygundur, üretime yüklemeyin."
+          fi
+          cd android && ./gradlew bundleRelease --no-daemon
+      - uses: actions/upload-artifact@v4
+        if: env.IMZA_B64 != ''
+        with:
+          name: ${{ matrix.uygulama }}-magaza-aab
+          path: ${{ matrix.uygulama }}/android/app/build/outputs/bundle/release/*.aab

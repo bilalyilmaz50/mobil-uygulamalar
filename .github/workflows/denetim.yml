@@ -1,0 +1,14 @@
+name: Denetim
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: node araclar/denetle.mjs HEAD~1
+      - run: cd gunluk-hesap && node --test
+      - run: cd myk-deneme && node --test

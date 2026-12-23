@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Günlük Hesap</title>
+<meta name="claude:search" content="Türkçe hesaplama uygulaması: brütten nete ve netten brüte maaş, kıdem ve ihbar tazminatı, KDV ve kredi taksiti. Sonuçlar bordro fişi görünümünde anında çıkar.">
+<style>/*STIL*/</style></head><body>
+<header><div class="ust"><h1>Günlük Hesap</h1><button id="hakkinda" class="yazi">Hakkında</button></div>
+<nav role="tablist" aria-label="Hesap türü">
+<button role="tab" data-t="maas">Maaş</button><button role="tab" data-t="kidem">Kıdem</button><button role="tab" data-t="kdv">KDV</button><button role="tab" data-t="kredi">Kredi</button></nav></header>
+<main>
+<section id="maas" hidden><div class="form">
+ <div class="sec" role="radiogroup" aria-label="Hesap yönü"><label><input type="radio" name="yon" value="b" checked><span>Brütten nete</span></label><label><input type="radio" name="yon" value="n"><span>Netten brüte</span></label></div>
+ <label class="alan"><span id="maasEt">Aylık brüt maaş</span><span class="kutu"><input id="maasTutar" inputmode="decimal" autocomplete="off" value="60.000"><i>TL</i></span></label>
+ <div class="sec" role="radiogroup" aria-label="Yıl" id="yillar"></div>
+</div><div class="sonuc" aria-live="polite"></div></section>
+<section id="kidem" hidden><div class="form">
+ <div class="iki"><label class="alan"><span>İşe giriş</span><span class="kutu"><input type="date" id="kGiris" value="2021-03-01"></span></label>
+ <label class="alan"><span>İşten çıkış</span><span class="kutu"><input type="date" id="kCikis" value="2026-12-31"></span></label></div>
+ <label class="alan"><span>Son aylık brüt maaş</span><span class="kutu"><input id="kBrut" inputmode="decimal" autocomplete="off" value="60.000"><i>TL</i></span></label>
+ <div class="iki"><label class="alan"><span>Aylık yan haklar <small>yemek, yol</small></span><span class="kutu"><input id="kYan" inputmode="decimal" autocomplete="off" placeholder="0"><i>TL</i></span></label>
+ <label class="alan"><span>Yıllık ek ödeme <small>ikramiye, prim</small></span><span class="kutu"><input id="kEk" inputmode="decimal" autocomplete="off" placeholder="0"><i>TL</i></span></label></div>
+ <label class="alan"><span>İhbar için gelir vergisi dilimi</span><span class="kutu"><select id="kVergi"><option value=".15">%15</option><option value=".2">%20</option><option value=".27">%27</option><option value=".35">%35</option><option value=".4">%40</option></select></span></label>
+</div><div class="sonuc" aria-live="polite"></div></section>
+<section id="kdv" hidden><div class="form">
+ <div class="sec" role="radiogroup" aria-label="KDV yönü"><label><input type="radio" name="kdvYon" value="h" checked><span>KDV ekle</span></label><label><input type="radio" name="kdvYon" value="d"><span>KDV ayır</span></label></div>
+ <label class="alan"><span id="kdvEt">KDV hariç tutar</span><span class="kutu"><input id="kdvTutar" inputmode="decimal" autocomplete="off" value="1.000"><i>TL</i></span></label>
+ <div class="sec" role="radiogroup" aria-label="KDV oranı" id="kdvOran"></div>
+</div><div class="sonuc" aria-live="polite"></div></section>
+<section id="kredi" hidden><div class="form">
+ <div class="sec" role="radiogroup" aria-label="Kredi türü" id="krTur"></div>
+ <label class="alan"><span>Kredi tutarı</span><span class="kutu"><input id="krTutar" inputmode="decimal" autocomplete="off" value="100.000"><i>TL</i></span></label>
+ <div class="iki"><label class="alan"><span>Aylık faiz</span><span class="kutu"><input id="krFaiz" inputmode="decimal" autocomplete="off" value="3,50"><i>%</i></span></label>
+ <label class="alan"><span>Vade</span><span class="kutu"><input id="krVade" inputmode="numeric" autocomplete="off" value="24"><i>ay</i></span></label></div>
+</div><div class="sonuc" aria-live="polite"></div></section>
+</main>
+<dialog id="hk"><h2>Hakkında</h2>
+<p>Sonuçlar bilgi amaçlıdır; bordro, hukuk veya kredi teklifi yerine geçmez. Kesin tutar için muhasebecinize, avukatınıza veya bankanıza danışın.</p>
+<p>Uygulama herhangi bir kamu kurumuna bağlı değildir.</p>
+<p><b>Kaynaklar:</b> 332 seri no.lu Gelir Vergisi Genel Tebliği, 4857 ve 1475 sayılı İş Kanunları, Hazine ve Maliye Bakanlığı mali haklar genelgeleri, Çalışma ve Sosyal Güvenlik Bakanlığı asgari ücret duyuruları.</p>
+<p>Rakamlar internet varken kendiliğinden güncellenir. <b>Son veri: <span id="veriTarih"></span></b></p>
+<p>Girdiğiniz tutarlar telefonunuzda kalır, hiçbir yere gönderilmez. Reklamlar Google AdMob ile gösterilir.</p>
+<p class="dug"><button class="btn cizgi" id="reklamTercih" hidden>Reklam tercihleri</button><button class="btn" id="hkKapat">Tamam</button></p></dialog>
+<script>/*KOD*/</script></body></html>

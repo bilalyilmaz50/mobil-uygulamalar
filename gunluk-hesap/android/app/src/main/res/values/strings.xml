@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Günlük Hesap</string>
+    <string name="title_activity_main">Günlük Hesap</string>
+    <string name="package_name">com.linkosgb.gunlukhesap</string>
+    <string name="custom_url_scheme">com.linkosgb.gunlukhesap</string>
+    <!-- Google TEST kimliği. Yayından önce kendi AdMob uygulama kimliğinizle değiştirin. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+</resources>

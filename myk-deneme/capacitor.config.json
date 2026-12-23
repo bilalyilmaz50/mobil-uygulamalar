@@ -1,0 +1,7 @@
+{
+  "appId": "com.linkosgb.ustasinav",
+  "appName": "Usta Sınav",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0057b8" },
+  "plugins": { "SystemBars": { "style": "DARK" } }
+}

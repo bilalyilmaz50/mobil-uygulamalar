@@ -1,0 +1,7 @@
+{
+  "appId": "com.linkosgb.gunlukhesap",
+  "appName": "Günlük Hesap",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0b4f3c" },
+  "plugins": { "SystemBars": { "style": "DARK" } }
+}
