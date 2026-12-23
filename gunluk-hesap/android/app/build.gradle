@@ -23,6 +23,13 @@ android {
         }
     }
     signingConfigs {
+        // Yalnız deneme sürümü: her derleme aynı anahtarla imzalansın ki yenisi eskisinin üstüne kurulabilsin.
+        debug {
+            storeFile rootProject.file("../../araclar/deneme.keystore")
+            storePassword "android"
+            keyAlias "androiddebugkey"
+            keyPassword "android"
+        }
         release {
             if (System.getenv("IMZA_DOSYASI")) {
                 storeFile file(System.getenv("IMZA_DOSYASI"))
@@ -33,6 +40,9 @@ android {
         }
     }
     buildTypes {
+        debug {
+            applicationIdSuffix ".deneme" // mağaza sürümüyle çakışmaz
+        }
         release {
             if (System.getenv("IMZA_DOSYASI")) signingConfig signingConfigs.release
             minifyEnabled true
