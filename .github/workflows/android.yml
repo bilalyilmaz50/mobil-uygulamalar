@@ -30,7 +30,11 @@ jobs:
           name: ${{ matrix.uygulama }}-deneme-apk
           path: ${{ matrix.uygulama }}/android/app/build/outputs/apk/debug/*.apk
       - name: Mağaza paketi (imzasız AAB)
-        run: cd android && ./gradlew bundleRelease --no-daemon
+        env: { YAYIN: '1' }
+        run: |
+          npm run sync
+          grep -q 'ca-app-pub-3818496549830386' www/index.html
+          cd android && ./gradlew bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.uygulama }}-magaza-aab

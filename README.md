@@ -3,14 +3,14 @@
 - `gunluk-hesap/` Günlük Hesap: maaş, kıdem ve ihbar, KDV, kredi (com.linkosgb.gunlukhesap)
 - `myk-deneme/` Usta Sınav: MYK deneme sınavı (com.linkosgb.ustasinav)
 - `veri/` uygulamaların internetten aldığı güncel rakamlar ve sorular. Kurallar: `GUNCELLEME.md`
-- `magaza/` Play Store metinleri ve görseller, `gizlilik/` gizlilik politikası
+- `magaza/` Play Store metinleri ve görseller, `docs/` gizlilik politikası
 
 ## APK alma
 GitHub > Actions > Android > son çalışma > `...-deneme-apk`.
 
 ## Yayın öncesi
-1. AdMob'da iki Android uygulaması açın; her birinde Banner, Geçiş ve (yalnız Usta Sınav) Ödüllü birim oluşturun. AdMob > Gizlilik ve mesajlaşma bölümünde onay mesajını yayımlayın.
-2. `src/reklam-ayar.js` içindeki birim kimliklerini yazıp `TEST = false` yapın; `android/app/src/main/res/values/strings.xml` içinde `admob_app_id` değerini değiştirin.
+1. AdMob uygulamaları ve reklam birimleri oluşturuldu. AdMob > Gizlilik ve mesajlaşma bölümünde onay mesajını yayımlayın.
+2. Mağaza paketi gerçek, deneme APK'sı test reklamlarını kullanır (`src/reklam-ayar.js`).
 3. GitHub imzasız mağaza paketi (AAB) üretir. Paket, depo dışında saklanan yükleme anahtarıyla imzalanır. Anahtarı ve şifreyi depoya koymayın, yedekleyin.
 4. Gizlilik politikasını yayımlayıp adresini Play Console'a girin.
 5. Kapalı test: en az 12 test kullanıcısı, kesintisiz 14 gün.

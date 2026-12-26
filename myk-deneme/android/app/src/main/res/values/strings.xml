@@ -4,6 +4,5 @@
     <string name="title_activity_main">Usta Sınav</string>
     <string name="package_name">com.linkosgb.ustasinav</string>
     <string name="custom_url_scheme">com.linkosgb.ustasinav</string>
-    <!-- Google TEST kimliği. Yayından önce kendi AdMob uygulama kimliğinizle değiştirin. -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3818496549830386~4544958934</string>
 </resources>
