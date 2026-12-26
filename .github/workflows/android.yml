@@ -14,7 +14,6 @@ jobs:
     defaults: { run: { working-directory: '${{ matrix.uygulama }}' } }
     env:
       SURUM_KODU: ${{ github.run_number }}
-      IMZA_B64: ${{ secrets.IMZA_B64 }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,20 +29,9 @@ jobs:
         with:
           name: ${{ matrix.uygulama }}-deneme-apk
           path: ${{ matrix.uygulama }}/android/app/build/outputs/apk/debug/*.apk
-      - name: Mağaza paketi (AAB)
-        if: env.IMZA_B64 != ''
-        env:
-          IMZA_SIFRE: ${{ secrets.IMZA_SIFRE }}
-          IMZA_AD: ${{ secrets.IMZA_AD }}
-          IMZA_DOSYASI: ${{ runner.temp }}/imza.jks
-        run: |
-          echo "$IMZA_B64" | base64 -d > "$IMZA_DOSYASI"
-          if grep -q 'TEST = true' src/reklam-ayar.js || grep -q '3940256099942544' src/reklam-ayar.js android/app/src/main/res/values/strings.xml; then
-            echo "::warning::Bu paket TEST reklam kimlikleri içeriyor. Kapalı test için uygundur, üretime yüklemeyin."
-          fi
-          cd android && ./gradlew bundleRelease --no-daemon
+      - name: Mağaza paketi (imzasız AAB)
+        run: cd android && ./gradlew bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
-        if: env.IMZA_B64 != ''
         with:
           name: ${{ matrix.uygulama }}-magaza-aab
           path: ${{ matrix.uygulama }}/android/app/build/outputs/bundle/release/*.aab
@@ -87,6 +75,8 @@ jobs:
           git checkout --orphan apk && git rm -rfq . && git clean -fdxq
           cp /tmp/gelen/gunluk-hesap-deneme-apk/*.apk Gunluk-Hesap-deneme.apk
           cp /tmp/gelen/myk-deneme-deneme-apk/*.apk Usta-Sinav-deneme.apk
+          cp /tmp/gelen/gunluk-hesap-magaza-aab/*.aab Gunluk-Hesap-imzasiz.aab
+          cp /tmp/gelen/myk-deneme-magaza-aab/*.aab Usta-Sinav-imzasiz.aab
           cp -r /tmp/gelen/test-* . || true
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Deneme APK ${{ github.run_number }}" && git push -f origin apk

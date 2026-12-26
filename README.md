@@ -11,7 +11,7 @@ GitHub > Actions > Android > son çalışma > `...-deneme-apk`.
 ## Yayın öncesi
 1. AdMob'da iki Android uygulaması açın; her birinde Banner, Geçiş ve (yalnız Usta Sınav) Ödüllü birim oluşturun. AdMob > Gizlilik ve mesajlaşma bölümünde onay mesajını yayımlayın.
 2. `src/reklam-ayar.js` içindeki birim kimliklerini yazıp `TEST = false` yapın; `android/app/src/main/res/values/strings.xml` içinde `admob_app_id` değerini değiştirin.
-3. İmza anahtarı oluşturup GitHub > Settings > Secrets > Actions altına ekleyin: `IMZA_B64`, `IMZA_SIFRE`, `IMZA_AD`. Anahtarı ve şifreyi depoya koymayın, yedekleyin.
+3. GitHub imzasız mağaza paketi (AAB) üretir. Paket, depo dışında saklanan yükleme anahtarıyla imzalanır. Anahtarı ve şifreyi depoya koymayın, yedekleyin.
 4. Gizlilik politikasını yayımlayıp adresini Play Console'a girin.
 5. Kapalı test: en az 12 test kullanıcısı, kesintisiz 14 gün.
 
