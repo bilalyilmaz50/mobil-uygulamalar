@@ -30,14 +30,12 @@ jobs:
           name: ${{ matrix.uygulama }}-deneme-apk
           path: ${{ matrix.uygulama }}/android/app/build/outputs/apk/debug/*.apk
       - name: Mağaza paketi (imzasız AAB)
-        if: matrix.uygulama != 'cdl-prep' # AdMob birimleri açılınca bu koşullar kaldırılır
         env: { YAYIN: '1' }
         run: |
           npm run sync
           grep -q 'ca-app-pub-3818496549830386' www/index.html
           cd android && ./gradlew bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
-        if: matrix.uygulama != 'cdl-prep'
         with:
           name: ${{ matrix.uygulama }}-magaza-aab
           path: ${{ matrix.uygulama }}/android/app/build/outputs/bundle/release/*.aab
@@ -84,6 +82,7 @@ jobs:
           cp /tmp/gelen/cdl-prep-deneme-apk/*.apk Exit-80-deneme.apk
           cp /tmp/gelen/gunluk-hesap-magaza-aab/*.aab Gunluk-Hesap-imzasiz.aab
           cp /tmp/gelen/myk-deneme-magaza-aab/*.aab Usta-Sinav-imzasiz.aab
+          cp /tmp/gelen/cdl-prep-magaza-aab/*.aab Exit-80-imzasiz.aab
           cp -r /tmp/gelen/test-* . || true
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Deneme APK ${{ github.run_number }}" && git push -f origin apk
