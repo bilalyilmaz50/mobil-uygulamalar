@@ -10,5 +10,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: node araclar/denetle.mjs HEAD~1
+        env: { TOPLU: "${{ contains(github.event.head_commit.message, '[toplu]') && '1' || '0' }}" }
       - run: cd gunluk-hesap && node --test
       - run: cd myk-deneme && node --test

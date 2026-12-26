@@ -15,6 +15,8 @@ export function dogrula(v) {
       ist(gruplar[s.grup]?.[s.konu], 'grup/konu ' + s.id);
       ist(s.sik.length === 4 && new Set(s.sik).size === 4 && s.sik.every(x => metin(x, 160)), 'şıklar ' + s.id);
       ist(metin(s.aciklama), 'açıklama ' + s.id);
+      ist(s.kaynak === undefined || metin(s.kaynak, 200), 'kaynak ' + s.id);
+      ist(s.eklendi === undefined || /^20\d\d-\d\d-\d\d$/.test(s.eklendi), 'eklendi ' + s.id);
     }
     for (const [g, k] of Object.entries(gruplar)) for (const t of Object.keys(k)) ist(v.sorular.filter(s => s.grup === g && s.konu === t).length >= 8, `az soru ${g}/${t}`);
   } catch (e) { h.push('biçim: ' + e.message); }

@@ -21,14 +21,31 @@ Bu dosyalara yazılan her şey doğrudan kullanıcıya gider.
 `oran` tüm yıllarda ortaktır. Prim oranı yıl içinde değişirse kod değişikliği gerekir: veriyi değiştirme, raporla.
 Yeni yıl eklenirken eski yıl silinmez. Geçmiş kıdem tavanları değiştirilmez. Kesinleşmemiş yıl `tahmini` kalır ve `not` dolu olur.
 
-## sorular.json
+## sorular.json: düzeltme
 - Değişen kural bir soruyu etkiliyorsa soru, şık ve açıklama birlikte düzeltilir; `id` korunur.
-- `sik` dizisinin İLK elemanı doğru cevaptır. Dört şık farklı ve yakın uzunlukta olur.
-- Mevzuat rakamı içeren sorular özellikle `grup: ortak, konu: mevzuat`, `kkd` (gürültü) ve `iskele/guvenlik` içindedir.
-- Resmî sınav sorusu kopyalanmaz.
+- Mevzuat rakamı içeren sorular özellikle `ortak/mevzuat`, `ortak/kkd`, `isg/egitim`, `isg/saglik`, `iskele/guvenlik`, `yuksekte/temel`, `yangin/sondurucu`, `yangin/tahliye` içindedir.
+- Bina Yangın Yönetmeliği (RG 27.11.2026, 33443) 1 Ocak 2028'de yürürlüğe girer. O güne kadar 2007 tarihli yönetmeliğin kuralları geçerlidir.
+
+## sorular.json: her gün 5 yeni soru
+Biçim: `{"id","grup","konu","soru","sik":[4],"aciklama","kaynak","eklendi"}`
+- `sik` dizisinin İLK elemanı doğru cevaptır; uygulama şıkları karıştırır. "Hepsi", "hiçbiri" kullanılmaz.
+- `id`: gruptaki harf + sıradaki sayı (o ortak, k kaynakçı, i iskele, c kalıpçı, e isg, y yüksekte, f yangın). `eklendi` = `tarih` = bugün.
+- Beş soru en az üç ayrı gruptan gelir. En az soru bulunan grup ve konulara öncelik verilir.
+- Sorular sahada işe yarayan bilgiyi sorar. Aynı bilgi başka kelimelerle yeniden sorulmaz; önce o gruptaki sorular okunur.
+- Resmî sınav sorusu veya başka sitenin sorusu kopyalanmaz.
+
+### Cevap denetimi (her soru için zorunlu)
+1. Doğru cevap, bugün AÇILIP okunan bir kaynakta açıkça yazmalıdır: mevzuat metni, bakanlık veya kurum rehberi, standart kuruluşu ya da üretici kılavuzu. `kaynak` alanına belgenin adı ve varsa maddesi yazılır. Blog ve soru-cevap siteleri tek başına kaynak olamaz.
+2. Diğer üç şıkkın her biri ayrı ayrı sınanır: "Bu şık bazı koşullarda doğru olabilir mi?" Olabilirse şık değiştirilir.
+3. Sorular bittikten sonra şıklar karışık sırayla, işaret konmadan yeniden çözülür. İlk cevapla uyuşmayan soru atılır.
+4. İlk yardım, elektrik, kimyasal ve yüksekte çalışma sorularında yanlış uygulamaya yol açabilecek ifade bulunmaz.
+5. En ufak kuşkuda soru EKLENMEZ. Beş yerine iki sağlam soru eklemek doğrudur.
+
+### Eski soru denetimi
+Her gün 10 eski soru sırayla (yılın günü x 10, soru sayısına göre mod) yeniden okunur. Yanlış veya tartışmalı bulunan, kaynağıyla düzeltilir.
 
 ## Yayınlama
 1. Dosyayı düzenle; `surum`u artır (YYYYAAGGnn), `tarih`i bugüne getir.
-2. `node araclar/denetle.mjs HEAD` çalıştır. HATALI derse yayınlama; dosyayı geri al ve raporla. Denetim betiğini veya `dogrula.js` dosyalarını DEĞİŞTİRME.
+2. `node araclar/denetle.mjs HEAD` çalıştır. HATALI derse yayınlama; dosyayı geri al ve raporla. Denetim betiğini veya `dogrula.js` dosyalarını DEĞİŞTİRME. `TOPLU=1` ve commit mesajında `[toplu]` yalnız elle yapılan büyük düzenlemeler içindir, günlük görev KULLANMAZ.
 3. `cd gunluk-hesap && node --test` ve `cd myk-deneme && node --test`.
 4. Yalnız `veri/` altını commit et. Mesajda değişen rakam, tebliğ adı, Resmî Gazete tarih ve sayısı bulunsun. `main` dalına gönder.

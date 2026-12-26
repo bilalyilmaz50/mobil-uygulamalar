@@ -24,9 +24,25 @@ if (ref) {
   }
   if (es && fark(es, s)) {
     if (!(s.surum > es.surum)) hata.push('sorular: surum artmalı');
-    const n = new Map(s.sorular.map(q => [q.id, q])), sil = es.sorular.filter(q => !n.has(q.id)).length, deg = es.sorular.filter(q => n.has(q.id) && fark(q, n.get(q.id))).length;
+    const TOPLU = process.env.TOPLU === '1'; // yalnız elle yapılan büyük düzenlemeler için
+    const n = new Map(s.sorular.map(q => [q.id, q])), e = new Map(es.sorular.map(q => [q.id, q]));
+    const sil = es.sorular.filter(q => !n.has(q.id)).length, deg = es.sorular.filter(q => n.has(q.id) && fark(q, n.get(q.id))).length, yeni = s.sorular.filter(q => !e.has(q.id));
     if (sil > 10) hata.push(`sorular: tek seferde ${sil} soru silinmiş (en çok 10)`);
-    if (deg > 30) hata.push(`sorular: tek seferde ${deg} soru değişmiş (en çok 30)`);
+    if (!TOPLU && deg > 30) hata.push(`sorular: tek seferde ${deg} soru değişmiş (en çok 30)`);
+    if (!TOPLU && yeni.length > 10) hata.push(`sorular: tek seferde ${yeni.length} soru eklenmiş (en çok 10)`);
+    const sade = x => x.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9 ]/g, '').replace(/ +/g, ' ').trim();
+    const sozcuk = x => new Set(sade(x).split(' ').filter(w => w.length > 3));
+    for (const q of yeni) {
+      if (q.eklendi !== s.tarih) hata.push(`${q.id}: eklendi, dosya tarihiyle aynı olmalı`);
+      if (!TOPLU && !(q.kaynak?.length > 10)) hata.push(`${q.id}: kaynak zorunlu`);
+      const [d, ...y] = q.sik.map(sade);
+      if (d.length > Math.max(...y.map(x => x.length)) + (TOPLU ? 40 : 10)) hata.push(`${q.id}: doğru şık belirgin biçimde en uzun`);
+      for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) if (i !== j && q.sik[i].length > 12 && sade(q.sik[j]).includes(sade(q.sik[i]))) hata.push(`${q.id}: birbirini içeren şıklar`);
+      if (q.sik.some(x => /hepsi|hiçbiri/i.test(x))) hata.push(`${q.id}: "hepsi/hiçbiri" şıkkı kullanılmaz (şıklar karışık gösterilir)`);
+      const a = sozcuk(q.soru);
+      for (const o of s.sorular) if (o.id !== q.id && o.grup === q.grup) { const b = sozcuk(o.soru), ort = [...a].filter(w => b.has(w)).length; if (ort >= 3 && ort / Math.min(a.size, b.size) >= .8 && sade(o.sik[0]) === d) hata.push(`${q.id}: ${o.id} ile aynı soru`); }
+    }
+    if (s.sorular.length > 3000) hata.push('sorular: 3000 sınırı aşıldı');
   }
 }
 if (hata.length) { console.error('HATALI\n- ' + hata.join('\n- ')); process.exit(1); }

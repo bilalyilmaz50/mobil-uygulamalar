@@ -18,20 +18,22 @@ Bu uygulama bir kamu kurumuna ait değildir. Sonuçlar bilgi amaçlıdır; resm�
 
 ## Usta Sınav
 **Ad (30):** Usta Sınav: MYK'ya Hazırlık
-**Kısa açıklama (80):** Kaynakçı, iskeleci ve kalıpçılar için deneme sınavı ve konu testleri.
+**Kısa açıklama (80):** MYK, İSG, yüksekte çalışma ve yangın eğitimi için deneme ve testler.
 **Kategori:** Eğitim  **Hedef kitle:** 18+
 
 Mesleki yeterlilik sınavına mı gireceksiniz? Mesleğinizi seçin, denemeyi çözün, eksiğinizi görün.
 
 - Üç meslek: çelik kaynakçısı, iskele kurulum elemanı, ahşap kalıpçı.
-- 300'den fazla özgün soru, her birinde kısa açıklama.
+- Üç eğitim: iş sağlığı ve güvenliği, yüksekte çalışma, yangın.
+- 480'den fazla özgün soru, her birinde kısa açıklama. Düzenli olarak yeni sorular eklenir.
+- Rastgele test: her seferinde farklı 10 soru.
 - Süreli deneme: 20 soru, 30 dakika.
 - Konu testleri: kişisel koruyucular, yangın, uyarı işaretleri ve mesleğinizin konuları.
 - Yanlışlarım: yanlış yaptığınız soruları doğru cevaplayana kadar tekrar edin.
 
 Sorular internet varken güncellenir, internet yokken de çalışır. Üyelik yoktur.
 
-Bu uygulama Mesleki Yeterlilik Kurumuna veya başka bir kamu kurumuna ait değildir. Sorular özgündür, resmî sınav sorusu değildir ve sınavı geçme garantisi vermez. Bazı mesleklerde teorik sınav sözlü yapılabilir. Kaynaklar: myk.gov.tr, mevzuat.gov.tr, csgb.gov.tr.
+Bu uygulama Mesleki Yeterlilik Kurumuna veya başka bir kamu kurumuna ait değildir. Sorular özgündür, resmî sınav sorusu değildir ve sınavı geçme garantisi vermez. Uygulama eğitim belgesi vermez. Bazı mesleklerde teorik sınav sözlü yapılabilir. Kaynaklar: myk.gov.tr, mevzuat.gov.tr, csgb.gov.tr.
 
 ## Play Console formları (iki uygulama için)
 - Reklam içerir: Evet. Reklam kimliği (AD_ID) kullanır: Evet, reklam amacıyla.
