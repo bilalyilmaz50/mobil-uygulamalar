@@ -2,7 +2,7 @@
 
 ## Günlük Hesap
 **Ad (30):** Günlük Hesap: Maaş, Kıdem, KDV
-**Kısa açıklama (80):** Brütten nete maaş, kıdem ve ihbar, KDV, kredi taksiti. Hızlı ve ücretsiz.
+**Kısa açıklama (80):** Brütten nete maaş, kıdem ve ihbar, KDV, kredi taksiti. Güncel rakamlarla.
 **Kategori:** Finans  **Hedef kitle:** 18+
 
 Maaşınızın neti ne kadar? İşten ayrılırsanız kıdeminiz ne tutar? Kredinin aylık taksiti kaç lira? Tutarı yazın, sonuç anında çıksın.
