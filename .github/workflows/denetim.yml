@@ -13,3 +13,4 @@ jobs:
         env: { TOPLU: "${{ contains(github.event.head_commit.message, '[toplu]') && '1' || '0' }}" }
       - run: cd gunluk-hesap && node --test
       - run: cd myk-deneme && node --test
+      - run: cd cdl-prep && node --test

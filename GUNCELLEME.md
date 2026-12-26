@@ -1,6 +1,6 @@
 # Otomatik mevzuat güncellemesi: kurallar
 
-Uygulamalar `veri/hesap.json` ve `veri/sorular.json` dosyalarını `main` dalından okur (en çok 6 saatte bir).
+Uygulamalar `veri/hesap.json`, `veri/sorular.json` ve `veri/cdl.json` dosyalarını `main` dalından okur (en çok 6 saatte bir).
 Bu dosyalara yazılan her şey doğrudan kullanıcıya gider.
 
 ## Kaynak
@@ -44,8 +44,26 @@ Biçim: `{"id","grup","konu","soru","sik":[4],"aciklama","kaynak","eklendi"}`
 ### Eski soru denetimi
 Her gün 10 eski soru sırayla (yılın günü x 10, soru sayısına göre mod) yeniden okunur. Yanlış veya tartışmalı bulunan, kaynağıyla düzeltilir.
 
+## cdl.json: Exit 80 (ABD, İngilizce)
+Biçim sorular.json ile aynıdır; gruplar `testler`, özet rakamlar `sayilar` içindedir. Her soruda `kaynak` zorunludur.
+
+### Kural takibi (her gün)
+- FMCSA duyuruları: fmcsa.dot.gov/regulations/federal-register-documents, federalregister.gov. Özellikle 49 CFR 383, 390-397, 172, 177, 180.
+- Yalnız YÜRÜRLÜĞE GİRMİŞ nihai kural (final rule) işlenir. Öneri (proposed rule) veri değiştirmez, raporda bir satırla anılır.
+- Değişen kural bir soruyu, açıklamayı veya `sayilar` satırını etkiliyorsa hepsi birlikte düzeltilir, `kaynak` "49 CFR ..." olur.
+- Bekleyen konu: 392.10, uyarı ışığı yanmayan demiryolu geçidinde durma istisnası (öneri, 30.05.2025; ek bilgi 27.03.2026). Kesinleşirse `general/conditions`, `hazmat/driving`, `passenger/road`, `school/emergencies` soruları gözden geçirilir.
+- 2026'da kalkanlar: sıvı yakıtlı fişek ve yedek sigorta (393.95), mahkûmiyeti eyalete bildirme (383.31). Bunlar soru yapılmaz.
+
+### Her gün 3 yeni soru
+- Sorular İngilizce, kısa ve sade yazılır (10-15 yaş okuma düzeyi). AAMVA kitabının ve başka uygulamaların cümleleri KOPYALANMAZ; kitap telifli, bilgi kendi cümlemizle sorulur.
+- Doğru cevap bugün açılıp okunan bir kaynakta yazmalıdır: eCFR, FMCSA, PHMSA, TSA veya bir eyaletin resmî CDL kitabı. `kaynak`: "CDL Manual, Section 5.3" veya "49 CFR 393.95".
+- Eyalete göre değişen konu (sınav süresi, ücret, soru sayısı, dil) sorulmaz.
+- Doğru şık en uzun şık olmamalıdır; yanlış şıklar inandırıcı ve kesin yanlış olmalıdır. "All of the above" kullanılmaz.
+- `id`: g general, a air, c combo, h hazmat, t tank, d doubles, p passenger, s school + sıradaki sayı. Az soru olan gruba öncelik verilir. "Cevap denetimi" adımları aynen uygulanır.
+- Her gün 10 eski CDL sorusu sırayla yeniden okunur.
+
 ## Yayınlama
 1. Dosyayı düzenle; `surum`u artır (YYYYAAGGnn), `tarih`i bugüne getir.
 2. `node araclar/denetle.mjs HEAD` çalıştır. HATALI derse yayınlama; dosyayı geri al ve raporla. Denetim betiğini veya `dogrula.js` dosyalarını DEĞİŞTİRME. `TOPLU=1` ve commit mesajında `[toplu]` yalnız elle yapılan büyük düzenlemeler içindir, günlük görev KULLANMAZ.
-3. `cd gunluk-hesap && node --test` ve `cd myk-deneme && node --test`.
+3. `cd gunluk-hesap && node --test`, `cd myk-deneme && node --test` ve `cd cdl-prep && node --test`.
 4. Yalnız `veri/` altını commit et. Mesajda değişen rakam, tebliğ adı, Resmî Gazete tarih ve sayısı bulunsun. `main` dalına gönder.

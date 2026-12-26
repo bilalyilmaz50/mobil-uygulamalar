@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Exit 80</string>
+    <string name="title_activity_main">Exit 80</string>
+    <string name="package_name">com.linkosgb.cdlprep</string>
+    <string name="custom_url_scheme">com.linkosgb.cdlprep</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+</resources>

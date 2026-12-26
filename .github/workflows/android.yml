@@ -3,14 +3,14 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['gunluk-hesap/**', 'myk-deneme/**', '.github/workflows/android.yml']
+    paths: ['gunluk-hesap/**', 'myk-deneme/**', 'cdl-prep/**', '.github/workflows/android.yml']
 permissions: { contents: read }
 jobs:
   derle:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      matrix: { uygulama: [gunluk-hesap, myk-deneme] }
+      matrix: { uygulama: [gunluk-hesap, myk-deneme, cdl-prep] }
     defaults: { run: { working-directory: '${{ matrix.uygulama }}' } }
     env:
       SURUM_KODU: ${{ github.run_number }}
@@ -30,12 +30,14 @@ jobs:
           name: ${{ matrix.uygulama }}-deneme-apk
           path: ${{ matrix.uygulama }}/android/app/build/outputs/apk/debug/*.apk
       - name: Mağaza paketi (imzasız AAB)
+        if: matrix.uygulama != 'cdl-prep' # AdMob birimleri açılınca bu koşullar kaldırılır
         env: { YAYIN: '1' }
         run: |
           npm run sync
           grep -q 'ca-app-pub-3818496549830386' www/index.html
           cd android && ./gradlew bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
+        if: matrix.uygulama != 'cdl-prep'
         with:
           name: ${{ matrix.uygulama }}-magaza-aab
           path: ${{ matrix.uygulama }}/android/app/build/outputs/bundle/release/*.aab
@@ -79,6 +81,7 @@ jobs:
           git checkout --orphan apk && git rm -rfq . && git clean -fdxq
           cp /tmp/gelen/gunluk-hesap-deneme-apk/*.apk Gunluk-Hesap-deneme.apk
           cp /tmp/gelen/myk-deneme-deneme-apk/*.apk Usta-Sinav-deneme.apk
+          cp /tmp/gelen/cdl-prep-deneme-apk/*.apk Exit-80-deneme.apk
           cp /tmp/gelen/gunluk-hesap-magaza-aab/*.aab Gunluk-Hesap-imzasiz.aab
           cp /tmp/gelen/myk-deneme-magaza-aab/*.aab Usta-Sinav-imzasiz.aab
           cp -r /tmp/gelen/test-* . || true

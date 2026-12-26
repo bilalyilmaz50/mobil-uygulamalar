@@ -1,0 +1,5075 @@
+{
+ "surum": 2026122601,
+ "tarih": "2026-12-26",
+ "testler": [
+  {
+   "id": "general",
+   "ad": "General Knowledge",
+   "soru": 50,
+   "bilgi": "Everyone who wants a CDL takes this test.",
+   "konular": {
+    "rules": "CDL rules and licensing",
+    "inspection": "Vehicle inspection",
+    "control": "Speed, shifting and backing",
+    "space": "Seeing, signaling and space",
+    "conditions": "Night, weather, hills and rail crossings",
+    "emergencies": "Skids, brake failure, fires and crashes",
+    "cargo": "Cargo and weight",
+    "fitness": "Alcohol, fatigue and distraction"
+   }
+  },
+  {
+   "id": "air",
+   "ad": "Air Brakes",
+   "soru": 25,
+   "bilgi": "Take this test to drive a vehicle with air brakes. Without it you get an L restriction.",
+   "konular": {
+    "parts": "Air brake parts",
+    "checks": "Inspecting air brakes",
+    "driving": "Using air brakes"
+   }
+  },
+  {
+   "id": "combo",
+   "ad": "Combination Vehicles",
+   "soru": 20,
+   "bilgi": "Needed for Class A: tractor-trailers and other combinations.",
+   "konular": {
+    "driving": "Driving combinations",
+    "airlines": "Air lines and trailer brakes",
+    "coupling": "Coupling and uncoupling"
+   }
+  },
+  {
+   "id": "hazmat",
+   "ad": "Hazardous Materials",
+   "soru": 30,
+   "bilgi": "For the H endorsement. You also need a TSA background check.",
+   "konular": {
+    "communication": "Placards, papers and hazard classes",
+    "loading": "Loading and unloading",
+    "driving": "Driving and parking",
+    "emergencies": "Leaks, fires and reporting"
+   }
+  },
+  {
+   "id": "tank",
+   "ad": "Tank Vehicles",
+   "soru": 20,
+   "bilgi": "For the N endorsement: liquids and gases in bulk tanks.",
+   "konular": {
+    "design": "Tanks, baffles and loading",
+    "driving": "Driving a tanker"
+   }
+  },
+  {
+   "id": "doubles",
+   "ad": "Doubles and Triples",
+   "soru": 20,
+   "bilgi": "For the T endorsement: pulling two or three trailers.",
+   "konular": {
+    "driving": "Driving doubles and triples",
+    "coupling": "Coupling and inspection"
+   }
+  },
+  {
+   "id": "passenger",
+   "ad": "Passenger Transport",
+   "soru": 20,
+   "bilgi": "For the P endorsement: vehicles for 16 or more people, driver included.",
+   "konular": {
+    "inspection": "Inspection and boarding",
+    "road": "On the road"
+   }
+  },
+  {
+   "id": "school",
+   "ad": "School Bus",
+   "soru": 20,
+   "bilgi": "For the S endorsement. You need the P endorsement too.",
+   "konular": {
+    "zones": "Danger zones and mirrors",
+    "loading": "Loading and unloading",
+    "emergencies": "Evacuation, rail crossings and wind"
+   }
+  }
+ ],
+ "sayilar": [
+  {
+   "baslik": "Air brakes",
+   "satir": [
+    [
+     "Governor cut-out, typical",
+     "About 125 psi"
+    ],
+    [
+     "Governor cut-in, typical",
+     "About 100 psi"
+    ],
+    [
+     "Low air warning comes on before",
+     "55 psi"
+    ],
+    [
+     "Spring brakes come fully on",
+     "20 to 45 psi"
+    ],
+    [
+     "Build from 85 to 100 psi (dual system)",
+     "Within 45 seconds"
+    ],
+    [
+     "Leak limit, brakes off (single / combo)",
+     "2 / 3 psi a minute"
+    ],
+    [
+     "Leak limit, brakes on (single / combo)",
+     "3 / 4 psi a minute"
+    ]
+   ]
+  },
+  {
+   "baslik": "Stopping and space",
+   "satir": [
+    [
+     "Total stopping distance at 55 mph, dry road",
+     "At least 419 ft"
+    ],
+    [
+     "Same with air brakes",
+     "Over 450 ft"
+    ],
+    [
+     "Following distance under 40 mph",
+     "1 second per 10 ft"
+    ],
+    [
+     "Following distance over 40 mph",
+     "Add 1 second"
+    ],
+    [
+     "Look ahead",
+     "12 to 15 seconds"
+    ],
+    [
+     "Wet road",
+     "Slow by one-third"
+    ],
+    [
+     "Packed snow",
+     "Slow by half or more"
+    ],
+    [
+     "Dim high beams within",
+     "500 ft"
+    ]
+   ]
+  },
+  {
+   "baslik": "Inspection and cargo",
+   "satir": [
+    [
+     "Tread depth, front tires",
+     "4/32 inch"
+    ],
+    [
+     "Tread depth, other tires",
+     "2/32 inch"
+    ],
+    [
+     "Steering wheel play, maximum",
+     "10 degrees"
+    ],
+    [
+     "Tie-downs",
+     "1 per 10 ft, at least 2"
+    ],
+    [
+     "Tie-down strength",
+     "Half the cargo weight"
+    ],
+    [
+     "First cargo check",
+     "Within 50 miles"
+    ],
+    [
+     "Later cargo checks",
+     "Every 3 hours or 150 miles"
+    ]
+   ]
+  },
+  {
+   "baslik": "On the roadside",
+   "satir": [
+    [
+     "Triangles, one-way or divided road",
+     "10, 100 and 200 ft"
+    ],
+    [
+     "Triangles, two-way road",
+     "10 ft, 100 ft each way"
+    ],
+    [
+     "Put out warning devices",
+     "Within 10 minutes"
+    ],
+    [
+     "Required stop at a railroad crossing",
+     "15 to 50 ft from rail"
+    ],
+    [
+     "Time to clear a single track",
+     "At least 14 seconds"
+    ]
+   ]
+  },
+  {
+   "baslik": "License rules",
+   "satir": [
+    [
+     "Alcohol limit in a commercial vehicle",
+     "0.04%"
+    ],
+    [
+     "Any alcohol under 0.04%",
+     "24 hours out of service"
+    ],
+    [
+     "First major offense",
+     "At least 1 year"
+    ],
+    [
+     "Same offense with placarded hazmat",
+     "At least 3 years"
+    ],
+    [
+     "Two serious violations in 3 years",
+     "At least 60 days"
+    ],
+    [
+     "Tell employer about a suspension",
+     "2 business days"
+    ]
+   ]
+  },
+  {
+   "baslik": "Hazmat and buses",
+   "satir": [
+    [
+     "Placard Table 1 materials",
+     "Any amount"
+    ],
+    [
+     "Placard Table 2 materials",
+     "1,001 lbs or more"
+    ],
+    [
+     "No smoking near placarded flammables",
+     "25 ft"
+    ],
+    [
+     "Explosives parked from bridges, buildings",
+     "300 ft"
+    ],
+    [
+     "Hazmat on a bus, total",
+     "500 lbs"
+    ],
+    [
+     "School bus from waiting students",
+     "At least 10 ft"
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "g1",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "What blood alcohol concentration makes it illegal to operate a commercial motor vehicle?",
+   "sik": [
+    "0.04% or more",
+    "0.05% or more",
+    "0.08% or more",
+    "0.10% or more"
+   ],
+   "aciklama": "The limit in a commercial vehicle is 0.04%, half the usual 0.08% limit for cars.",
+   "kaynak": "CDL Manual, Section 1.3"
+  },
+  {
+   "id": "g2",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "Which combination requires a Class A CDL?",
+   "sik": [
+    "Combined rating 26,001 lbs or more, towed unit over 10,000 lbs",
+    "Combined rating 20,000 lbs or more, towed unit over 5,000 lbs",
+    "Any truck towing a trailer, whatever the weight rating",
+    "A single truck rated 26,001 lbs or more with no trailer"
+   ],
+   "aciklama": "Class A covers combinations rated 26,001 lbs or more when the towed unit is rated above 10,000 lbs.",
+   "kaynak": "CDL Manual, Section 1.1"
+  },
+  {
+   "id": "g3",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "A single straight truck is rated at 28,000 lbs and tows nothing. Which CDL class does it need?",
+   "sik": [
+    "Class B",
+    "Class A",
+    "Class C",
+    "No CDL is needed"
+   ],
+   "aciklama": "A single vehicle rated 26,001 lbs or more is Class B.",
+   "kaynak": "CDL Manual, Section 1.1"
+  },
+  {
+   "id": "g4",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "A van is designed for 16 people including the driver and is rated at 14,000 lbs. Which class applies?",
+   "sik": [
+    "Class C",
+    "Class A",
+    "Class B, because of the weight",
+    "No CDL is needed"
+   ],
+   "aciklama": "Vehicles under 26,001 lbs need a Class C CDL if they are designed for 16 or more people or carry placarded hazmat.",
+   "kaynak": "CDL Manual, Section 1.1"
+  },
+  {
+   "id": "g5",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "You are at 0.02% blood alcohol while on duty. What happens?",
+   "sik": [
+    "You are put out of service for 24 hours",
+    "Nothing, because you are under 0.04%",
+    "You lose your CDL for one year",
+    "You may drive if a supervisor agrees"
+   ],
+   "aciklama": "Any detectable amount under 0.04% puts you out of service for 24 hours.",
+   "kaynak": "CDL Manual, Section 1.3"
+  },
+  {
+   "id": "g6",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "How long do you lose your CDL for a first DUI conviction in a commercial vehicle not carrying hazmat?",
+   "sik": [
+    "At least 1 year",
+    "At least 60 days",
+    "At least 120 days",
+    "At least 6 months"
+   ],
+   "aciklama": "The first major offense costs at least one year. It is at least three years if the vehicle was placarded for hazmat.",
+   "kaynak": "CDL Manual, Section 1.3"
+  },
+  {
+   "id": "g7",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "You use a commercial vehicle to commit a felony involving controlled substances. How long is the CDL disqualification?",
+   "sik": [
+    "For life",
+    "3 years",
+    "5 years",
+    "10 years"
+   ],
+   "aciklama": "A drug felony committed with a commercial vehicle leads to a lifetime disqualification.",
+   "kaynak": "CDL Manual, Section 1.3"
+  },
+  {
+   "id": "g8",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "How many driver licenses may a commercial driver hold?",
+   "sik": [
+    "One",
+    "Two, if they are from different states",
+    "One for each vehicle class",
+    "Two, if one is a personal license"
+   ],
+   "aciklama": "You may hold only one license, issued by your home state.",
+   "kaynak": "CDL Manual, Section 1.4"
+  },
+  {
+   "id": "g9",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "Your license is suspended. When must you tell your employer?",
+   "sik": [
+    "Within 2 business days",
+    "Within 10 business days",
+    "Within 30 days",
+    "At your next annual review"
+   ],
+   "aciklama": "You must notify your employer within two business days of a suspension, revocation or disqualification.",
+   "kaynak": "CDL Manual, Section 1.4"
+  },
+  {
+   "id": "g10",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "Two serious traffic violations in a commercial vehicle within three years lead to what?",
+   "sik": [
+    "At least 60 days without a CDL",
+    "A written warning only",
+    "At least 1 year without a CDL",
+    "Loss of the CDL for life"
+   ],
+   "aciklama": "Two serious violations in three years mean at least 60 days. Three or more mean at least 120 days.",
+   "kaynak": "CDL Manual, Section 1.3"
+  },
+  {
+   "id": "g11",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "Which of these counts as a serious traffic violation for a CDL holder?",
+   "sik": [
+    "Driving 15 mph or more over the limit",
+    "Driving 5 mph over the limit",
+    "Parking in a loading zone",
+    "Having a burned-out marker lamp"
+   ],
+   "aciklama": "Speeding by 15 mph or more, reckless driving, improper lane changes and following too closely are all serious violations.",
+   "kaynak": "CDL Manual, Section 1.3"
+  },
+  {
+   "id": "g12",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "When you apply for a driving job, how many years of commercial driving history must you give the employer?",
+   "sik": [
+    "10 years",
+    "2 years",
+    "5 years",
+    "7 years"
+   ],
+   "aciklama": "You must list every job you held driving a commercial vehicle in the past 10 years.",
+   "kaynak": "CDL Manual, Section 1.4"
+  },
+  {
+   "id": "g13",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "What does an \"L\" restriction on a CDL mean?",
+   "sik": [
+    "You may not drive a vehicle with air brakes",
+    "You may only drive within your state",
+    "You may only drive during daylight",
+    "You may not drive a manual transmission"
+   ],
+   "aciklama": "You get the L restriction if you fail the air brake questions or test in a vehicle without air brakes.",
+   "kaynak": "CDL Manual, Section 1.1"
+  },
+  {
+   "id": "g14",
+   "grup": "general",
+   "konu": "rules",
+   "soru": "Which endorsement is needed to pull double or triple trailers?",
+   "sik": [
+    "T",
+    "N",
+    "P",
+    "X"
+   ],
+   "aciklama": "T is doubles and triples, N is tank, P is passenger and X is tank plus hazmat.",
+   "kaynak": "CDL Manual, Section 1.1"
+  },
+  {
+   "id": "g15",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "What is the main reason to inspect your vehicle before a trip?",
+   "sik": [
+    "Safety",
+    "Better fuel mileage",
+    "Completing company paperwork",
+    "Keeping the truck warranty"
+   ],
+   "aciklama": "An inspection finds problems that could cause a crash or a breakdown on the road.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g16",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "What is the minimum tread depth on the front tires of a commercial vehicle?",
+   "sik": [
+    "4/32 inch in every major groove",
+    "1/32 inch in every major groove",
+    "2/32 inch in every major groove",
+    "3/32 inch on the outer groove"
+   ],
+   "aciklama": "Steer tires need at least 4/32 inch. Other tires need at least 2/32 inch.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g17",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "What is the minimum tread depth on tires other than the steer tires?",
+   "sik": [
+    "2/32 inch",
+    "1/32 inch",
+    "6/32 inch",
+    "8/32 inch"
+   ],
+   "aciklama": "All tires other than the front ones need at least 2/32 inch in every major groove.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g18",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "You find rust streaks around the lug nuts. What might this mean?",
+   "sik": [
+    "The lug nuts may be loose",
+    "The tires are overinflated",
+    "The brakes are contaminated",
+    "The wheels were washed recently"
+   ],
+   "aciklama": "Rust around lug nuts often means they are loose. Check the tightness.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g19",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "What should you do soon after a tire has been changed?",
+   "sik": [
+    "Stop after a while and recheck the lug nuts",
+    "Lower the pressure in the new tire",
+    "Drive faster to seat the tire",
+    "Rotate the remaining tires"
+   ],
+   "aciklama": "Lug nuts can loosen after a wheel is installed, so drive a short distance and check them again.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g20",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "How much steering wheel play can make a vehicle hard to steer?",
+   "sik": [
+    "More than 10 degrees",
+    "More than 1 degree",
+    "More than 2 degrees",
+    "More than 5 degrees"
+   ],
+   "aciklama": "More than 10 degrees of play, about 2 inches at the rim of a 20-inch wheel, can make steering difficult.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g21",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "Which set meets the requirement for emergency warning devices?",
+   "sik": [
+    "Three reflective triangles",
+    "One reflective triangle",
+    "Two flashlights with spare batteries",
+    "One red flag and one flare"
+   ],
+   "aciklama": "Carry three reflective triangles or at least six fusees. Older manuals also list liquid-burning flares, but federal rules dropped them in March 2026.",
+   "kaynak": "49 CFR 393.95"
+  },
+  {
+   "id": "g22",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "You are testing hydraulic brakes for a leak. After pumping the pedal three times, what do you do?",
+   "sik": [
+    "Hold firm pressure for 5 seconds",
+    "Release the pedal and wait a minute",
+    "Pump it another ten times",
+    "Drive off and brake hard at 40 mph"
+   ],
+   "aciklama": "Apply firm pressure and hold for five seconds. The pedal should not move. If it does, there may be a leak.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g23",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "What makes a leaf spring set an out-of-service defect?",
+   "sik": [
+    "One-fourth or more of the leaves are missing",
+    "Light surface rust on the leaves",
+    "Mud packed around the leaves",
+    "Fresh paint on the spring hangers"
+   ],
+   "aciklama": "A vehicle is placed out of service if one-fourth or more of the leaves in a spring are missing or broken.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g24",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "Which statement about dual tires is correct?",
+   "sik": [
+    "They must not touch each other or the vehicle",
+    "They should touch lightly for support",
+    "One of the pair may be flat if the load is light",
+    "One may be radial and the other bias-ply"
+   ],
+   "aciklama": "Duals that touch create heat and can catch fire. Radial and bias-ply tires must not be mixed.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g25",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "You are walking around the vehicle for an inspection. Why take the ignition key with you?",
+   "sik": [
+    "So nobody can move the vehicle",
+    "So the battery keeps its charge overnight",
+    "So the air pressure stays up",
+    "So the inspection is legally valid"
+   ],
+   "aciklama": "If someone starts or moves the vehicle while you are around it, you could be hurt.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g26",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "A wheel rim has been repaired by welding. What should you do?",
+   "sik": [
+    "Do not use it, because it is not safe",
+    "Use it on the rear axle only",
+    "Use it at speeds under 45 mph",
+    "Use it after painting the weld"
+   ],
+   "aciklama": "Wheels or rims with welding repairs are not safe.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g27",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "How should you check tire pressure during an inspection?",
+   "sik": [
+    "With a tire pressure gauge",
+    "By kicking the tire",
+    "By hitting it with a mallet",
+    "By looking at the sidewall"
+   ],
+   "aciklama": "Only a gauge tells you the real pressure. You cannot judge it by looking or kicking.",
+   "kaynak": "CDL Manual, Section 2.1"
+  },
+  {
+   "id": "g28",
+   "grup": "general",
+   "konu": "control",
+   "soru": "Whenever you can choose, toward which side should you back?",
+   "sik": [
+    "Toward the driver's side",
+    "Toward the passenger side",
+    "Straight back only",
+    "Whichever side is uphill"
+   ],
+   "aciklama": "You can watch the rear of the vehicle from the driver's window when you back toward the driver's side.",
+   "kaynak": "CDL Manual, Section 2.2"
+  },
+  {
+   "id": "g29",
+   "grup": "general",
+   "konu": "control",
+   "soru": "You use a helper while backing. Which signal is the most important to agree on?",
+   "sik": [
+    "The signal for \"stop\"",
+    "The signal for \"faster\"",
+    "The signal for \"turn left\"",
+    "The signal for \"pull forward\""
+   ],
+   "aciklama": "Agree on a hand signal for \"stop\" before you begin to back.",
+   "kaynak": "CDL Manual, Section 2.2"
+  },
+  {
+   "id": "g30",
+   "grup": "general",
+   "konu": "control",
+   "soru": "When should you downshift for a curve?",
+   "sik": [
+    "Before you enter the curve",
+    "In the middle of the curve",
+    "After you leave the curve",
+    "Only if the vehicle starts to skid"
+   ],
+   "aciklama": "Slow to a safe speed and pick the right gear before the curve, so you have power for stability while turning.",
+   "kaynak": "CDL Manual, Section 2.3"
+  },
+  {
+   "id": "g31",
+   "grup": "general",
+   "konu": "control",
+   "soru": "When should you shift into a low gear for a long downgrade?",
+   "sik": [
+    "Before you start down",
+    "Halfway down the grade",
+    "Once the brakes get hot",
+    "When you pass the speed limit"
+   ],
+   "aciklama": "Once speed has built up you may not be able to downshift, so choose the gear at the top.",
+   "kaynak": "CDL Manual, Section 2.16"
+  },
+  {
+   "id": "g32",
+   "grup": "general",
+   "konu": "control",
+   "soru": "What happens to the braking distance if you double your speed?",
+   "sik": [
+    "It is about four times as long",
+    "It is about twice as long",
+    "It is about three times as long",
+    "It stays the same with good brakes"
+   ],
+   "aciklama": "Braking distance grows with the square of the speed, so twice the speed needs four times the distance.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g33",
+   "grup": "general",
+   "konu": "control",
+   "soru": "Which three things add up to total stopping distance?",
+   "sik": [
+    "Perception, reaction and braking distance",
+    "Following, reaction and skid distance",
+    "Perception, weather and load distance",
+    "Braking, coasting and turning distance"
+   ],
+   "aciklama": "You must see the hazard, move your foot and then stop the vehicle. All three take distance.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g34",
+   "grup": "general",
+   "konu": "control",
+   "soru": "At 55 mph on dry pavement with good brakes, about how far does a heavy vehicle need to stop?",
+   "sik": [
+    "About 419 feet",
+    "About 120 feet",
+    "About 200 feet",
+    "About 280 feet"
+   ],
+   "aciklama": "Perception 142 ft, reaction 61 ft and braking 216 ft add up to at least 419 ft.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g35",
+   "grup": "general",
+   "konu": "control",
+   "soru": "How much should you reduce speed on a wet road?",
+   "sik": [
+    "By about one-third",
+    "By about one-tenth",
+    "By 5 mph at most",
+    "No change with good tires"
+   ],
+   "aciklama": "Slow by about one-third on wet roads, for example from 55 to about 35 mph.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g36",
+   "grup": "general",
+   "konu": "control",
+   "soru": "How much should you reduce speed on packed snow?",
+   "sik": [
+    "By one-half or more",
+    "By about one-tenth",
+    "By about one-quarter",
+    "By 5 mph"
+   ],
+   "aciklama": "On packed snow cut your speed by half or more. On ice, slow to a crawl and stop as soon as you safely can.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g37",
+   "grup": "general",
+   "konu": "control",
+   "soru": "Your vehicle begins to hydroplane. What should you do?",
+   "sik": [
+    "Release the accelerator and do not brake",
+    "Brake hard until the tires grip the road again",
+    "Turn the wheel sharply to the right",
+    "Speed up to get through the water"
+   ],
+   "aciklama": "Do not brake. Let the vehicle slow down until the tires touch the road again.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g38",
+   "grup": "general",
+   "konu": "control",
+   "soru": "When is the road usually most slippery during a rainfall?",
+   "sik": [
+    "Just after the rain begins",
+    "After several hours of heavy rain",
+    "Only when water covers the lines",
+    "Just after the rain has stopped"
+   ],
+   "aciklama": "Rain first mixes with oil on the road. More rain then washes the oil away.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g39",
+   "grup": "general",
+   "konu": "control",
+   "soru": "Which vehicle generally needs more distance to stop?",
+   "sik": [
+    "An empty truck",
+    "A fully loaded truck",
+    "Both need the same distance",
+    "The one with more axles"
+   ],
+   "aciklama": "Brakes, tires and springs are built to work best with a full load. An empty truck has less traction and can bounce and lock its wheels.",
+   "kaynak": "CDL Manual, Section 2.6"
+  },
+  {
+   "id": "g40",
+   "grup": "general",
+   "konu": "control",
+   "soru": "Why must you not coast in neutral down a grade?",
+   "sik": [
+    "You lose engine braking and control",
+    "It uses much more fuel than driving in gear",
+    "It overcharges the air tanks",
+    "It wears out the differential"
+   ],
+   "aciklama": "Out of gear, the engine cannot help hold your speed and the brakes must do all the work.",
+   "kaynak": "CDL Manual, Section 2.16"
+  },
+  {
+   "id": "g41",
+   "grup": "general",
+   "konu": "control",
+   "soru": "When should you turn off the engine retarder?",
+   "sik": [
+    "When the road is wet, icy or snowy",
+    "When you drive a long downgrade",
+    "When the truck is fully loaded",
+    "When you drive on dry pavement"
+   ],
+   "aciklama": "Retarders can make the drive wheels skid when traction is poor.",
+   "kaynak": "CDL Manual, Section 2.3"
+  },
+  {
+   "id": "g42",
+   "grup": "general",
+   "konu": "space",
+   "soru": "How far ahead should you look while driving?",
+   "sik": [
+    "12 to 15 seconds",
+    "2 to 3 seconds",
+    "4 to 6 seconds",
+    "30 to 40 seconds"
+   ],
+   "aciklama": "Look 12 to 15 seconds ahead. That is about one block at low speed and a quarter mile at highway speed.",
+   "kaynak": "CDL Manual, Section 2.4"
+  },
+  {
+   "id": "g43",
+   "grup": "general",
+   "konu": "space",
+   "soru": "You drive a 40-foot truck at 35 mph. What is the minimum following distance?",
+   "sik": [
+    "4 seconds",
+    "2 seconds",
+    "3 seconds",
+    "7 seconds"
+   ],
+   "aciklama": "Allow one second for each 10 feet of vehicle length at speeds below 40 mph.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g44",
+   "grup": "general",
+   "konu": "space",
+   "soru": "You drive a 60-foot rig at 55 mph. What is the minimum following distance?",
+   "sik": [
+    "7 seconds",
+    "3 seconds",
+    "5 seconds",
+    "6 seconds"
+   ],
+   "aciklama": "Six seconds for 60 feet, plus one second because you are going over 40 mph.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g45",
+   "grup": "general",
+   "konu": "space",
+   "soru": "How do objects look in a convex mirror?",
+   "sik": [
+    "Smaller and farther away",
+    "Larger and closer than they really are",
+    "Exactly as in a flat mirror",
+    "Upside down at the edges"
+   ],
+   "aciklama": "Convex mirrors show a wider area but make things look smaller and farther away.",
+   "kaynak": "CDL Manual, Section 2.4"
+  },
+  {
+   "id": "g46",
+   "grup": "general",
+   "konu": "space",
+   "soru": "A driver is tailgating you. What is a good response?",
+   "sik": [
+    "Increase the space in front of you",
+    "Speed up to get away",
+    "Flash your brake lights repeatedly",
+    "Brake hard once as a warning"
+   ],
+   "aciklama": "More room ahead lets you slow down gradually, so the tailgater is less likely to hit you.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g47",
+   "grup": "general",
+   "konu": "space",
+   "soru": "You need extra room to turn right from a two-lane street. What should you do?",
+   "sik": [
+    "Turn wide as you complete the turn",
+    "Swing wide to the left as you start",
+    "Back up in the intersection",
+    "Turn from the left lane"
+   ],
+   "aciklama": "Keep the rear close to the curb and swing wide while completing the turn. Swinging left first invites cars to pass on your right.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g48",
+   "grup": "general",
+   "konu": "space",
+   "soru": "You turn left and there are two left-turn lanes. Which one should you take?",
+   "sik": [
+    "The right-hand one",
+    "The left-hand one",
+    "Either one, they are equal",
+    "The one with less traffic"
+   ],
+   "aciklama": "From the inside lane you may have to swing right, where a driver on your side may not be visible.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g49",
+   "grup": "general",
+   "konu": "space",
+   "soru": "When should you begin to turn left at an intersection?",
+   "sik": [
+    "After you reach the center of it",
+    "As soon as you enter it",
+    "Before you enter it",
+    "When the rear axle reaches the line"
+   ],
+   "aciklama": "If you turn too soon, off-tracking can make the left side of your vehicle hit another vehicle.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g50",
+   "grup": "general",
+   "konu": "space",
+   "soru": "Why is an empty van riskier than a loaded one under a low bridge?",
+   "sik": [
+    "It rides higher",
+    "It is wider",
+    "It moves faster",
+    "It brakes harder"
+   ],
+   "aciklama": "An empty van sits higher on its springs, so a clearance you passed with a load may be too low when empty.",
+   "kaynak": "CDL Manual, Section 2.7"
+  },
+  {
+   "id": "g51",
+   "grup": "general",
+   "konu": "space",
+   "soru": "You stop on a one-way or divided highway. Where do the warning triangles go?",
+   "sik": [
+    "10, 100 and 200 feet toward approaching traffic",
+    "10, 50 and 75 feet toward approaching traffic",
+    "100 feet ahead and 100 feet behind",
+    "All three within 10 feet of the bumper"
+   ],
+   "aciklama": "On a divided or one-way road all traffic comes from behind, so all three go on that side.",
+   "kaynak": "CDL Manual, Section 2.5"
+  },
+  {
+   "id": "g52",
+   "grup": "general",
+   "konu": "space",
+   "soru": "You stop on a two-lane road with traffic in both directions. Where do the triangles go?",
+   "sik": [
+    "10 feet, 100 feet behind and 100 feet ahead",
+    "10 feet, 100 feet and 200 feet, all behind the vehicle",
+    "50 feet behind and 50 feet ahead only",
+    "200 feet ahead only"
+   ],
+   "aciklama": "Traffic comes from both directions, so warn both sides.",
+   "kaynak": "CDL Manual, Section 2.5"
+  },
+  {
+   "id": "g53",
+   "grup": "general",
+   "konu": "space",
+   "soru": "How soon must you put out emergency warning devices after stopping on the road?",
+   "sik": [
+    "Within 10 minutes",
+    "Within 20 minutes",
+    "Within 30 minutes",
+    "Only after dark"
+   ],
+   "aciklama": "Put them out within 10 minutes when you stop on a road or shoulder.",
+   "kaynak": "CDL Manual, Section 2.5"
+  },
+  {
+   "id": "g54",
+   "grup": "general",
+   "konu": "space",
+   "soru": "When should you check your mirrors for a lane change?",
+   "sik": [
+    "Before, during and after the change",
+    "Once, after the change is finished",
+    "Only when another vehicle honks",
+    "Only before you signal"
+   ],
+   "aciklama": "Traffic changes quickly. Check before, right after signaling, after starting and after finishing the change.",
+   "kaynak": "CDL Manual, Section 2.4"
+  },
+  {
+   "id": "g55",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "When should you dim your high beams for an oncoming vehicle?",
+   "sik": [
+    "Within 500 feet",
+    "Within 100 feet",
+    "Within 200 feet",
+    "Within 300 feet"
+   ],
+   "aciklama": "Dim your lights before they bother other drivers, within 500 feet of an oncoming vehicle or one you are following.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g56",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "About how far ahead do low beams let you see?",
+   "sik": [
+    "About 250 feet",
+    "About 100 feet",
+    "About 500 feet",
+    "About 750 feet"
+   ],
+   "aciklama": "Low beams show about 250 feet, high beams about 350 to 500 feet.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g57",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "Which lights should you use in fog?",
+   "sik": [
+    "Low beams and fog lights",
+    "High beams only",
+    "Parking lights only",
+    "High beams and flashers"
+   ],
+   "aciklama": "High beams reflect off the fog and make it harder to see. The best choice is to stop until the fog clears.",
+   "kaynak": "CDL Manual, Section 2.12"
+  },
+  {
+   "id": "g58",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "An oncoming driver does not dim the high beams. Where should you look?",
+   "sik": [
+    "Toward the right edge of your lane",
+    "Straight at the lights",
+    "Toward the center line",
+    "Down at the dashboard"
+   ],
+   "aciklama": "Look slightly to the right and follow the edge line until the vehicle has passed.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g59",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "In very hot weather, how often should you check your tires?",
+   "sik": [
+    "Every 2 hours or 100 miles",
+    "Every 4 hours or 250 miles",
+    "Every 6 hours or 350 miles",
+    "Once at the end of the day"
+   ],
+   "aciklama": "Heat raises tire pressure and can cause a blowout or fire.",
+   "kaynak": "CDL Manual, Section 2.14"
+  },
+  {
+   "id": "g60",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "A tire is hot and its pressure has gone up. Should you let air out?",
+   "sik": [
+    "No, it will be too low once the tire cools",
+    "Yes, until it reads the cold pressure",
+    "Yes, but only in the steer tires",
+    "Yes, about 10 psi each hour"
+   ],
+   "aciklama": "Stop and let the tire cool. Bled tires will be underinflated when they are cold.",
+   "kaynak": "CDL Manual, Section 2.14"
+  },
+  {
+   "id": "g61",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "What does \"bleeding tar\" mean for you as a driver?",
+   "sik": [
+    "The road surface can be very slippery",
+    "The tires will grip better",
+    "The brakes will stay cooler",
+    "The road is closed to trucks"
+   ],
+   "aciklama": "In heat, tar can rise to the surface. Those spots are very slippery.",
+   "kaynak": "CDL Manual, Section 2.14"
+  },
+  {
+   "id": "g62",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "Water has got into your brakes. How do you help dry them?",
+   "sik": [
+    "Brake lightly in a low gear while driving slowly",
+    "Pump the pedal hard ten times while parked",
+    "Set the parking brake and wait an hour",
+    "Drive at highway speed without braking"
+   ],
+   "aciklama": "Light pressure for a short distance heats the brakes and dries them. Then make a test stop when it is safe.",
+   "kaynak": "CDL Manual, Section 2.13"
+  },
+  {
+   "id": "g63",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "What is the main way to control speed on a long, steep downgrade?",
+   "sik": [
+    "The braking effect of the engine in a low gear",
+    "Light, constant pressure on the brake pedal",
+    "The parking brake",
+    "Shifting to neutral now and then"
+   ],
+   "aciklama": "Use the engine as the primary control and save the service brakes.",
+   "kaynak": "CDL Manual, Section 2.16"
+  },
+  {
+   "id": "g64",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "On a downgrade your safe speed is 40 mph. How do you use the brakes?",
+   "sik": [
+    "Brake to 35 mph, release, repeat at 40",
+    "Hold light pressure all the way down the grade",
+    "Brake to a full stop every mile",
+    "Brake only once you pass 50 mph"
+   ],
+   "aciklama": "Brake firmly for about three seconds to drop 5 mph below the safe speed, then release.",
+   "kaynak": "CDL Manual, Section 2.16"
+  },
+  {
+   "id": "g65",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "You must stop at a railroad crossing. How far from the nearest rail do you stop?",
+   "sik": [
+    "15 to 50 feet",
+    "5 to 10 feet",
+    "50 to 100 feet",
+    "100 to 150 feet"
+   ],
+   "aciklama": "Stop no closer than 15 feet and no farther than 50 feet from the nearest rail.",
+   "kaynak": "CDL Manual, Section 2.15"
+  },
+  {
+   "id": "g66",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "About how long does a typical tractor-trailer need to clear a single railroad track?",
+   "sik": [
+    "At least 14 seconds",
+    "At least 3 seconds",
+    "At least 5 seconds",
+    "At least 8 seconds"
+   ],
+   "aciklama": "It needs at least 14 seconds for a single track and more than 15 seconds for a double track.",
+   "kaynak": "CDL Manual, Section 2.15"
+  },
+  {
+   "id": "g67",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "Why should you not shift gears while crossing railroad tracks?",
+   "sik": [
+    "You could stall on the tracks",
+    "It damages the rails",
+    "It sets off the crossing signals",
+    "It uses up air pressure"
+   ],
+   "aciklama": "A missed gear can leave you stopped on the tracks.",
+   "kaynak": "CDL Manual, Section 2.15"
+  },
+  {
+   "id": "g68",
+   "grup": "general",
+   "konu": "conditions",
+   "soru": "In winter driving, which places are likely to freeze first?",
+   "sik": [
+    "Bridges and overpasses",
+    "Roads through towns",
+    "Roads in full sunlight",
+    "Uphill lanes"
+   ],
+   "aciklama": "Cold air reaches a bridge from above and below, so ice forms there first.",
+   "kaynak": "CDL Manual, Section 2.13"
+  },
+  {
+   "id": "g69",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "What are the four main causes of skids?",
+   "sik": [
+    "Braking, steering or accelerating too hard, and speeding",
+    "Worn mirrors, low fuel, heavy cargo and very long trips",
+    "A cold engine, high gear, a tall load and crosswind",
+    "Low oil, bright sun, soft springs and old tires"
+   ],
+   "aciklama": "Most serious skids come from driving too fast for the road conditions.",
+   "kaynak": "CDL Manual, Section 2.19"
+  },
+  {
+   "id": "g70",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "Your drive wheels lock and skid because you braked too hard. What first?",
+   "sik": [
+    "Stop braking",
+    "Brake harder",
+    "Shift to a higher gear",
+    "Set the parking brake"
+   ],
+   "aciklama": "Release the brakes so the rear wheels can roll again, then counter-steer as the vehicle turns back.",
+   "kaynak": "CDL Manual, Section 2.19"
+  },
+  {
+   "id": "g71",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "The front wheels are skidding and the truck goes straight although you turn the wheel. What should you do?",
+   "sik": [
+    "Ease off the wheel and the brake",
+    "Turn the wheel farther until it responds",
+    "Accelerate to pull the front around",
+    "Brake hard and hold the pedal"
+   ],
+   "aciklama": "Stop turning so sharply and stop braking so hard until the front tires grip again.",
+   "kaynak": "CDL Manual, Section 2.19"
+  },
+  {
+   "id": "g72",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "A front tire blows out at highway speed. What should you do?",
+   "sik": [
+    "Hold the wheel firmly and stay off the brake",
+    "Brake as hard as you can",
+    "Steer sharply onto the shoulder",
+    "Shift to neutral and set the parking brake"
+   ],
+   "aciklama": "Braking right after a tire failure can make you lose control. Slow down first, then brake gently and pull off.",
+   "kaynak": "CDL Manual, Section 2.17"
+  },
+  {
+   "id": "g73",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "Your hydraulic brakes fail on level ground. What should you try first?",
+   "sik": [
+    "Downshift and pump the pedal",
+    "Turn off the engine",
+    "Open the door and jump",
+    "Steer into the median barrier"
+   ],
+   "aciklama": "A lower gear slows the vehicle, and pumping sometimes builds enough hydraulic pressure to stop.",
+   "kaynak": "CDL Manual, Section 2.17"
+  },
+  {
+   "id": "g74",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "What should you do if your brakes fail on a long downgrade with an escape ramp?",
+   "sik": [
+    "Use the escape ramp",
+    "Keep going to the bottom",
+    "Turn around on the shoulder",
+    "Shift to neutral"
+   ],
+   "aciklama": "Escape ramps are built to stop a runaway vehicle safely.",
+   "kaynak": "CDL Manual, Section 2.17"
+  },
+  {
+   "id": "g75",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "Your right wheels drop off the pavement onto a clear shoulder. What is the safest response?",
+   "sik": [
+    "Stay on the shoulder until you slow down",
+    "Steer back sharply before you lose any speed",
+    "Brake hard at once with the wheel turned",
+    "Speed up and edge back slowly"
+   ],
+   "aciklama": "If the shoulder is clear, let the vehicle slow, stop, and return to the road when it is safe.",
+   "kaynak": "CDL Manual, Section 2.17"
+  },
+  {
+   "id": "g76",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "What does ABS do for you?",
+   "sik": [
+    "It helps keep the wheels from locking so you can steer",
+    "It always shortens the stopping distance",
+    "It lets you follow other vehicles more closely",
+    "It replaces the need for brake adjustment"
+   ],
+   "aciklama": "ABS keeps steering control during hard braking. It does not always shorten the stop.",
+   "kaynak": "CDL Manual, Section 2.18"
+  },
+  {
+   "id": "g77",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "The yellow ABS lamp stays on while you drive. What does it mean?",
+   "sik": [
+    "ABS may not work, but regular brakes do",
+    "You have no brakes at all and must stop at once",
+    "The parking brake is dragging on one axle",
+    "The air tanks are full"
+   ],
+   "aciklama": "Drive with care, brake as you would without ABS and have the system serviced soon.",
+   "kaynak": "CDL Manual, Section 2.18"
+  },
+  {
+   "id": "g78",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "Which extinguisher suits an electrical fire?",
+   "sik": [
+    "B:C or A:B:C",
+    "Water",
+    "Class A only",
+    "Class D only"
+   ],
+   "aciklama": "Water on an electrical fire can shock you. Use a B:C or A:B:C extinguisher.",
+   "kaynak": "CDL Manual, Section 2.21"
+  },
+  {
+   "id": "g79",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "How should you use a fire extinguisher?",
+   "sik": [
+    "Aim at the base of the fire from upwind",
+    "Aim at the top of the flames",
+    "Stand downwind and close to the fire",
+    "Spray the smoke first"
+   ],
+   "aciklama": "Stay as far away as you can, keep the wind at your back and aim at the source.",
+   "kaynak": "CDL Manual, Section 2.21"
+  },
+  {
+   "id": "g80",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "Your cargo van trailer is on fire inside. What should you do with the doors?",
+   "sik": [
+    "Keep them shut",
+    "Open them wide to let out smoke",
+    "Open one door for air",
+    "Open them and pour in water"
+   ],
+   "aciklama": "Opening the doors gives the fire more oxygen.",
+   "kaynak": "CDL Manual, Section 2.21"
+  },
+  {
+   "id": "g81",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "Your vehicle is on fire on the road. Where should you park it?",
+   "sik": [
+    "In an open area, away from others",
+    "In the nearest service station with extinguishers",
+    "Under the nearest bridge",
+    "Beside other trucks at a rest area"
+   ],
+   "aciklama": "Keep the fire away from anything that could also burn, and never pull into a service station.",
+   "kaynak": "CDL Manual, Section 2.21"
+  },
+  {
+   "id": "g82",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "At a crash scene, what should you do first?",
+   "sik": [
+    "Protect the area",
+    "Take photos for your insurer",
+    "Move every injured person",
+    "Discuss who was at fault"
+   ],
+   "aciklama": "Prevent another crash first, then notify the authorities, then care for the injured.",
+   "kaynak": "CDL Manual, Section 2.20"
+  },
+  {
+   "id": "g83",
+   "grup": "general",
+   "konu": "emergencies",
+   "soru": "When should you move a badly injured person at a crash?",
+   "sik": [
+    "Only if fire or traffic threatens them",
+    "Always, to clear the road for other vehicles",
+    "Only if they ask you to",
+    "After giving them some water"
+   ],
+   "aciklama": "Moving someone can make injuries worse. Stop heavy bleeding with direct pressure and keep them warm.",
+   "kaynak": "CDL Manual, Section 2.20"
+  },
+  {
+   "id": "g84",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "Who is responsible for making sure the cargo is not overloaded?",
+   "sik": [
+    "The driver",
+    "The receiver of the freight",
+    "The highway patrol",
+    "The truck manufacturer"
+   ],
+   "aciklama": "You must inspect the cargo, recognize overloads and make sure it is secured, even if you did not load it.",
+   "kaynak": "CDL Manual, Section 3.1"
+  },
+  {
+   "id": "g85",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "After starting a trip, when should you first recheck the cargo?",
+   "sik": [
+    "Within the first 50 miles",
+    "After the first 200 miles",
+    "After the first 300 miles",
+    "Only at the destination"
+   ],
+   "aciklama": "Check within the first 50 miles, then every 3 hours or 150 miles and after every break.",
+   "kaynak": "CDL Manual, Section 3.1"
+  },
+  {
+   "id": "g86",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "After the first check, how often should you recheck the cargo?",
+   "sik": [
+    "Every 3 hours or 150 miles",
+    "Every 6 hours or 400 miles",
+    "Every hour or 25 miles",
+    "Once a day"
+   ],
+   "aciklama": "Cargo can shift as you drive. Check it again after every break too.",
+   "kaynak": "CDL Manual, Section 3.1"
+  },
+  {
+   "id": "g87",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "What is the minimum number of tie-downs for any flatbed load?",
+   "sik": [
+    "Two",
+    "One",
+    "Three",
+    "Four"
+   ],
+   "aciklama": "There should be at least two tie-downs, however small the cargo.",
+   "kaynak": "CDL Manual, Section 3.3"
+  },
+  {
+   "id": "g88",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "How many tie-downs does a 30-foot load need at the least?",
+   "sik": [
+    "Three",
+    "One",
+    "Two",
+    "Six"
+   ],
+   "aciklama": "Use at least one tie-down for every 10 feet of cargo.",
+   "kaynak": "CDL Manual, Section 3.3"
+  },
+  {
+   "id": "g89",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "What must the combined working load limit of the tie-downs be?",
+   "sik": [
+    "At least half the weight of the cargo",
+    "At least a tenth of the weight of the cargo",
+    "At least a quarter of the weight of the cargo",
+    "Exactly 5,000 pounds for any cargo"
+   ],
+   "aciklama": "The aggregate working load limit must be at least one-half the weight of the cargo being secured.",
+   "kaynak": "CDL Manual, Section 3.3"
+  },
+  {
+   "id": "g90",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "Why is a high center of gravity dangerous?",
+   "sik": [
+    "The vehicle tips over more easily",
+    "The brakes heat up faster on short trips",
+    "The fuel runs out sooner",
+    "The tires wear unevenly"
+   ],
+   "aciklama": "Cargo piled high, or heavy cargo on top, makes a rollover more likely in curves or when you swerve.",
+   "kaynak": "CDL Manual, Section 3.2"
+  },
+  {
+   "id": "g91",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "Where should the heaviest cargo be placed?",
+   "sik": [
+    "On the bottom, under the light cargo",
+    "On top of the light cargo",
+    "All at the rear doors",
+    "All on one side"
+   ],
+   "aciklama": "Keep the center of gravity as low as you can and spread the weight.",
+   "kaynak": "CDL Manual, Section 3.2"
+  },
+  {
+   "id": "g92",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "What can too little weight on the driving axles cause?",
+   "sik": [
+    "Poor traction",
+    "Hard steering only",
+    "Better fuel mileage",
+    "Overheated steer tires"
+   ],
+   "aciklama": "The drive wheels may spin easily, especially in bad weather.",
+   "kaynak": "CDL Manual, Section 3.2"
+  },
+  {
+   "id": "g93",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "What does GVWR mean?",
+   "sik": [
+    "The loaded weight limit the maker sets for one vehicle",
+    "The actual weight of a vehicle on the scale",
+    "The weight of the cargo alone",
+    "The weight one axle puts on the road"
+   ],
+   "aciklama": "GVWR is the gross vehicle weight rating set by the manufacturer for a single vehicle.",
+   "kaynak": "CDL Manual, Section 3.2"
+  },
+  {
+   "id": "g94",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "You pick up a sealed load that you may not open. What should you check?",
+   "sik": [
+    "Gross and axle weight limits",
+    "Nothing, because the load is sealed",
+    "The quality of the goods inside",
+    "That the seal can be removed easily"
+   ],
+   "aciklama": "You cannot inspect the cargo, but you are still responsible for the weight limits.",
+   "kaynak": "CDL Manual, Section 3.4"
+  },
+  {
+   "id": "g95",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "Why are hanging meat and livestock loads risky?",
+   "sik": [
+    "They can move and make the vehicle unstable",
+    "They weigh more than any other cargo",
+    "They always require a tank endorsement",
+    "They need no securing at all"
+   ],
+   "aciklama": "Hanging meat swings and animals lean in curves. Drive slowly and use false bulkheads for a partial livestock load.",
+   "kaynak": "CDL Manual, Section 3.4"
+  },
+  {
+   "id": "g96",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "What is the front-end header board for?",
+   "sik": [
+    "It keeps cargo from hitting the cab",
+    "It keeps rain and road spray off the cargo",
+    "It improves fuel mileage",
+    "It holds the clearance lights"
+   ],
+   "aciklama": "A headerboard, or headache rack, protects you if the load shifts forward in a crash or hard stop.",
+   "kaynak": "CDL Manual, Section 3.3"
+  },
+  {
+   "id": "g97",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "What is the only cure for fatigue?",
+   "sik": [
+    "Sleep",
+    "Coffee",
+    "Fresh air",
+    "Loud music"
+   ],
+   "aciklama": "Coffee and fresh air may help for a moment, but only sleep removes fatigue.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g98",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "What sobers up a person who has been drinking?",
+   "sik": [
+    "Time",
+    "Black coffee",
+    "A long cold shower",
+    "Hard exercise"
+   ],
+   "aciklama": "The liver breaks down alcohol at a fixed rate. Nothing speeds it up.",
+   "kaynak": "CDL Manual, Section 2.22"
+  },
+  {
+   "id": "g99",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "Which drink contains the most alcohol?",
+   "sik": [
+    "They are about the same",
+    "A 12 oz glass of 5% beer",
+    "A 5 oz glass of 12% wine",
+    "A 1.5 oz shot of 80 proof liquor"
+   ],
+   "aciklama": "All three standard drinks hold about the same amount of alcohol.",
+   "kaynak": "CDL Manual, Section 2.22"
+  },
+  {
+   "id": "g100",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "What does alcohol affect first?",
+   "sik": [
+    "Judgment and self-control",
+    "Hearing",
+    "Breathing",
+    "Sense of balance"
+   ],
+   "aciklama": "Alcohol first affects the part of the brain that controls judgment, so a drinker may not notice being impaired.",
+   "kaynak": "CDL Manual, Section 2.22"
+  },
+  {
+   "id": "g101",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "You feel sleepy while driving. What is the best thing to do?",
+   "sik": [
+    "Stop in a safe place and sleep",
+    "Open the window and keep going",
+    "Turn the radio up",
+    "Drive faster to finish sooner"
+   ],
+   "aciklama": "Even a 15 to 20 minute nap helps, but only sleep fixes the problem.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g102",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "Between which hours do many heavy vehicle crashes occur because of sleepiness?",
+   "sik": [
+    "Midnight and 6 a.m.",
+    "6 a.m. and noon",
+    "Noon and 2 p.m.",
+    "4 p.m. and 8 p.m."
+   ],
+   "aciklama": "Your body wants to sleep at night. Many people do not realize how tired they are.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g103",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "Which phone use is allowed for a commercial driver on the road?",
+   "sik": [
+    "A hands-free call started with one button",
+    "Texting at a red light",
+    "Holding the phone for a short call",
+    "Dialing a full number by hand"
+   ],
+   "aciklama": "You may not text, hold a phone or press more than one button to dial. Hands-free calls still distract you.",
+   "kaynak": "CDL Manual, Section 2.9"
+  },
+  {
+   "id": "g104",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "Which statement about hands-free phones is true?",
+   "sik": [
+    "They still take your mind off the road",
+    "They are safer than not calling",
+    "They remove every distraction",
+    "They shorten your reaction time"
+   ],
+   "aciklama": "Thinking about a call is a mental distraction even with both hands on the wheel.",
+   "kaynak": "CDL Manual, Section 2.9"
+  },
+  {
+   "id": "g105",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "You are confronted by an aggressive driver. What should you do?",
+   "sik": [
+    "Stay out of the way and avoid eye contact",
+    "Speed up and hold your position",
+    "Return the gestures",
+    "Follow the driver to report the plate"
+   ],
+   "aciklama": "Swallow your pride, give way and report the driver from a safe place if you can.",
+   "kaynak": "CDL Manual, Section 2.10"
+  },
+  {
+   "id": "g106",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "Your doctor prescribes a medicine. When may you drive after taking it?",
+   "sik": [
+    "When the doctor says it will not affect safe driving",
+    "Whenever you feel fine",
+    "Only on short trips",
+    "After one night, whatever the label says"
+   ],
+   "aciklama": "Prescription drugs are allowed only if a doctor says they will not affect your ability to drive safely.",
+   "kaynak": "CDL Manual, Section 2.22"
+  },
+  {
+   "id": "g107",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "What does it mean if you cannot remember the last few miles you drove?",
+   "sik": [
+    "You are too tired to drive safely",
+    "You know the route very well",
+    "You need stronger glasses",
+    "Your speed was too low"
+   ],
+   "aciklama": "Missing exits, drifting and not remembering the last miles are warning signs of fatigue.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "g108",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "What does wearing tinted glasses at night do?",
+   "sik": [
+    "It makes it harder to see",
+    "It cuts glare with no downside",
+    "It improves depth perception",
+    "It is required for some licenses"
+   ],
+   "aciklama": "Do not wear sunglasses or tinted lenses at night. Keep your windshield clean instead.",
+   "kaynak": "CDL Manual, Section 2.11"
+  },
+  {
+   "id": "a1",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What does the air compressor governor control?",
+   "sik": [
+    "When the compressor pumps air",
+    "How hard the brake shoes press the drums",
+    "The speed of the engine downhill",
+    "The flow of air to the trailer lights"
+   ],
+   "aciklama": "The governor stops the compressor at the cut-out pressure and starts it again at the cut-in pressure.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a2",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "At about what pressure does the governor typically stop the compressor?",
+   "sik": [
+    "About 125 psi",
+    "About 60 psi",
+    "About 80 psi",
+    "About 175 psi"
+   ],
+   "aciklama": "Cut-out is around 125 psi and cut-in is around 100 psi.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a3",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What collects at the bottom of the air tanks and has to be drained?",
+   "sik": [
+    "Water and compressor oil",
+    "Brake fluid and coolant",
+    "Diesel fuel and rust",
+    "Alcohol and grease"
+   ],
+   "aciklama": "Water can freeze in cold weather and make the brakes fail.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a4",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "How often should you drain air tanks that have manual drains?",
+   "sik": [
+    "At the end of each driving day",
+    "Once a month with the other service work",
+    "At every second fuel stop",
+    "Only in freezing weather"
+   ],
+   "aciklama": "Drain manual tanks completely at the end of each driving day.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a5",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What does an alcohol evaporator do?",
+   "sik": [
+    "It keeps ice out of the air brake valves",
+    "It cools the brake drums on long downgrades",
+    "It cleans oil from the brake linings",
+    "It tests the driver for alcohol"
+   ],
+   "aciklama": "Check and fill it every day during cold weather.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a6",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "At about what pressure does the safety relief valve usually open?",
+   "sik": [
+    "150 psi",
+    "60 psi",
+    "100 psi",
+    "200 psi"
+   ],
+   "aciklama": "If the safety valve releases air, something is wrong. Have a mechanic fix it.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a7",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What must the low air pressure warning do?",
+   "sik": [
+    "Come on before air falls below 55 psi",
+    "Come on when the pressure passes 125 psi",
+    "Come on only when the engine is off",
+    "Come on after the spring brakes lock"
+   ],
+   "aciklama": "The warning must activate before tank pressure drops below 55 psi, or half the cut-out pressure on older vehicles.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a8",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What holds the spring brakes off while you drive?",
+   "sik": [
+    "Air pressure",
+    "Brake fluid",
+    "A steel cable",
+    "Engine vacuum"
+   ],
+   "aciklama": "Air pressure holds back powerful springs. If the air is removed, the springs apply the brakes.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a9",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "At what pressure range do spring brakes typically come fully on?",
+   "sik": [
+    "20 to 45 psi",
+    "60 to 80 psi",
+    "85 to 100 psi",
+    "100 to 125 psi"
+   ],
+   "aciklama": "Do not wait for that to happen. Stop as soon as the low air warning comes on.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a10",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What are the three systems in a modern air brake system?",
+   "sik": [
+    "Service, parking and emergency brakes",
+    "Front, rear and trailer brakes",
+    "Drum, disc and engine brakes",
+    "Manual, automatic and foot brakes"
+   ],
+   "aciklama": "The three systems work together in one air brake system.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a11",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What does the supply pressure gauge show?",
+   "sik": [
+    "How much pressure is in the air tanks",
+    "How hard you are pressing the pedal",
+    "How hot the brakes are",
+    "How far the push rod moves"
+   ],
+   "aciklama": "The application pressure gauge, if fitted, shows how much pressure you are applying to the brakes.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a12",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What does the application pressure gauge show?",
+   "sik": [
+    "The air pressure applied to the brakes",
+    "The air pressure left in the supply tanks",
+    "The oil pressure of the compressor",
+    "The spring pressure in the brakes"
+   ],
+   "aciklama": "If you need more and more pressure to hold the same speed, the brakes are fading. Slow down and use a lower gear.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a13",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What part changes push rod movement into movement of the S-cam?",
+   "sik": [
+    "The slack adjuster",
+    "The governor",
+    "The safety valve",
+    "The alcohol evaporator"
+   ],
+   "aciklama": "The push rod moves the slack adjuster, which twists the brake camshaft and turns the S-cam.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a14",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What does a dual air brake system have?",
+   "sik": [
+    "Two air systems with one set of controls",
+    "Two brake pedals, one for each axle group",
+    "Two parking brakes on every wheel",
+    "Two compressors that take turns"
+   ],
+   "aciklama": "One system usually works the rear axle brakes and the other works the front, so one failure does not take out both.",
+   "kaynak": "CDL Manual, Section 5.2"
+  },
+  {
+   "id": "a15",
+   "grup": "air",
+   "konu": "parts",
+   "soru": "What is the parking brake control in newer air brake vehicles?",
+   "sik": [
+    "A diamond-shaped, yellow push-pull knob",
+    "A red eight-sided foot pedal",
+    "A blue lever on the steering column",
+    "A green switch under the dash"
+   ],
+   "aciklama": "Pull it out to set the parking brakes, push it in to release them.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a16",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "How long should dual air systems take to build from 85 to 100 psi at operating rpm?",
+   "sik": [
+    "Within 45 seconds",
+    "Within 10 seconds",
+    "Within 3 minutes",
+    "Within 5 minutes"
+   ],
+   "aciklama": "If pressure builds too slowly it may drop too low while you drive. Do not drive until it is fixed.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a17",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "A single vehicle has its engine off and the brakes released. What is the most air it may lose in one minute?",
+   "sik": [
+    "Less than 2 psi",
+    "Less than 4 psi",
+    "Less than 6 psi",
+    "Less than 10 psi"
+   ],
+   "aciklama": "The limit is under 2 psi for single vehicles and under 3 psi for combinations.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a18",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "You hold the brake pedal down with the engine off. What is the limit for air loss in a single vehicle?",
+   "sik": [
+    "3 psi in one minute",
+    "1 psi in one minute",
+    "6 psi in one minute",
+    "10 psi in one minute"
+   ],
+   "aciklama": "With brakes applied the limit is 3 psi for single vehicles and 4 psi for combinations.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a19",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "A combination vehicle has its engine off and the brakes applied. What is the most air it may lose in one minute?",
+   "sik": [
+    "4 psi",
+    "1 psi",
+    "2 psi",
+    "8 psi"
+   ],
+   "aciklama": "Combinations have more lines and connections, so 4 psi is allowed with the brakes applied.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a20",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "How do you test the low pressure warning signal?",
+   "sik": [
+    "Key on, pump the brakes until it comes on",
+    "Drive until the pressure drops by itself",
+    "Listen for the safety valve to open at 150 psi",
+    "Hold the pedal down for five minutes"
+   ],
+   "aciklama": "Step on and off the brake pedal to lower tank pressure. The warning must come on before it falls below 55 psi.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a21",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "How do you check that the spring brakes come on automatically?",
+   "sik": [
+    "Keep pumping the pedal to lower the air",
+    "Pull the parking knob while rolling at 30 mph",
+    "Fill the tanks until the safety valve opens",
+    "Turn the steering wheel fully left"
+   ],
+   "aciklama": "The parking brake knob should pop out at about 20 to 45 psi on most vehicles.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a22",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "You check manual slack adjusters by pulling on them. How much play means adjustment is needed?",
+   "sik": [
+    "More than about 1 inch",
+    "More than about 1/8 inch",
+    "More than about 1/4 inch",
+    "More than about 3 inches"
+   ],
+   "aciklama": "Park on level ground, chock the wheels and release the parking brakes before you check.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a23",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "What should you do before checking slack adjusters?",
+   "sik": [
+    "Chock the wheels and release the parking brakes",
+    "Set the parking brakes and start the engine",
+    "Drain the air tanks completely",
+    "Heat the brakes with several stops"
+   ],
+   "aciklama": "The parking brakes must be off so the adjusters can move, and chocks keep the vehicle from rolling.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a24",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "What is unsafe on a brake drum?",
+   "sik": [
+    "Cracks over half the friction area width",
+    "Light dust and dried mud on the outer surface",
+    "A surface that is warm after a stop",
+    "A thin film of surface rust"
+   ],
+   "aciklama": "Drums must not have cracks longer than one-half the width of the friction area.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a25",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "What should you find when you check brake linings?",
+   "sik": [
+    "They are not loose and have no oil or grease",
+    "They are soaked with a little oil",
+    "They are thinner than a coin",
+    "They touch the wheel rim"
+   ],
+   "aciklama": "Linings must not be loose, soaked with oil or grease, or dangerously thin.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a26",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "How do you test the service brakes before you drive?",
+   "sik": [
+    "Move at about 5 mph and brake firmly",
+    "Brake hard at 40 mph",
+    "Press the pedal while parked",
+    "Pull the parking knob at 20 mph"
+   ],
+   "aciklama": "Notice any pulling to one side, unusual feel or delayed stopping.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a27",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "How do you test the parking brake?",
+   "sik": [
+    "Gently pull against it in a low gear",
+    "Set it at highway speed",
+    "Press the brake pedal with it set",
+    "Kick the rear tires"
+   ],
+   "aciklama": "The parking brake should hold the vehicle in place.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a28",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "Automatic slack adjusters keep going out of adjustment. What should you do?",
+   "sik": [
+    "Have a qualified shop find and fix the cause",
+    "Adjust them by hand before every trip",
+    "Ignore it, since they are automatic",
+    "Replace the brake pedal"
+   ],
+   "aciklama": "Manual adjustment only hides the problem. Something else in the brakes is usually wrong.",
+   "kaynak": "CDL Manual, Section 5.3"
+  },
+  {
+   "id": "a29",
+   "grup": "air",
+   "konu": "checks",
+   "soru": "Both air gauges in a dual system must show at least how much before you drive?",
+   "sik": [
+    "100 psi",
+    "40 psi",
+    "60 psi",
+    "150 psi"
+   ],
+   "aciklama": "Give the compressor time to build at least 100 psi in both the primary and secondary systems.",
+   "kaynak": "CDL Manual, Section 5.2"
+  },
+  {
+   "id": "a30",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "What is brake lag?",
+   "sik": [
+    "The time air takes to reach the brakes",
+    "The time you take to see and react to a hazard",
+    "The time brakes need to cool down",
+    "The time ABS needs to start up"
+   ],
+   "aciklama": "Air must flow through the lines after you press the pedal. Hydraulic brakes work almost instantly.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a31",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "How long does air brake lag take?",
+   "sik": [
+    "About half a second or more",
+    "About 3 seconds",
+    "About 5 seconds",
+    "There is no lag with good brakes"
+   ],
+   "aciklama": "Half a second at 55 mph adds about 32 feet to your stopping distance.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a32",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "Total stopping distance with air brakes at 55 mph is over how many feet?",
+   "sik": [
+    "450 feet",
+    "150 feet",
+    "250 feet",
+    "350 feet"
+   ],
+   "aciklama": "Perception, reaction, brake lag and braking distance add up to over 450 feet.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a33",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "What is stab braking?",
+   "sik": [
+    "Brake fully, release on lockup, then brake again",
+    "Hold the pedal down hard until the vehicle has stopped",
+    "Tap the pedal lightly ten times a second",
+    "Set the parking brake and press the pedal"
+   ],
+   "aciklama": "Do not reapply until the wheels start rolling, which can take up to one second.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a34",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "What is controlled braking?",
+   "sik": [
+    "Braking hard without locking the wheels",
+    "Pumping the pedal quickly in ice and snow",
+    "Using the parking brake with the pedal",
+    "Letting the engine do all of the braking"
+   ],
+   "aciklama": "Keep steering movements small. If you need to turn more or the wheels lock, release the brakes.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a35",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "Air pressure is low and the warning comes on while you drive. What should you do?",
+   "sik": [
+    "Stop and park safely as soon as you can",
+    "Drive on to the next town with a repair shop",
+    "Pump the brakes to raise the pressure",
+    "Turn off the warning and slow down"
+   ],
+   "aciklama": "You may have a leak. Stop while you still have air to control the brakes.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a36",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "Why should you not press the brake pedal with the spring brakes on?",
+   "sik": [
+    "The combined force can damage the brakes",
+    "The air tanks would fill past their safe limit",
+    "The engine could stall",
+    "The low air warning would stay on"
+   ],
+   "aciklama": "Spring force and air pressure together can damage the brake parts. Many systems prevent it, but do not rely on that.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a37",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "When should you avoid using the parking brakes?",
+   "sik": [
+    "When brakes are very hot, or wet in freezing weather",
+    "When the vehicle is fully loaded and parked on level ground",
+    "When you use wheel chocks as well",
+    "When you leave the cab for a minute"
+   ],
+   "aciklama": "Hot brakes can be damaged and wet brakes can freeze. Use wheel chocks instead.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a38",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "When you park a vehicle that has air brakes, what should you use?",
+   "sik": [
+    "The parking brake, except in special cases",
+    "The brake pedal with a block on it",
+    "A low gear only",
+    "The trailer hand valve"
+   ],
+   "aciklama": "Always use the parking brake unless the brakes are very hot, or wet in freezing weather.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a39",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "What makes brakes fade?",
+   "sik": [
+    "Heat from using them too much",
+    "Too much air in the tanks",
+    "Cold weather",
+    "Driving in a low gear"
+   ],
+   "aciklama": "Heat expands the drums and changes the linings, so the brakes lose stopping power.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a40",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "One brake is out of adjustment. What happens on a long downgrade?",
+   "sik": [
+    "The other brakes overheat and can fade",
+    "The other brakes work better",
+    "The engine brake stops working",
+    "Nothing, as one brake does not matter"
+   ],
+   "aciklama": "The remaining brakes must do more of the work, so check adjustment often.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a41",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "You keep the front brake limiting valve on an older truck in which position?",
+   "sik": [
+    "Normal",
+    "Slippery",
+    "Off",
+    "Half"
+   ],
+   "aciklama": "The \"slippery\" setting cuts front braking power by half. Front brakes help you stop safely in all conditions.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a42",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "What is true about front wheel braking?",
+   "sik": [
+    "It is good under all conditions",
+    "It should be avoided on snow",
+    "It works only when empty",
+    "It causes jackknifing"
+   ],
+   "aciklama": "Tests have shown that front wheel skids from braking are unlikely, even on ice.",
+   "kaynak": "CDL Manual, Section 5.1"
+  },
+  {
+   "id": "a43",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "You are away from the vehicle for a short time. What should you do?",
+   "sik": [
+    "Set the parking brake and take the key",
+    "Leave it running with the pedal blocked",
+    "Rely on the air pressure to hold it",
+    "Leave it in neutral on level ground"
+   ],
+   "aciklama": "Never leave the vehicle unattended without setting the parking brake or chocking the wheels.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "a44",
+   "grup": "air",
+   "konu": "driving",
+   "soru": "Your vehicle has ABS on all axles. How should you brake?",
+   "sik": [
+    "As you normally would",
+    "Pump the pedal quickly and firmly",
+    "Use only the parking brake",
+    "Lock the wheels, then steer"
+   ],
+   "aciklama": "Use only the braking force you need and stay in control. ABS steps in if a wheel is about to lock.",
+   "kaynak": "CDL Manual, Section 5.4"
+  },
+  {
+   "id": "c1",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "How much more likely is a fully loaded rig to roll over in a crash than an empty one?",
+   "sik": [
+    "About 10 times",
+    "About 2 times",
+    "About 3 times",
+    "About 5 times"
+   ],
+   "aciklama": "More weight raises the center of gravity. Keep cargo low and drive slowly around turns.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c2",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "Which trailer in a set of triples has the highest \"crack-the-whip\" effect?",
+   "sik": [
+    "The last one",
+    "The first one",
+    "The middle one",
+    "All three the same"
+   ],
+   "aciklama": "Rearward amplification is greatest at the back. The last trailer of triples is 3.5 times as likely to roll as the tractor.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c3",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "How can you prevent a rollover?",
+   "sik": [
+    "Keep cargo low and slow down for turns",
+    "Load the heaviest cargo near the roof of the trailer",
+    "Take ramps at the posted speed",
+    "Steer quickly to correct small drifts"
+   ],
+   "aciklama": "Quick steering and high cargo are the main causes of rollovers in combination vehicles.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c4",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "What is the best way to tell that your trailer has started to skid?",
+   "sik": [
+    "Look in your mirrors",
+    "Listen to the engine",
+    "Feel the brake pedal",
+    "Watch the air gauge"
+   ],
+   "aciklama": "Check the trailer in the mirrors whenever you brake hard. A jackknife is hard to stop once the trailer swings out.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c5",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "Your trailer wheels are skidding. What should you do first?",
+   "sik": [
+    "Release the brakes",
+    "Use the trailer hand brake",
+    "Turn sharply toward the skid",
+    "Accelerate hard"
+   ],
+   "aciklama": "Let the wheels grip the road again. The hand brake would lock them and make the skid worse.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c6",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "What is off-tracking?",
+   "sik": [
+    "The rear wheels cut a shorter path",
+    "The trailer sways from side to side in wind",
+    "The tractor pulls to the right when braking",
+    "The load shifts to one side of the trailer"
+   ],
+   "aciklama": "The longer the vehicle, the more it off-tracks in a turn.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c7",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "You are backing with a trailer and want it to go left. Which way do you first turn the steering wheel?",
+   "sik": [
+    "To the right",
+    "To the left",
+    "Keep it straight",
+    "It does not matter"
+   ],
+   "aciklama": "Turn the wheel opposite to the direction you want the trailer to go, then follow the trailer.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c8",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "The trailer drifts while you are backing. How do you correct it?",
+   "sik": [
+    "Turn the top of the wheel toward the drift",
+    "Turn the wheel away from the drift",
+    "Speed up to straighten it",
+    "Set the trailer hand brake"
+   ],
+   "aciklama": "Correct as soon as you see the drift in the mirrors. Pull forward if you need to reposition.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c9",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "What is true about stopping an empty combination vehicle?",
+   "sik": [
+    "It can take longer than when loaded",
+    "It takes half the loaded distance",
+    "It is the same as for a car",
+    "It needs no following distance"
+   ],
+   "aciklama": "Light loads give poor traction, so the wheels can lock and the trailer can swing out.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c10",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "Which trailer type is most likely to get stuck on a raised railroad crossing?",
+   "sik": [
+    "A low-slung trailer such as a car carrier",
+    "A standard dry van",
+    "A tall refrigerated trailer",
+    "An empty flatbed with high axles"
+   ],
+   "aciklama": "Lowboys, car carriers and moving vans hang low. A tractor with a single axle and a long trailer can also get stuck.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c11",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "When should you use the trailer hand valve?",
+   "sik": [
+    "Only to test the trailer brakes",
+    "When parking on a hill",
+    "To slow down on ice",
+    "To straighten a jackknife"
+   ],
+   "aciklama": "Using it while driving can make the trailer skid. Never use it for parking, because the air could leak out.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c12",
+   "grup": "combo",
+   "konu": "driving",
+   "soru": "Why should you make gentle steering movements when pulling a trailer?",
+   "sik": [
+    "A sudden movement can tip the trailer",
+    "It keeps the air lines from wearing out and leaking",
+    "It saves tire tread on the tractor",
+    "It is only needed when empty"
+   ],
+   "aciklama": "Follow far enough behind others and look far ahead, so you never have to swerve.",
+   "kaynak": "CDL Manual, Section 6.1"
+  },
+  {
+   "id": "c13",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What color is the emergency air line usually?",
+   "sik": [
+    "Red",
+    "Blue",
+    "Green",
+    "Yellow"
+   ],
+   "aciklama": "The emergency or supply line is red. The service or control line is blue.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c14",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What color is the service air line usually?",
+   "sik": [
+    "Blue",
+    "Red",
+    "Black",
+    "Orange"
+   ],
+   "aciklama": "The service line carries air controlled by the foot brake or the trailer hand brake.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c15",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What are glad hands?",
+   "sik": [
+    "Couplers that connect the air lines",
+    "Hand signals used while backing",
+    "Levers that raise the landing gear",
+    "Handles for climbing into the cab"
+   ],
+   "aciklama": "They connect service and emergency lines from the tractor to the trailer.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c16",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What does the tractor protection valve do?",
+   "sik": [
+    "Keeps air in the tractor after a trailer breakaway",
+    "Keeps the tractor from rolling over in a sharp curve",
+    "Limits the air pressure used on the front axle",
+    "Protects the compressor from low oil"
+   ],
+   "aciklama": "It closes automatically when pressure is low, usually between 20 and 45 psi.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c17",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What color and shape is the trailer air supply control knob?",
+   "sik": [
+    "Red, eight-sided",
+    "Yellow, diamond-shaped",
+    "Blue, square",
+    "Green, round"
+   ],
+   "aciklama": "Push it in to supply air to the trailer. Pull it out to shut the air off and put on the trailer emergency brakes.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c18",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What happens if the emergency line breaks?",
+   "sik": [
+    "The trailer emergency brakes come on",
+    "The trailer brakes stay off",
+    "The service brakes work harder",
+    "Only the brake lights fail"
+   ],
+   "aciklama": "The loss of pressure makes the tractor protection valve close and the trailer emergency brakes apply.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c19",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "The service line comes apart while you drive. When will you notice?",
+   "sik": [
+    "When you try to brake",
+    "At once, the trailer brakes lock",
+    "When you change gears",
+    "When the engine is shut off"
+   ],
+   "aciklama": "Nothing may happen until you press the brakes. Then air leaks out quickly and the emergency brakes come on.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c20",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What can happen if you cross the air lines on a trailer without spring brakes?",
+   "sik": [
+    "You could have no trailer brakes",
+    "The trailer brakes would lock at once and stay on",
+    "The tractor brakes would stop working",
+    "Nothing, either line works for both"
+   ],
+   "aciklama": "Air would go to the service line instead of charging the trailer tanks. Always test the trailer brakes.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c21",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What is the purpose of dummy couplers?",
+   "sik": [
+    "To keep dirt and water out of the lines",
+    "To hold the electrical cord while you are driving",
+    "To replace a broken glad hand",
+    "To lock the fifth wheel jaws"
+   ],
+   "aciklama": "If the vehicle has no dummy couplers, you can sometimes lock the two glad hands together.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c22",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "Where is the yellow ABS lamp on a trailer?",
+   "sik": [
+    "On the left side, front or rear corner",
+    "On the roof, in the center",
+    "On the right door",
+    "Under the kingpin"
+   ],
+   "aciklama": "Trailers with ABS have a yellow malfunction lamp on the left side.",
+   "kaynak": "CDL Manual, Section 6.3"
+  },
+  {
+   "id": "c23",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "Which shut-off valve on the last trailer must be closed?",
+   "sik": [
+    "The one at the rear of the trailer",
+    "The one at the front of the trailer",
+    "The valve on the air tank gauge",
+    "None, every valve must be open"
+   ],
+   "aciklama": "If the rear valve of the last trailer is open, air escapes. All other shut-off valves should be open.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c24",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "What do you do with the trailer wheels when a trailer has no spring brakes?",
+   "sik": [
+    "Chock them when you park",
+    "Leave them free to roll",
+    "Lock them with the hand valve",
+    "Lower their tire pressure"
+   ],
+   "aciklama": "The emergency brakes hold only while there is air in the trailer tank, so the trailer could roll away.",
+   "kaynak": "CDL Manual, Section 6.2"
+  },
+  {
+   "id": "c25",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "How high should the trailer be before you back the tractor under it?",
+   "sik": [
+    "Slightly lower than the fifth wheel",
+    "About a foot higher than the fifth wheel",
+    "Two inches above the top of the tires",
+    "At any height, since the plate adjusts"
+   ],
+   "aciklama": "If it is too low the tractor may hit the trailer nose. If it is too high it may not couple correctly.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c26",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "How should you position the tractor before coupling?",
+   "sik": [
+    "Directly in front of the trailer",
+    "At a slight angle to the trailer",
+    "At a right angle to the trailer",
+    "Beside the landing gear"
+   ],
+   "aciklama": "Backing at an angle could push the trailer sideways and break the landing gear.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c27",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "Which way must the fifth wheel be tilted for coupling?",
+   "sik": [
+    "Down toward the rear of the tractor",
+    "Up toward the rear of the tractor",
+    "To the left",
+    "It must be level and locked"
+   ],
+   "aciklama": "Also check that the jaws are open and the safety unlocking handle is in the automatic lock position.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c28",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "After coupling, what should the space between the upper and lower fifth wheel be?",
+   "sik": [
+    "None",
+    "About half an inch",
+    "About one inch",
+    "About two inches"
+   ],
+   "aciklama": "Any gap means something is wrong. The kingpin may be on top of the closed jaws.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c29",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "Where should the fifth wheel jaws close?",
+   "sik": [
+    "Around the shank of the kingpin",
+    "Around the head of the kingpin",
+    "Around the trailer frame",
+    "Around the landing gear leg"
+   ],
+   "aciklama": "Go under the trailer and use a flashlight to look.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c30",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "How do you test that the connection is secure?",
+   "sik": [
+    "Pull forward gently with trailer brakes locked",
+    "Drive at 30 mph and brake hard to feel for movement",
+    "Push the trailer backward 10 feet",
+    "Lift the trailer with the landing gear"
+   ],
+   "aciklama": "Pull gently in low gear while the trailer brakes are still locked.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c31",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "How far should you raise the landing gear before driving?",
+   "sik": [
+    "All the way up",
+    "Halfway up",
+    "Just clear of the ground",
+    "Until the crank feels heavy"
+   ],
+   "aciklama": "Never drive with the landing gear partly raised. It can catch on railroad tracks or other things.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c32",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "What should you do with the crank handle after raising the landing gear?",
+   "sik": [
+    "Fold it and secure it",
+    "Leave it hanging",
+    "Take it into the cab",
+    "Tie it to the air lines"
+   ],
+   "aciklama": "A loose handle can swing out and hit something.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c33",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "You uncouple a loaded trailer. What do you do when the landing gear touches the ground?",
+   "sik": [
+    "Give the crank a few extra turns",
+    "Raise it back up by about one inch",
+    "Pull the tractor out at once",
+    "Release the trailer brakes"
+   ],
+   "aciklama": "This takes some weight off the tractor and makes it easier to unlatch and couple again.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c34",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "When uncoupling, how far do you first pull the tractor?",
+   "sik": [
+    "Until the fifth wheel clears the trailer",
+    "A full tractor length away from the trailer",
+    "Only until the air lines are tight",
+    "Until the landing gear leaves the ground"
+   ],
+   "aciklama": "Stop with the tractor frame still under the trailer, so it cannot fall if the landing gear sinks or collapses.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c35",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "Before you back under a trailer, what should the trailer brakes be?",
+   "sik": [
+    "Locked",
+    "Released",
+    "Disconnected",
+    "Half applied"
+   ],
+   "aciklama": "Make sure the trailer cannot roll while you back under it.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "c36",
+   "grup": "combo",
+   "konu": "coupling",
+   "soru": "Which line do you hook up when you first connect the air lines?",
+   "sik": [
+    "Emergency line to the emergency glad hand",
+    "Service line to the emergency glad hand",
+    "Electrical cord to the service glad hand",
+    "Either line to either glad hand"
+   ],
+   "aciklama": "Check both seals and make sure the red line goes to the emergency glad hand and the blue one to the service.",
+   "kaynak": "CDL Manual, Section 6.4"
+  },
+  {
+   "id": "h1",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Why are hazmat rules in place?",
+   "sik": [
+    "To contain the risk, communicate it and keep people safe",
+    "To set the prices that carriers may charge for each load",
+    "To let trucks skip weigh stations",
+    "To replace the driver's training"
+   ],
+   "aciklama": "The three goals are containing the product, communicating the risk and assuring safe drivers and equipment.",
+   "kaynak": "CDL Manual, Section 9.1"
+  },
+  {
+   "id": "h2",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Who is responsible for packaging, marking and labeling hazardous materials?",
+   "sik": [
+    "The shipper",
+    "The receiver",
+    "The driver",
+    "The police"
+   ],
+   "aciklama": "The shipper classifies, packages, marks and labels the material and prepares the shipping paper.",
+   "kaynak": "CDL Manual, Section 9.2"
+  },
+  {
+   "id": "h3",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Who attaches the correct placards to the vehicle when they are needed?",
+   "sik": [
+    "The driver",
+    "The receiver",
+    "The insurance company",
+    "The fire department"
+   ],
+   "aciklama": "You must placard your vehicle before you move it.",
+   "kaynak": "CDL Manual, Section 9.2"
+  },
+  {
+   "id": "h4",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "How many placards must a placarded vehicle show at the least?",
+   "sik": [
+    "Four",
+    "One",
+    "Two",
+    "Three"
+   ],
+   "aciklama": "Placards go on the front, the rear and both sides.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h5",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Where must the shipping papers be while you are driving?",
+   "sik": [
+    "Within your reach, or in the door pouch",
+    "Locked in the trailer with the packages",
+    "In a folder in the sleeper berth",
+    "Under the driver's seat"
+   ],
+   "aciklama": "They must also be easy to see for someone who enters the cab.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h6",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "You leave the vehicle. Where do you put the hazmat shipping papers?",
+   "sik": [
+    "In the door pouch or on the driver's seat",
+    "In your pocket, so that they stay with you",
+    "In the sleeper berth, out of sight",
+    "On the front of the trailer"
+   ],
+   "aciklama": "Emergency responders must be able to find the papers without you.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h7",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "What does an \"X\" or \"RQ\" in the HM column of a shipping paper tell you?",
+   "sik": [
+    "The entry is a hazardous material",
+    "The item was cancelled",
+    "The item is extra heavy",
+    "The shipper has already paid"
+   ],
+   "aciklama": "RQ means a reportable quantity. A spill of it must be reported.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h8",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Which hazard class is flammable liquids?",
+   "sik": [
+    "Class 3",
+    "Class 1",
+    "Class 5",
+    "Class 8"
+   ],
+   "aciklama": "Gasoline is a common Class 3 material.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h9",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Which hazard class is corrosives?",
+   "sik": [
+    "Class 8",
+    "Class 2",
+    "Class 4",
+    "Class 6"
+   ],
+   "aciklama": "Battery fluid and hydrochloric acid are examples.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h10",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Which hazard class is explosives?",
+   "sik": [
+    "Class 1",
+    "Class 3",
+    "Class 7",
+    "Class 9"
+   ],
+   "aciklama": "Class 1 has six divisions, from 1.1 to 1.6.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h11",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "How many hazard classes are there?",
+   "sik": [
+    "Nine",
+    "Five",
+    "Seven",
+    "Twelve"
+   ],
+   "aciklama": "Class 9 is for miscellaneous hazardous materials.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h12",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "What is a \"bulk packaging\" for liquids?",
+   "sik": [
+    "A container larger than 119 gallons",
+    "A container larger than 5 gallons",
+    "A container larger than 55 gallons",
+    "Any plastic container"
+   ],
+   "aciklama": "Bulk packages follow their own placarding and marking rules.",
+   "kaynak": "CDL Manual, Section 9.8"
+  },
+  {
+   "id": "h13",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "When may you use a DANGEROUS placard?",
+   "sik": [
+    "For 1,001 lbs or more of mixed Table 2 classes",
+    "For any amount of a Table 1 material such as explosives",
+    "For any vehicle that is parked overnight",
+    "For one class weighing over 5,000 lbs"
+   ],
+   "aciklama": "You cannot use it for a class if 2,205 lbs or more of it was loaded at one place. Use the specific placard instead.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h14",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Table 1 hazard classes need placards at what amount?",
+   "sik": [
+    "Any amount",
+    "1,001 lbs or more",
+    "2,205 lbs or more",
+    "5,000 lbs or more"
+   ],
+   "aciklama": "Table 1 covers the most dangerous materials, so any amount must be placarded.",
+   "kaynak": "CDL Manual, Section 9.3"
+  },
+  {
+   "id": "h15",
+   "grup": "hazmat",
+   "konu": "communication",
+   "soru": "Who may drive a vehicle that needs hazmat placards?",
+   "sik": [
+    "A driver with a hazmat endorsement",
+    "Any driver with a Class A or Class B CDL",
+    "Any driver escorted by police",
+    "A driver with 10 years of experience"
+   ],
+   "aciklama": "You need the H endorsement, or X if you also drive tanks.",
+   "kaynak": "CDL Manual, Section 9.0"
+  },
+  {
+   "id": "h16",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "What must you do about smoking near a loading area for flammables?",
+   "sik": [
+    "Keep all smoking and flames away",
+    "Allow it 5 feet away",
+    "Allow it if the engine is off",
+    "Allow it downwind only"
+   ],
+   "aciklama": "Never let people smoke near explosives, flammables or oxidizers.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h17",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "What should you do before loading or unloading hazmat?",
+   "sik": [
+    "Set the parking brake and secure the vehicle",
+    "Leave the engine in gear without the parking brake",
+    "Raise the landing gear",
+    "Open all vents on the trailer"
+   ],
+   "aciklama": "A moving vehicle during loading can injure people and break packages.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h18",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "A package of hazmat is leaking at the dock. What should you do?",
+   "sik": [
+    "Refuse to accept it",
+    "Tape it and load it",
+    "Load it near the doors",
+    "Load it upside down"
+   ],
+   "aciklama": "You must not transport leaking packages.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h19",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "May you use hooks when loading explosives?",
+   "sik": [
+    "No, never use hooks or metal tools",
+    "Yes, if the packages are wood",
+    "Yes, if gloves are worn",
+    "Yes, if the engine is off"
+   ],
+   "aciklama": "Hooks can pierce packages or cause sparks.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h20",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "Before loading explosives, what must you do with the engine?",
+   "sik": [
+    "Turn it off",
+    "Let it idle",
+    "Keep it at high rpm",
+    "Leave it running for the heater"
+   ],
+   "aciklama": "Also disconnect cargo heaters and check the cargo space for sharp points.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h21",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "Where may you carry a package labeled POISON?",
+   "sik": [
+    "Never in the cab or with food",
+    "In the sleeper, if sealed",
+    "Beside food, if boxed",
+    "On the passenger seat"
+   ],
+   "aciklama": "Do not carry POISON or POISON INHALATION HAZARD packages in the driver's cab, the sleeper or with food.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h22",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "How should you load charged storage batteries?",
+   "sik": [
+    "Upright and protected from short circuits",
+    "On their sides under other cargo",
+    "Upside down to drain them",
+    "Loose near the doors"
+   ],
+   "aciklama": "Keep them from falling, sliding or being damaged by other cargo.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h23",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "How do you load breakable containers of corrosive liquid by hand?",
+   "sik": [
+    "One at a time, keeping the right side up",
+    "Two at a time, on their sides",
+    "By rolling them on the floor",
+    "By stacking them as high as they fit"
+   ],
+   "aciklama": "Do not drop or roll the containers. Load them onto an even floor.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h24",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "Where can nitric acid be loaded?",
+   "sik": [
+    "Never above another product",
+    "Only above another product",
+    "On top of charged batteries",
+    "In the sleeper berth"
+   ],
+   "aciklama": "If it leaks from above it can react with other cargo.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h25",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "How should compressed gas cylinders be carried if the vehicle has no racks?",
+   "sik": [
+    "Upright or braced on a flat floor",
+    "Leaning on the side wall",
+    "Loose on their sides",
+    "Hanging from the roof"
+   ],
+   "aciklama": "They may lie flat only if the relief valve stays in the vapor space.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h26",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "What is the total transport index limit for radioactive packages in one vehicle?",
+   "sik": [
+    "50",
+    "5",
+    "10",
+    "100"
+   ],
+   "aciklama": "The transport index tells the degree of control needed during transport.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h27",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "Which table tells you what materials must not be loaded together?",
+   "sik": [
+    "The Segregation Table",
+    "The Fuel Tax Table",
+    "The Axle Weight Table",
+    "The Bridge Formula Table"
+   ],
+   "aciklama": "Do not load listed materials together in the same cargo space.",
+   "kaynak": "CDL Manual, Section 9.4"
+  },
+  {
+   "id": "h28",
+   "grup": "hazmat",
+   "konu": "loading",
+   "soru": "How close must the person watching the loading of a cargo tank stay?",
+   "sik": [
+    "Within 25 feet",
+    "Within 100 feet",
+    "Within 200 feet",
+    "Anywhere on the property"
+   ],
+   "aciklama": "The attendant must be alert, have a clear view, know the hazards and be able to move the tank.",
+   "kaynak": "CDL Manual, Section 9.5"
+  },
+  {
+   "id": "h29",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "You park a vehicle with Division 1.1, 1.2 or 1.3 explosives. How far must it be from a bridge, tunnel or building?",
+   "sik": [
+    "300 feet",
+    "25 feet",
+    "50 feet",
+    "100 feet"
+   ],
+   "aciklama": "Except for short operating needs such as fueling, keep 300 feet from bridges, tunnels, buildings and crowds.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h30",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "How close to the traveled part of the road may you park with explosives 1.1, 1.2 or 1.3?",
+   "sik": [
+    "No closer than 5 feet",
+    "No closer than 1 foot",
+    "No closer than 2 feet",
+    "Right on the edge line"
+   ],
+   "aciklama": "Never park these loads within 5 feet of the traveled part of the road.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h31",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "Someone must watch your parked placarded vehicle. How close must that person be?",
+   "sik": [
+    "In the cab awake, or within 100 feet in clear view",
+    "In the sleeper berth, resting between two driving shifts",
+    "Within 300 feet, inside a restaurant",
+    "Within 500 feet, with a phone"
+   ],
+   "aciklama": "The person must also know the hazards and be able to move the vehicle.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h32",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "What is a safe haven?",
+   "sik": [
+    "An approved place to park explosives unattended",
+    "A rest area that has security cameras and bright lights",
+    "Any truck stop near an interstate",
+    "The shoulder of a divided highway"
+   ],
+   "aciklama": "Local authorities usually decide which places are safe havens.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h33",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "Your placarded truck carries flammable liquid and breaks down. Which warning devices may you use?",
+   "sik": [
+    "Reflective triangles",
+    "Burning flares",
+    "Fusees",
+    "A lit torch"
+   ],
+   "aciklama": "Never use burning signals near a tank for flammable liquid or gas, or near explosives.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h34",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "How far must smokers stay from a placarded tank for flammable liquid?",
+   "sik": [
+    "25 feet",
+    "3 feet",
+    "8 feet",
+    "10 feet"
+   ],
+   "aciklama": "The same distance applies around vehicles with explosives, oxidizers and flammable solids.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h35",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "What must happen while you refuel a placarded vehicle?",
+   "sik": [
+    "Engine off and someone at the nozzle",
+    "Engine idling and the cab locked",
+    "Placards removed until you finish",
+    "Driver inside the cab with the windows up"
+   ],
+   "aciklama": "Turn off the engine first. Someone must always be controlling the fuel flow.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h36",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "What fire extinguisher must the power unit of a placarded vehicle carry?",
+   "sik": [
+    "A 10 B:C rating or more",
+    "A 5 B:C rating or more",
+    "A 2 A rating or more",
+    "Any rating, if it is fully charged"
+   ],
+   "aciklama": "The driver must know how to use it.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h37",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "How often must you check the tires of a placarded vehicle?",
+   "sik": [
+    "At the start of each trip and when parked",
+    "Only at the start of each week or after a flat tire",
+    "Every 500 miles",
+    "Only when the load is heavier than usual"
+   ],
+   "aciklama": "Use a tire pressure gauge. Do not drive with a flat or leaking tire except to the nearest safe place.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h38",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "You find an overheated tire on a hazmat vehicle. What should you do?",
+   "sik": [
+    "Remove it and put it a safe distance away",
+    "Pour cold water on it and continue the trip",
+    "Let out some air and keep driving",
+    "Drive faster to cool it"
+   ],
+   "aciklama": "The tire could catch fire. Fix the cause before you drive on.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h39",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "You haul a placarded load. How far from the nearest rail do you stop when you must stop?",
+   "sik": [
+    "15 to 50 feet",
+    "5 to 15 feet",
+    "50 to 100 feet",
+    "100 to 200 feet"
+   ],
+   "aciklama": "Do not shift gears while you cross the tracks.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h40",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "Who prepares the written route plan for Division 1.1, 1.2 and 1.3 explosives?",
+   "sik": [
+    "The carrier or the driver",
+    "The receiver of the shipment",
+    "The state highway patrol",
+    "The shipper's insurance company"
+   ],
+   "aciklama": "Plan the route in advance and keep a copy with you.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h41",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "What must a driver carry when transporting chlorine in a cargo tank?",
+   "sik": [
+    "A gas mask and an emergency kit",
+    "A second set of placards and labels",
+    "A tank of water for rinsing",
+    "A respirator for every bystander"
+   ],
+   "aciklama": "The kit is for controlling leaks in the dome cover plate fittings.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h42",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "How should you choose a route with a placarded load?",
+   "sik": [
+    "Avoid crowds, tunnels, narrow streets and alleys",
+    "Take the shortest way through downtown",
+    "Follow the route with the most tunnels",
+    "Stay on residential streets"
+   ],
+   "aciklama": "Use other routes even if they are longer, unless there is no other way.",
+   "kaynak": "CDL Manual, Section 9.6"
+  },
+  {
+   "id": "h43",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "What does the Emergency Response Guidebook help you find?",
+   "sik": [
+    "How to protect people from a material",
+    "The approved highway routes for each state",
+    "The weight limit of each package",
+    "The phone number of the receiver"
+   ],
+   "aciklama": "Firefighters and police use it to look up materials by name or ID number.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h44",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "Your hazmat load is on fire. When should you fight the fire?",
+   "sik": [
+    "Only if you have the training and equipment",
+    "Always, before calling for help",
+    "Only if the wind is calm",
+    "Whenever the trailer doors are hot"
+   ],
+   "aciklama": "Power unit fires may be small, but cargo fires need trained people.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h45",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "The trailer doors feel hot. What should you do?",
+   "sik": [
+    "Keep them closed",
+    "Open them slowly to let out the smoke",
+    "Open them quickly",
+    "Break the seal and look"
+   ],
+   "aciklama": "Opening the doors lets in air and can make the fire flare up.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h46",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "You notice hazmat leaking from your trailer. What should you do?",
+   "sik": [
+    "Park, secure the area and call for help",
+    "Drive to a phone or truck stop",
+    "Drive on to the destination",
+    "Repack the leaking container"
+   ],
+   "aciklama": "Do not drive a leaking vehicle any more than safety requires.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h47",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "How should you find out what a leaking material is?",
+   "sik": [
+    "Check the shipping papers",
+    "Smell it carefully from a distance",
+    "Touch it with gloves",
+    "Compare its color with a chart"
+   ],
+   "aciklama": "Many gases destroy your sense of smell and can injure or kill you even without an odor.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h48",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "Where should you keep people during a hazmat spill?",
+   "sik": [
+    "Far away and upwind",
+    "Close by and downwind",
+    "Downhill of the spill",
+    "Inside the trailer"
+   ],
+   "aciklama": "Wind can carry fumes, so stay upwind.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h49",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "Who must you give the shipping papers to after a hazmat crash?",
+   "sik": [
+    "Emergency responders",
+    "Any bystander who asks",
+    "The news media",
+    "The other driver"
+   ],
+   "aciklama": "The papers tell responders what they are dealing with.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h50",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "Which organization runs a 24-hour center that helps responders with chemical information?",
+   "sik": [
+    "CHEMTREC",
+    "AMBER",
+    "IFTA",
+    "OSHA"
+   ],
+   "aciklama": "CHEMTREC gives technical information and works closely with the National Response Center.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h51",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "Which spill must be reported to the National Response Center?",
+   "sik": [
+    "One that closes a major road for an hour or more",
+    "One that wets your boots",
+    "Any spill of less than a cup of water",
+    "A spill of motor oil on your own driveway"
+   ],
+   "aciklama": "Reports are also needed for deaths, hospital stays, evacuations of over an hour and damage above $50,000.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h52",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "Two vehicles crash and one carries explosives. What must happen before they are pulled apart?",
+   "sik": [
+    "Move the explosives at least 200 feet away",
+    "Start both engines",
+    "Spray them with water for an hour",
+    "Remove the placards"
+   ],
+   "aciklama": "Move them away from the vehicles and occupied buildings.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h53",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "You carry compressed gas and it is leaking. What should you do?",
+   "sik": [
+    "Warn others and keep bystanders away",
+    "Close the leak with tape and go on",
+    "Move the gas to another truck on the road",
+    "Light a flare to mark the spot"
+   ],
+   "aciklama": "Only people who are needed to remove the hazard should come near.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h54",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "What should you do if a radioactive package is broken?",
+   "sik": [
+    "Tell your dispatcher and do not touch it",
+    "Sweep it up and go on",
+    "Wrap it in plastic and reload",
+    "Leave it for the receiver"
+   ],
+   "aciklama": "Do not use the vehicle until it is cleaned and checked with a survey meter.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "h55",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "When corrosive liquid has leaked in your vehicle, how should you clean it?",
+   "sik": [
+    "Wash it thoroughly with water",
+    "Wipe it with a dry rag and air it out",
+    "Cover it with sawdust and leave it",
+    "Paint over the area"
+   ],
+   "aciklama": "Wash the interior as soon as possible after unloading and before you reload.",
+   "kaynak": "CDL Manual, Section 9.7"
+  },
+  {
+   "id": "t1",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "Liquid is moving in a partly filled tank. What is this movement called?",
+   "sik": [
+    "Surge",
+    "Outage",
+    "Fade",
+    "Lag"
+   ],
+   "aciklama": "Surge can push the truck forward when you stop, even into an intersection.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t2",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "What do baffles in a tank do?",
+   "sik": [
+    "They slow the forward and backward surge",
+    "They stop side to side surge completely",
+    "They make the tank lighter",
+    "They keep the liquid warm"
+   ],
+   "aciklama": "Baffles have holes that let liquid through. Side to side surge can still cause a rollover.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t3",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "What is a bulkhead?",
+   "sik": [
+    "A solid divider between tank sections",
+    "A plate with holes that lets liquid through",
+    "A valve on the bottom of the tank",
+    "A cover for the manhole"
+   ],
+   "aciklama": "Bulkheads divide a large tank into smaller ones. Watch the weight on the front and rear.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t4",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "What is a smooth bore tank?",
+   "sik": [
+    "A tank with no baffles or bulkheads",
+    "A tank with three or more solid bulkheads",
+    "A tank with a polished outer shell",
+    "A tank that holds only gas"
+   ],
+   "aciklama": "They often carry food such as milk, because baffles are hard to clean.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t5",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "What is outage?",
+   "sik": [
+    "The space left for liquid to expand",
+    "The amount of liquid spilled when unloading",
+    "The time needed to unload",
+    "A failure of the pump"
+   ],
+   "aciklama": "Liquids expand as they warm up, so never load a tank completely full.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t6",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "Why can you not always fill a tank to the top with a dense liquid?",
+   "sik": [
+    "It may be over the legal weight",
+    "It may freeze faster",
+    "It would make the tank too quiet",
+    "It would stop the pump"
+   ],
+   "aciklama": "Dense liquids such as some acids can go over the weight limits before the tank is full.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t7",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "Which three things decide how much liquid you load?",
+   "sik": [
+    "Expansion, liquid weight and legal limits",
+    "Tank color, delivery route and pump speed",
+    "Hose length, time of day and distance",
+    "Tire size, fuel level and tank age"
+   ],
+   "aciklama": "You need to know the outage for the liquid you carry.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t8",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "What is the most important thing to check on a tank vehicle?",
+   "sik": [
+    "Leaks",
+    "Paint and lettering",
+    "Loose mud flaps",
+    "Tire brand and age"
+   ],
+   "aciklama": "Check under and around the vehicle. Carrying liquid or gas in a leaking tank is a crime.",
+   "kaynak": "CDL Manual, Section 8.1"
+  },
+  {
+   "id": "t9",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "What must be true of the manhole covers before you drive?",
+   "sik": [
+    "They are closed and have gaskets",
+    "They are open for ventilation",
+    "They are removed for cleaning",
+    "They are loose for expansion"
+   ],
+   "aciklama": "Never drive with open valves or manhole covers.",
+   "kaynak": "CDL Manual, Section 8.1"
+  },
+  {
+   "id": "t10",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "Which tanks require a tank endorsement on a Class A or B vehicle?",
+   "sik": [
+    "Tanks over 119 gallons each, 1,000 gallons or more in total",
+    "Any container over 5 gallons that holds a liquid or a gas",
+    "Only tanks that hold a flammable liquid",
+    "Only tanks over 10,000 gallons"
+   ],
+   "aciklama": "The rule covers any liquid or gas, not only hazardous ones.",
+   "kaynak": "CDL Manual, Section 8.0"
+  },
+  {
+   "id": "t11",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "You check a tank with special equipment such as vapor recovery. When?",
+   "sik": [
+    "Before you drive, and make sure it works",
+    "Only at the yearly inspection",
+    "Only if the receiver asks",
+    "After the first delivery"
+   ],
+   "aciklama": "Know how to use the special equipment on your vehicle and be sure the required emergency equipment is there.",
+   "kaynak": "CDL Manual, Section 8.1"
+  },
+  {
+   "id": "t12",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "How does a liquid tank load affect the center of gravity?",
+   "sik": [
+    "It makes it high and top-heavy",
+    "It keeps it lower than on a loaded flatbed",
+    "It moves it under the axles",
+    "It has no effect at all"
+   ],
+   "aciklama": "Much of the weight rides high off the road, so tankers roll over easily.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t13",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "Why must you be careful when you load the front and rear of a bulkhead tank?",
+   "sik": [
+    "To avoid too much weight at one end",
+    "To keep the pump from freezing",
+    "To keep the liquid from mixing with air",
+    "To make the tank look level"
+   ],
+   "aciklama": "Spread the weight between the front and rear compartments.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t14",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "How should you drive a tank vehicle?",
+   "sik": [
+    "Smoothly, starting and stopping gently",
+    "With quick lane changes to stay clear of traffic",
+    "With short, hard stops",
+    "In the highest gear at all times"
+   ],
+   "aciklama": "Smooth driving keeps surge and the high center of gravity under control.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "t15",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "How do you handle surge when stopping?",
+   "sik": [
+    "Keep steady pressure and do not release too soon",
+    "Release the brakes just before you stop",
+    "Brake at the last moment",
+    "Shift to neutral and coast"
+   ],
+   "aciklama": "Brake far in advance and leave more following distance.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "t16",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "What speed is right for a tanker on a curve?",
+   "sik": [
+    "Well below the posted speed",
+    "Exactly the posted speed",
+    "Up to 5 mph over the posted speed",
+    "The speed of the traffic around you"
+   ],
+   "aciklama": "Tests show tankers can roll over at the posted curve speed. Slow down before the curve.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t17",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "How does an empty tank vehicle stop compared with a full one?",
+   "sik": [
+    "It may take longer",
+    "It always stops in half the distance",
+    "It stops the same as a car",
+    "It cannot skid"
+   ],
+   "aciklama": "Empty tankers have less traction, so leave plenty of room.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "t18",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "What does a wet road do to your stopping distance?",
+   "sik": [
+    "It can double it",
+    "It cuts it in half",
+    "It has no effect on tankers",
+    "It adds exactly 10 feet"
+   ],
+   "aciklama": "Leave more space, just as with any heavy vehicle.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "t19",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "Your tanker is about to hit something. What is a safer way to avoid it?",
+   "sik": [
+    "Steer around it without braking at the same time",
+    "Brake and swerve together as hard as you can",
+    "Lock the trailer brakes only",
+    "Close your eyes and hold the wheel"
+   ],
+   "aciklama": "Braking while you turn can cause a skid or rollover. Use controlled or stab braking if you must stop quickly.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "t20",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "Which part of a tanker trip is most likely to cause a rollover?",
+   "sik": [
+    "A highway ramp or curve taken too fast",
+    "A straight, level road",
+    "A slow lane in a truck stop",
+    "A scale house"
+   ],
+   "aciklama": "Slow down before the curve, then speed up slightly through it.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "t21",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "What is the effect of a partly filled smooth bore tank?",
+   "sik": [
+    "Strong forward and backward surge",
+    "No movement of the liquid",
+    "Better braking than a full tank",
+    "A lower risk on ice"
+   ],
+   "aciklama": "With nothing to slow the liquid, surge is strongest. Be extremely careful when starting and stopping.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t22",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "You stop a smooth bore tanker on an icy road. What can happen?",
+   "sik": [
+    "Surge can push the stopped truck forward",
+    "The liquid freezes at once",
+    "The brakes release by themselves",
+    "The tank rolls backward uphill"
+   ],
+   "aciklama": "The wave can shove the truck into the intersection when the road is slippery.",
+   "kaynak": "CDL Manual, Section 8.2"
+  },
+  {
+   "id": "t23",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "What should you do before you load, unload or drive any tanker?",
+   "sik": [
+    "Inspect the vehicle",
+    "Fill the tank with water",
+    "Remove the placards",
+    "Raise the tire pressure"
+   ],
+   "aciklama": "Make sure the vehicle is safe to carry the liquid or gas and safe to drive.",
+   "kaynak": "CDL Manual, Section 8.1"
+  },
+  {
+   "id": "t24",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "What is the best defense against surge on the open road?",
+   "sik": [
+    "Extra following distance and early braking",
+    "Driving close behind another truck",
+    "Speeding up before each stop",
+    "Switching lanes often"
+   ],
+   "aciklama": "Early, steady braking keeps the wave small.",
+   "kaynak": "CDL Manual, Section 8.3"
+  },
+  {
+   "id": "d1",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "Which trailer in a set of doubles is most likely to turn over?",
+   "sik": [
+    "The rear one",
+    "The front one",
+    "Neither one can turn over",
+    "The tractor always rolls first"
+   ],
+   "aciklama": "The crack-the-whip effect makes the last trailer the most likely to roll.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d2",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How should you steer when pulling doubles or triples?",
+   "sik": [
+    "Gently and smoothly",
+    "Quickly, to stay in the lane",
+    "With one hand on the shifter",
+    "With short, sharp corrections"
+   ],
+   "aciklama": "Sudden steering is whipped to the back and can tip over the last trailer.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d3",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "What is true about a safe curve speed for a single trailer?",
+   "sik": [
+    "It may be too fast for doubles",
+    "It is always safe for doubles and triples",
+    "It is too slow for doubles",
+    "It is the same for all vehicles"
+   ],
+   "aciklama": "Doubles and triples roll over more easily because of the crack-the-whip effect.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d4",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "Why do doubles need more following distance?",
+   "sik": [
+    "They are longer and need more room to react",
+    "They stop faster than single trailers",
+    "They cannot use their mirrors",
+    "They have no trailer brakes"
+   ],
+   "aciklama": "Leave a big gap and make sure you have room before you enter or cross traffic.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d5",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "Where should you avoid stopping with doubles or triples when you park?",
+   "sik": [
+    "Where you would have to back up",
+    "Where you can pull straight through",
+    "Where the lot is level",
+    "Where other trucks are parked"
+   ],
+   "aciklama": "Know how the lot is laid out so you do not get into a spot you cannot pull straight through.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d6",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "Why should you take care with doubles in bad weather?",
+   "sik": [
+    "They have more length and more wheels to skid",
+    "They have better traction than single trailers",
+    "They are not affected by wind",
+    "They have no brakes on the dolly"
+   ],
+   "aciklama": "Be very careful on slippery roads, in strong wind and in the mountains.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d7",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How does the length of doubles affect passing and merging?",
+   "sik": [
+    "You need larger gaps in traffic",
+    "You need smaller gaps in traffic",
+    "It makes no difference",
+    "You must always use the left lane"
+   ],
+   "aciklama": "Allow more space at intersections, on ramps and when changing lanes.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d8",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How do you prevent a jackknife when pulling triples?",
+   "sik": [
+    "Brake early and keep a big following distance",
+    "Brake hard at the last second",
+    "Use the trailer hand brake in curves",
+    "Accelerate while turning"
+   ],
+   "aciklama": "Look far ahead, so you can slow down gradually.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d9",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How can you tell whether a converter dolly has antilock brakes?",
+   "sik": [
+    "Look for a yellow lamp on its left side",
+    "Look for a red lamp on its right side",
+    "Listen for a beep when coupling",
+    "Check the color of the pintle hook"
+   ],
+   "aciklama": "Dollies built on or after March 1, 1998 must have ABS.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d10",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How carefully should you inspect doubles and triples?",
+   "sik": [
+    "Very carefully, as they have more parts",
+    "About as often as a car, before long trips only",
+    "Only the tractor needs checking",
+    "Only when a warning light comes on"
+   ],
+   "aciklama": "More trailers mean more tires, connections and air lines to check.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d11",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How much does managing speed matter with triples on a downgrade?",
+   "sik": [
+    "You must be slow before you start down",
+    "You can rely on the extra brakes",
+    "You should coast in neutral",
+    "You should use the hand valve all the way"
+   ],
+   "aciklama": "Extra weight and length mean less margin, so select a low gear and safe speed at the top.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d12",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "How should you change lanes with triples?",
+   "sik": [
+    "Slowly, after checking a large gap",
+    "Quickly, before the gap closes",
+    "Without signaling, to avoid confusion",
+    "Only while braking"
+   ],
+   "aciklama": "A quick lane change is one of the fastest ways to roll the last trailer.",
+   "kaynak": "CDL Manual, Section 7.1"
+  },
+  {
+   "id": "d13",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "Which trailer should go directly behind the tractor?",
+   "sik": [
+    "The heaviest one",
+    "The lightest one",
+    "The oldest one",
+    "The one with the most lights"
+   ],
+   "aciklama": "Put the more heavily loaded semitrailer first and the lighter one in the rear.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d14",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "What is a converter dolly?",
+   "sik": [
+    "An axle and fifth wheel that join two trailers",
+    "A hydraulic jack for raising the front of a trailer",
+    "A frame that locks two tractors together",
+    "A small tractor for yard work"
+   ],
+   "aciklama": "It connects the rear trailer to the trailer in front of it.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d15",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "What can happen if you unlock the pintle hook with the dolly still under the rear trailer?",
+   "sik": [
+    "The dolly tow bar may fly up and injure you",
+    "The air tanks may overfill",
+    "The tractor may start by itself",
+    "The lights may go out"
+   ],
+   "aciklama": "It can also make it very hard to couple again.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d16",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "What should the trailer height be when you couple the dolly to the rear trailer?",
+   "sik": [
+    "Slightly lower than the center of the fifth wheel",
+    "About a foot above the fifth wheel, so it drops into place",
+    "Level with the dolly axle",
+    "Level with the tractor frame"
+   ],
+   "aciklama": "The trailer should be raised slightly when the dolly is pushed under it.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d17",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "How do you make sure air reaches the last trailer?",
+   "sik": [
+    "Open its emergency shut-off and listen",
+    "Look at the color of the hoses on the last trailer",
+    "Check the tractor's fuel gauge",
+    "Tap the last trailer's air tank"
+   ],
+   "aciklama": "Go to the rear of the rig, open the emergency line shut-off and listen for escaping air, then close it.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d18",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "Which shut-off valves are closed when you drive doubles?",
+   "sik": [
+    "Those at the rear of the last trailer",
+    "Those at the rear of the first trailer",
+    "Those at the front of both trailers",
+    "Every shut-off valve on the rig"
+   ],
+   "aciklama": "Valves at the rear of the front trailer must be open so that air can reach the rear trailer.",
+   "kaynak": "CDL Manual, Section 7.3"
+  },
+  {
+   "id": "d19",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "What must you be sure of about the dolly air tank petcock before driving?",
+   "sik": [
+    "It is closed",
+    "It is open",
+    "It is removed",
+    "It is painted red"
+   ],
+   "aciklama": "An open drain valve lets the air escape.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d20",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "How do you secure the second trailer when it has no spring brakes?",
+   "sik": [
+    "Charge its tank, then disconnect the emergency line",
+    "Leave it on level ground without brakes",
+    "Lock its landing gear crank",
+    "Connect only the electrical cord"
+   ],
+   "aciklama": "If the slack adjusters are right, this sets the trailer emergency brakes. Chock the wheels if you have doubts.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d21",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "When you uncouple doubles, where should you park?",
+   "sik": [
+    "In a straight line on firm, level ground",
+    "On a curve with a slight slope",
+    "On soft ground to hold the wheels",
+    "With the rear trailer at an angle"
+   ],
+   "aciklama": "This keeps the trailers from moving or tipping when they are separated.",
+   "kaynak": "CDL Manual, Section 7.2"
+  },
+  {
+   "id": "d22",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "What do you check in the fifth wheel during a doubles inspection?",
+   "sik": [
+    "The locking jaws are around the kingpin shank",
+    "The jaws are around the kingpin head",
+    "There is a small gap for movement",
+    "The release arm is pulled out"
+   ],
+   "aciklama": "The release arm should be in and the safety latch engaged, with no space between the plates.",
+   "kaynak": "CDL Manual, Section 7.3"
+  },
+  {
+   "id": "d23",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "What should you do with safety chains on the dolly?",
+   "sik": [
+    "Secure them to the trailer in front",
+    "Leave them on the ground",
+    "Tie them to the air lines",
+    "Remove them before driving"
+   ],
+   "aciklama": "Also check that the pintle hook is latched and the light cords are connected.",
+   "kaynak": "CDL Manual, Section 7.3"
+  },
+  {
+   "id": "d24",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "How do you test the trailer emergency brakes on doubles?",
+   "sik": [
+    "Pull out the air supply knob and tug gently",
+    "Drive at 40 mph and pull the parking brake knob",
+    "Turn on the four-way flashers",
+    "Press the clutch and wait"
+   ],
+   "aciklama": "Pull gently on the trailers with the tractor. The brakes should hold.",
+   "kaynak": "CDL Manual, Section 7.4"
+  },
+  {
+   "id": "p1",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "What must you do with the emergency exits before driving a bus?",
+   "sik": [
+    "Make sure they are closed and marked",
+    "Leave them slightly open",
+    "Block them with baggage",
+    "Tape them shut"
+   ],
+   "aciklama": "Never drive with an open emergency exit door or window.",
+   "kaynak": "CDL Manual, Section 4.1"
+  },
+  {
+   "id": "p2",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "How wide is the standee line on the floor of a bus?",
+   "sik": [
+    "2 inches",
+    "1/2 inch",
+    "5 inches",
+    "8 inches"
+   ],
+   "aciklama": "No rider may stand forward of the line, which is behind the driver's seat.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p3",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "Where may riders stand on a bus built for standing passengers?",
+   "sik": [
+    "Behind the standee line",
+    "Beside the driver's seat",
+    "On the steps",
+    "Anywhere if the bus is slow"
+   ],
+   "aciklama": "Buses designed to allow standing must have a line or some other way to show riders where they cannot stand.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p4",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "What must stay clear on a bus at all times?",
+   "sik": [
+    "Aisles, doorways and exits",
+    "The overhead racks and window ledges",
+    "The seats next to the driver",
+    "The baggage compartment"
+   ],
+   "aciklama": "Baggage must be secured so that riders can exit in an emergency and nobody is hurt by falling items.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p5",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "Which emergency equipment must a bus carry?",
+   "sik": [
+    "A fire extinguisher and warning devices",
+    "A rope ladder and a siren for emergencies",
+    "A spare battery and a tow bar",
+    "Two spare tires and a jack"
+   ],
+   "aciklama": "The extinguisher must be charged and secured so you can reach it quickly.",
+   "kaynak": "CDL Manual, Section 4.1"
+  },
+  {
+   "id": "p6",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "What is the total limit for hazardous materials allowed on a bus?",
+   "sik": [
+    "500 lbs, with a 100 lb limit per class",
+    "1,000 lbs, with a 500 lb limit for each class",
+    "50 lbs of any class",
+    "No limit if the boxes are labeled"
+   ],
+   "aciklama": "Most hazardous materials are not allowed at all. Look for diamond-shaped labels on baggage.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p7",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "A rider wants to board with a car battery and a can of gasoline. What should you do?",
+   "sik": [
+    "Do not allow them on the bus",
+    "Put them under a seat",
+    "Put them in the aisle",
+    "Let the rider hold them"
+   ],
+   "aciklama": "Riders sometimes carry unlabeled hazardous items. Car batteries and gasoline are not allowed.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p8",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "Which hazardous materials may never be carried on a bus?",
+   "sik": [
+    "Poison gas and liquid Class 6 poison",
+    "Small-arms ammunition labeled ORM-D",
+    "Emergency hospital supplies that are labeled",
+    "Prescription drugs in a pharmacy package"
+   ],
+   "aciklama": "Explosives other than small-arms ammunition, tear gas and radioactive materials in passenger space are also forbidden.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p9",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "What should you do when passengers board a charter bus?",
+   "sik": [
+    "Not let them on until departure time",
+    "Let them on while you are away",
+    "Ask them to load the fuel",
+    "Let them on during refueling"
+   ],
+   "aciklama": "This helps prevent theft or vandalism of the bus.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p10",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "What should you check about the seats during your inspection?",
+   "sik": [
+    "That they are fastened to the bus",
+    "That their covers are all the same color",
+    "That the front row is empty",
+    "That they recline fully"
+   ],
+   "aciklama": "All seats must be secured, with one exception for charter farm labor buses.",
+   "kaynak": "CDL Manual, Section 4.1"
+  },
+  {
+   "id": "p11",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "Should a bus driver wear a seat belt?",
+   "sik": [
+    "Yes, always",
+    "Only on highways",
+    "Only with passengers aboard",
+    "No, so exit is faster"
+   ],
+   "aciklama": "Always wear your belt when driving a bus.",
+   "kaynak": "CDL Manual, Section 4.1"
+  },
+  {
+   "id": "p12",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "Before you drive, you review the last inspection report. When do you sign it?",
+   "sik": [
+    "When the listed defects are certified as fixed",
+    "Before you look at the bus, so that you can leave on time",
+    "Only at the end of the month",
+    "Never, because only mechanics sign it"
+   ],
+   "aciklama": "Your signature confirms that the reported defects have been fixed.",
+   "kaynak": "CDL Manual, Section 4.1"
+  },
+  {
+   "id": "p13",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "Which passengers should you talk to while the bus is moving?",
+   "sik": [
+    "None, avoid unnecessary conversation",
+    "Anyone who sits close to you",
+    "Only those standing",
+    "Only those with tickets"
+   ],
+   "aciklama": "Do not talk with passengers or do any other distracting activity while driving.",
+   "kaynak": "CDL Manual, Section 4.3"
+  },
+  {
+   "id": "p14",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "When a bus must stop at a railroad crossing, how far from the nearest rail is that?",
+   "sik": [
+    "15 to 50 feet",
+    "5 to 10 feet",
+    "60 to 100 feet",
+    "100 to 200 feet"
+   ],
+   "aciklama": "Look and listen in both directions. Open the front door if it helps you see or hear a train.",
+   "kaynak": "CDL Manual, Section 4.3"
+  },
+  {
+   "id": "p15",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "How far before a drawbridge without a signal light or attendant must a bus stop?",
+   "sik": [
+    "At least 50 feet",
+    "At least 5 feet",
+    "At least 10 feet",
+    "At least 25 feet"
+   ],
+   "aciklama": "Look to make sure the draw is completely closed before you cross.",
+   "kaynak": "CDL Manual, Section 4.3"
+  },
+  {
+   "id": "p16",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "Many bus crashes happen at intersections. What should you do?",
+   "sik": [
+    "Slow down and use caution",
+    "Speed up to clear them before the light changes",
+    "Rely on other drivers to stop",
+    "Use the horn instead of slowing"
+   ],
+   "aciklama": "School and mass transit buses sometimes scrape off mirrors or hit passing vehicles when pulling out.",
+   "kaynak": "CDL Manual, Section 4.3"
+  },
+  {
+   "id": "p17",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "A rider is drunk and disruptive. Where may you put the rider off?",
+   "sik": [
+    "At a safe place, such as a scheduled stop",
+    "Right away, on the shoulder of the highway",
+    "On the next bridge or overpass",
+    "Nowhere, until the end of the route"
+   ],
+   "aciklama": "You must protect this rider's safety as well as that of the others.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p18",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "May you fuel a bus with passengers aboard?",
+   "sik": [
+    "Only if necessary, and never indoors",
+    "Yes, as long as the building doors are closed",
+    "Yes, if the engine is running",
+    "Yes, if nobody is smoking"
+   ],
+   "aciklama": "Avoid refueling with riders on board unless it is absolutely necessary.",
+   "kaynak": "CDL Manual, Section 4.5"
+  },
+  {
+   "id": "p19",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "A disabled bus has riders aboard. When may it be towed or pushed?",
+   "sik": [
+    "Only to the nearest safe spot, if exiting is unsafe",
+    "Whenever it saves time and the passengers agree to it",
+    "At any speed under 45 mph",
+    "Only if all riders are standing"
+   ],
+   "aciklama": "Follow your employer's guidelines on towing or pushing a disabled bus.",
+   "kaynak": "CDL Manual, Section 4.5"
+  },
+  {
+   "id": "p20",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "How do you know you are taking a curve too fast in a bus with good traction?",
+   "sik": [
+    "The bus leans toward the outside",
+    "The bus leans toward the inside of the curve",
+    "The front of the bus rises up",
+    "The steering wheel feels lighter"
+   ],
+   "aciklama": "With good traction the bus may roll over, with poor traction it may slide off the curve.",
+   "kaynak": "CDL Manual, Section 4.3"
+  },
+  {
+   "id": "p21",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "What is a brake and accelerator interlock on a bus?",
+   "sik": [
+    "It holds the bus when the rear door is open",
+    "It locks all the doors at highway speed",
+    "It stops the engine when a rider stands up",
+    "It replaces the parking brake on hills"
+   ],
+   "aciklama": "Do not use this safety feature in place of the parking brake.",
+   "kaynak": "CDL Manual, Section 4.6"
+  },
+  {
+   "id": "p22",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "Where may a bus slow down and check instead of stopping?",
+   "sik": [
+    "A rail crossing where an officer directs traffic",
+    "A rail crossing that has only a stop sign and a crossbuck",
+    "A drawbridge without an attendant",
+    "A crossing with flashing red lights"
+   ],
+   "aciklama": "You do not have to stop where an officer directs traffic or a signal is green, but slow down and look carefully.",
+   "kaynak": "CDL Manual, Section 4.3"
+  },
+  {
+   "id": "p23",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "What should you say when you stop at a destination?",
+   "sik": [
+    "Location, reason, departure time, bus number",
+    "Only your name and the name of the bus company",
+    "Only the weather and the local time",
+    "Nothing, as passengers know where they are"
+   ],
+   "aciklama": "Remind riders to take their belongings and to watch their step.",
+   "kaynak": "CDL Manual, Section 4.2"
+  },
+  {
+   "id": "p24",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "What should you do at the end of a shift with a bus?",
+   "sik": [
+    "Inspect the bus",
+    "Leave the doors open",
+    "Drain the coolant",
+    "Remove the fire extinguisher"
+   ],
+   "aciklama": "Interstate carriers need a written report for each bus. Riders sometimes damage handholds, seats, exits and windows.",
+   "kaynak": "CDL Manual, Section 4.4"
+  },
+  {
+   "id": "s1",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "What is the danger zone around a school bus?",
+   "sik": [
+    "Where children are most likely to be hit",
+    "The seats over the rear wheels of the bus",
+    "The space around the fuel tank",
+    "The aisle while the bus is moving"
+   ],
+   "aciklama": "It may extend 30 feet from the front bumper, 10 feet from the sides and 10 feet behind the bus.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s2",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "How far may the danger zone reach in front of a school bus?",
+   "sik": [
+    "Up to 30 feet",
+    "Up to 5 feet",
+    "Up to 15 feet",
+    "Up to 100 feet"
+   ],
+   "aciklama": "The first 10 feet are the most dangerous, because the driver may not see a child there.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s3",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "Which side of a school bus is always dangerous because of passing cars?",
+   "sik": [
+    "The left side",
+    "The right side",
+    "The rear",
+    "The roof"
+   ],
+   "aciklama": "Drivers who do not stop pass on the left.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s4",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "What do the outside flat mirrors let you see?",
+   "sik": [
+    "Traffic and the sides and rear of the bus",
+    "The students in their seats",
+    "The area right in front of the bumper",
+    "The dashboard"
+   ],
+   "aciklama": "Adjust them to see 200 feet, or four bus lengths, behind the bus.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s5",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "What do the crossover mirrors show?",
+   "sik": [
+    "The area just in front of the bus",
+    "The road up to 500 feet behind the bus",
+    "The top of the rear window",
+    "The students sitting inside the bus"
+   ],
+   "aciklama": "Together with direct vision they should cover the whole area in front of the bus.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s6",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "What is the overhead inside rearview mirror for?",
+   "sik": [
+    "To watch passenger activity inside the bus",
+    "To judge the distance of cars behind",
+    "To see the front tires",
+    "To check the stop arm"
+   ],
+   "aciklama": "Use the outside mirrors for traffic. There is a large blind spot behind the bus.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s7",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "How far can the blind spot behind a school bus extend?",
+   "sik": [
+    "Up to 400 feet",
+    "Up to 10 feet",
+    "Up to 50 feet",
+    "Up to 100 feet"
+   ],
+   "aciklama": "It depends on the length and width of the bus.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s8",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "When should you adjust the mirrors on a school bus?",
+   "sik": [
+    "Before you operate the bus",
+    "Only after a crash or a repair",
+    "Once a month",
+    "While driving, at each stop"
+   ],
+   "aciklama": "Each mirror must be set correctly before any trip.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s9",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "How do convex mirrors show students beside the bus?",
+   "sik": [
+    "Smaller and farther away than they are",
+    "Larger and closer than they are",
+    "At exactly their real size",
+    "Only when they are moving"
+   ],
+   "aciklama": "Never judge distance by a convex mirror alone.",
+   "kaynak": "CDL Manual, Section 10.1"
+  },
+  {
+   "id": "s10",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "How far from students should the bus stop?",
+   "sik": [
+    "At least 10 feet",
+    "At least 1 foot",
+    "At least 3 feet",
+    "At least 50 feet"
+   ],
+   "aciklama": "This makes the students walk to the bus, so you can see their movements better.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s11",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "When should you turn on the alternating amber warning lights?",
+   "sik": [
+    "At least 200 feet before the stop",
+    "As the bus comes to a stop",
+    "After the door is open",
+    "When you leave the school"
+   ],
+   "aciklama": "That is about 5 to 10 seconds before the stop. State law may set another distance.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s12",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "When may students approach the bus to board?",
+   "sik": [
+    "When the driver gives a signal",
+    "As soon as they see the bus",
+    "While the bus is still rolling",
+    "When a car stops"
+   ],
+   "aciklama": "First check that all traffic has stopped.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s13",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "What should you do with the transmission at each stop?",
+   "sik": [
+    "Shift to Park and set the parking brake",
+    "Leave it in Drive and hold the brake pedal down",
+    "Leave it in low gear",
+    "Shift to Reverse to be ready to move"
+   ],
+   "aciklama": "Do this at every stop before you open the door.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s14",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "A student drops something near the bus. What should the student do?",
+   "sik": [
+    "Leave it and get the driver's attention",
+    "Pick it up quickly before the bus moves",
+    "Crawl under the bus to reach it",
+    "Ask an older friend to get it"
+   ],
+   "aciklama": "The driver may not see a child who bends down and may start to move.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s15",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "You cannot account for a student outside the bus. What should you do?",
+   "sik": [
+    "Secure the bus and check around and under it",
+    "Sound the horn twice and drive slowly away",
+    "Ask the other students and then go",
+    "Back up slowly so you can look"
+   ],
+   "aciklama": "Never move the bus until you know where every student is.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s16",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "How far in front of the bus should students cross the road?",
+   "sik": [
+    "At least 10 feet ahead of the bumper",
+    "Right against the bumper",
+    "2 feet ahead of the bumper",
+    "50 yards ahead of the bumper"
+   ],
+   "aciklama": "They must stay where you can see them and wait for your signal at the edge of the bus.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s17",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "What should you do after dropping off the last student?",
+   "sik": [
+    "Walk through the bus to look for children",
+    "Drive straight back to the yard before it gets dark",
+    "Lock the doors and refuel",
+    "Turn off the radio and the lights"
+   ],
+   "aciklama": "Also look for forgotten items, damage and open windows.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s18",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "A student misses the unloading stop. What must you not do?",
+   "sik": [
+    "Back up the bus",
+    "Follow the local procedure",
+    "Call dispatch for instructions",
+    "Tell the student to stay seated"
+   ],
+   "aciklama": "Backing up near a stop is very dangerous. Follow your school's rule for missed stops.",
+   "kaynak": "CDL Manual, Section 10.2"
+  },
+  {
+   "id": "s19",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "When must you evacuate a school bus?",
+   "sik": [
+    "When the bus is on fire",
+    "When a student is noisy",
+    "When traffic is heavy",
+    "When it is raining"
+   ],
+   "aciklama": "Evacuate also if the bus is stalled on railroad tracks, may be hit or may change position, or if there is a dangerous spill.",
+   "kaynak": "CDL Manual, Section 10.3"
+  },
+  {
+   "id": "s20",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "What is the general rule if there is no immediate danger?",
+   "sik": [
+    "Keep the students on the bus",
+    "Evacuate every time",
+    "Send them to walk home",
+    "Let the older ones decide"
+   ],
+   "aciklama": "Staying on the bus is often safer than standing near traffic.",
+   "kaynak": "CDL Manual, Section 10.3"
+  },
+  {
+   "id": "s21",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "How far from the road should you lead students in an evacuation?",
+   "sik": [
+    "At least 100 feet",
+    "At least 10 feet",
+    "At least 25 feet",
+    "At least 50 feet"
+   ],
+   "aciklama": "Lead them toward oncoming traffic, so debris does not hit them if the bus is struck.",
+   "kaynak": "CDL Manual, Section 10.3"
+  },
+  {
+   "id": "s22",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "Your bus is stalled on railroad tracks. Which way do you lead the students?",
+   "sik": [
+    "Toward the train, at an angle from the tracks",
+    "Along the tracks, in the direction the train is going",
+    "Behind the bus, close to the rear bumper",
+    "Across to the nearest rail"
+   ],
+   "aciklama": "If the bus is hit, the debris flies in the direction the train is moving.",
+   "kaynak": "CDL Manual, Section 10.4"
+  },
+  {
+   "id": "s23",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "There is a hazardous spill. How far away do you take the students?",
+   "sik": [
+    "At least 300 feet, upwind",
+    "At least 25 feet, downwind",
+    "At least 50 feet, upwind",
+    "At least 100 feet, downwind"
+   ],
+   "aciklama": "Upwind keeps fumes away from the students.",
+   "kaynak": "CDL Manual, Section 10.3"
+  },
+  {
+   "id": "s24",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "What should you know before driving a school bus onto railroad tracks?",
+   "sik": [
+    "The whole bus fits on the other side",
+    "The students are standing and ready to get out",
+    "The service door is locked open",
+    "A car is following close behind"
+   ],
+   "aciklama": "You need the length of the bus plus at least 15 feet beyond the tracks.",
+   "kaynak": "CDL Manual, Section 10.4"
+  },
+  {
+   "id": "s25",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "How does a passive railroad crossing differ from an active one?",
+   "sik": [
+    "It has no lights, bells or gates",
+    "It has more tracks",
+    "It is always closed",
+    "It has a police officer"
+   ],
+   "aciklama": "At a passive crossing the decision to go rests entirely with you.",
+   "kaynak": "CDL Manual, Section 10.4"
+  },
+  {
+   "id": "s26",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "When may you back up a school bus with students outside?",
+   "sik": [
+    "Never",
+    "When the horn works",
+    "When you are late",
+    "When it is daylight"
+   ],
+   "aciklama": "Backing is strongly discouraged. If you must, pick up students first and use a lookout.",
+   "kaynak": "CDL Manual, Section 10.7"
+  },
+  {
+   "id": "s27",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "In strong wind, what should you do with a school bus?",
+   "sik": [
+    "Slow down or pull off",
+    "Speed up a little to keep it steady",
+    "Open all the windows",
+    "Drive close to the center line"
+   ],
+   "aciklama": "The side of a bus acts like a sail and wind can push it sideways or tip it over.",
+   "kaynak": "CDL Manual, Section 10.7"
+  }
+ ]
+}

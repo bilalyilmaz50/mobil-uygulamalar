@@ -35,6 +35,27 @@ Sorular internet varken güncellenir, internet yokken de çalışır. Üyelik yo
 
 Bu uygulama Mesleki Yeterlilik Kurumuna veya başka bir kamu kurumuna ait değildir. Sorular özgündür, resmî sınav sorusu değildir ve sınavı geçme garantisi vermez. Uygulama eğitim belgesi vermez. Bazı mesleklerde teorik sınav sözlü yapılabilir. Kaynaklar: myk.gov.tr, mevzuat.gov.tr, csgb.gov.tr.
 
+## Exit 80 (ABD, İngilizce)
+**Ad (30):** Exit 80: CDL Practice Test
+**Kısa açıklama (80):** CDL permit test practice: general knowledge, air brakes, hazmat and more.
+**Kategori:** Education  **Hedef kitle:** 18+
+
+Getting your CDL? Practice for the knowledge tests, see what you missed and learn why.
+
+- General Knowledge, Air Brakes and Combination Vehicles for Class A and Class B.
+- Endorsements: Hazmat, Tank, Doubles and Triples, Passenger, School Bus.
+- 340+ original questions, each with a short explanation and its source.
+- Timed practice exams with the 80% passing score.
+- Practice by topic, or answer a quick set of 10.
+- Missed questions stay on a list until you get them right.
+- Numbers to know: psi limits, stopping distances, tie-downs and more on one page.
+
+Questions update when you are online and work without a connection too. No account needed.
+
+The app is free and shows ads. The first practice exam each day is free; a short video ad unlocks more. Topic practice is always open.
+
+Exit 80 is an independent study app. It does not represent and is not affiliated with FMCSA, AAMVA, any DMV or any other government agency. Questions are our own, not actual test questions, and passing is not guaranteed. The number of questions and time limits differ by state. Sources: https://www.fmcsa.dot.gov/registration/commercial-drivers-license and https://www.ecfr.gov/current/title-49
+
 ## Play Console formları (iki uygulama için)
 - Reklam içerir: Evet. Reklam kimliği (AD_ID) kullanır: Evet, reklam amacıyla.
 - Veri güvenliği: Google Mobile Ads SDK'nın topladıkları beyan edilir (yaklaşık konum/IP, cihaz kimliği, uygulama etkileşimi, tanılama). Güncel listeyi Google'ın AdMob veri açıklaması sayfasından işaretleyin.

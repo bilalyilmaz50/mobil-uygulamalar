@@ -1,0 +1,7 @@
+{
+  "appId": "com.linkosgb.cdlprep",
+  "appName": "Exit 80",
+  "webDir": "www",
+  "android": { "backgroundColor": "#006b3f" },
+  "plugins": { "SystemBars": { "style": "DARK" } }
+}

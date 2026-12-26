@@ -2,7 +2,7 @@
 # Deneme APK'larını sanal telefona kurar, açar, ekran görüntüsü alır.
 mkdir -p sonuc; hata=0
 BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-for u in gunluk-hesap:gunlukhesap myk-deneme:ustasinav; do
+for u in gunluk-hesap:gunlukhesap myk-deneme:ustasinav cdl-prep:cdlprep; do
   d=${u%%:*}; p=com.linkosgb.${u##*:}.deneme; f=$(ls apk/$d-deneme-apk/*.apk)
   { "$BT/aapt2" dump badging "$f" | grep -E "^package|dkVersion|testOnly|native-code"; "$BT/apksigner" verify --verbose "$f"; } > sonuc/$d-apk.txt 2>&1
   adb logcat -c
