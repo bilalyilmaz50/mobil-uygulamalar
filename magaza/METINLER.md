@@ -44,7 +44,7 @@ Getting your CDL? Practice for the knowledge tests, see what you missed and lear
 
 - General Knowledge, Air Brakes and Combination Vehicles for Class A and Class B.
 - Endorsements: Hazmat, Tank, Doubles and Triples, Passenger, School Bus.
-- 340+ original questions, each with a short explanation and its source.
+- 490+ original questions, each with a short explanation and its source.
 - Timed practice exams with the 80% passing score.
 - Practice by topic, or answer a quick set of 10.
 - Missed questions stay on a list until you get them right.

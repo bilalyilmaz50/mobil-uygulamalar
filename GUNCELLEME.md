@@ -54,13 +54,13 @@ Biçim sorular.json ile aynıdır; gruplar `testler`, özet rakamlar `sayilar` i
 - Bekleyen konu: 392.10, uyarı ışığı yanmayan demiryolu geçidinde durma istisnası (öneri, 30.05.2025; ek bilgi 27.03.2026). Kesinleşirse `general/conditions`, `hazmat/driving`, `passenger/road`, `school/emergencies` soruları gözden geçirilir.
 - 2026'da kalkanlar: sıvı yakıtlı fişek ve yedek sigorta (393.95), mahkûmiyeti eyalete bildirme (383.31). Bunlar soru yapılmaz.
 
-### Her gün 3 yeni soru
+### Her gün 5 yeni soru
 - Sorular İngilizce, kısa ve sade yazılır (10-15 yaş okuma düzeyi). AAMVA kitabının ve başka uygulamaların cümleleri KOPYALANMAZ; kitap telifli, bilgi kendi cümlemizle sorulur.
 - Doğru cevap bugün açılıp okunan bir kaynakta yazmalıdır: eCFR, FMCSA, PHMSA, TSA veya bir eyaletin resmî CDL kitabı. `kaynak`: "CDL Manual, Section 5.3" veya "49 CFR 393.95".
 - Eyalete göre değişen konu (sınav süresi, ücret, soru sayısı, dil) sorulmaz.
 - Doğru şık en uzun şık olmamalıdır; yanlış şıklar inandırıcı ve kesin yanlış olmalıdır. "All of the above" kullanılmaz.
 - `id`: g general, a air, c combo, h hazmat, t tank, d doubles, p passenger, s school + sıradaki sayı. Az soru olan gruba öncelik verilir. "Cevap denetimi" adımları aynen uygulanır.
-- Her gün 10 eski CDL sorusu sırayla yeniden okunur.
+- Her gün 20 eski CDL sorusu sırayla yeniden okunur.
 
 ## Yayınlama
 1. Dosyayı düzenle; `surum`u artır (YYYYAAGGnn), `tarih`i bugüne getir.

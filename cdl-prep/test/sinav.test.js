@@ -19,7 +19,7 @@ test('geçme sınırı %80: 50 soruda 40', () => {
   assert.equal(p(40).gerek, 40); assert.equal(p(40).yuzde, 80); assert.equal(p(39).yuzde, 78);
 });
 test('çalışma sırası: yeni, görülmemiş, yanlış, bilinen', () => {
-  const x = structuredClone(v.sorular.filter(s => s.grup === 'air')); x.slice(0, 4).forEach(s => { s.eklendi = '2030-01-01'; });
+  const x = structuredClone(v.sorular.filter(s => s.grup === 'air')); x.forEach(s => { delete s.eklendi; }); x.slice(0, 4).forEach(s => { s.eklendi = '2030-01-01'; });
   const d = Object.fromEntries(x.slice(4).map((s, i) => [s.id, i % 2])), t = S.calis(x, d, '2029-12-25');
   assert.equal(t.length, 10); assert.equal(t.filter(s => s.eklendi).length, 4); assert.ok(t.filter(s => !s.eklendi).every(s => d[s.id] === 0));
 });
