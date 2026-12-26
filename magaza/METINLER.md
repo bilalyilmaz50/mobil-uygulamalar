@@ -17,11 +17,11 @@ Rakamlar internet varken güncellenir. İnternet yokken son rakamlarla çalış�
 Bu uygulama bir kamu kurumuna ait değildir. Sonuçlar bilgi amaçlıdır; resmî bordro, hukuki görüş veya kredi teklifi yerine geçmez. Kaynaklar: Resmî Gazete (resmigazete.gov.tr), Gelir İdaresi Başkanlığı (gib.gov.tr), Çalışma ve Sosyal Güvenlik Bakanlığı (csgb.gov.tr), Hazine ve Maliye Bakanlığı (hmb.gov.tr).
 
 ## Usta Sınav
-**Ad (30):** Usta Sınav: MYK'ya Hazırlık
-**Kısa açıklama (80):** MYK, İSG, yüksekte çalışma ve yangın eğitimi için deneme ve testler.
+**Ad (30):** Usta Sınav: MYK ve İSG Testi
+**Kısa açıklama (80):** İş güvenliği, yüksekte çalışma, yangın ve MYK için deneme ve testler.
 **Kategori:** Eğitim  **Hedef kitle:** 18+
 
-Mesleki yeterlilik sınavına mı gireceksiniz? Mesleğinizi seçin, denemeyi çözün, eksiğinizi görün.
+İş güvenliği eğitimi mi alacaksınız, mesleki yeterlilik (MYK) sınavına mı gireceksiniz? Konunuzu seçin, denemeyi çözün, eksiğinizi görün.
 
 - Üç meslek: çelik kaynakçısı, iskele kurulum elemanı, ahşap kalıpçı.
 - Üç eğitim: iş sağlığı ve güvenliği, yüksekte çalışma, yangın.
@@ -33,7 +33,7 @@ Mesleki yeterlilik sınavına mı gireceksiniz? Mesleğinizi seçin, denemeyi ç
 
 Sorular internet varken güncellenir, internet yokken de çalışır. Üyelik yoktur.
 
-Bu uygulama Mesleki Yeterlilik Kurumuna veya başka bir kamu kurumuna ait değildir. Sorular özgündür, resmî sınav sorusu değildir ve sınavı geçme garantisi vermez. Uygulama eğitim belgesi vermez. Bazı mesleklerde teorik sınav sözlü yapılabilir. Kaynaklar: myk.gov.tr, mevzuat.gov.tr, csgb.gov.tr.
+Bu uygulama Mesleki Yeterlilik Kurumuna veya başka bir kamu kurumuna ait değildir. Sorular özgündür, resmî sınav sorusu değildir ve sınavı geçme garantisi vermez. Uygulama eğitim belgesi vermez. İSG soruları çalışan eğitimi içindir, iş güvenliği uzmanlığı sınavına yönelik değildir. Bazı mesleklerde teorik sınav sözlü yapılabilir. Kaynaklar: myk.gov.tr, mevzuat.gov.tr, csgb.gov.tr.
 
 ## Exit 80 (ABD, İngilizce)
 **Ad (30):** Exit 80: CDL Practice Test
