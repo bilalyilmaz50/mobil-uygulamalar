@@ -4,8 +4,18 @@ import gomulu from '../../veri/sorular.json' with { type: 'json' };
 import { yukle, yenile, KOK, esc } from './veri.js';
 import * as S from './sinav.js';
 import * as R from './reklam.js';
+import logo from './logo.png';
 
 const SITE = 'https://linkosgb.com.tr/';
+/** LİNK OSGB tanıtım bölümü. Metin, seçilen meslek veya eğitime göre açılır. */
+const tanitim = egitim => `<section class="osgb"><img src="${logo}" alt="LİNK OSGB" width="250">
+<h2>İstanbul'da işe giriş sağlık raporu</h2>
+<p>${egitim ? 'İSG, yüksekte çalışma ve yangın eğitimi mi alacaksınız?' : 'Mesleki yeterlilik belgesi mi alacaksınız?'} Sağlık raporunuz ve belgeniz için LİNK OSGB'ye başvurabilirsiniz.</p>
+<ul><li>İşe giriş ve periyodik muayene raporu</li><li>Akciğer grafisi, işitme ve solunum testi, EKG, göz muayenesi, kan tetkikleri</li><li>İSG, yüksekte çalışma ve yangın eğitimleri</li><li>MYK mesleki yeterlilik belgesi başvurusu</li></ul>
+<a class="btn" href="https://wa.me/905406224702" target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+<a class="btn cizgi" href="tel:+902166224702">Arayın: 0216 622 47 02</a>
+<a class="btn cizgi" href="${SITE}ise-giris-saglik-raporu/" target="_blank" rel="noopener">Sağlık raporu hakkında bilgi</a>
+<p class="kucuk">Sancaktepe, İstanbul. Hafta içi 09.00-17.00. Bu uygulama eğitim belgesi veya sağlık raporu vermez.</p></section>`;
 let V = yukle(gomulu);
 const ekran = document.getElementById('ekran');
 const SEKIL = { // özgün levha çizimleri
@@ -50,7 +60,7 @@ function ana() {
 <div class="ic"><section><button class="btn" data-is="karisik">Rastgele ${S.TEST_SORU} soru çöz</button><p class="kucuk">Her seferinde farklı sorular gelir.${yeniSayi ? ` Son 7 günde ${yeniSayi} yeni soru eklendi.` : ''}</p></section>${y ? `<section><div class="kart"><h2>Yanlışlarım: ${y} soru</h2><p>Doğru cevapladığınız soru listeden çıkar.</p><button class="btn" data-is="yanlis">Yanlışları tekrar çöz</button></div></section>` : ''}
 <section><h2>${esc(m.ad)} konuları</h2><p class="kucuk">${esc(m.bilgi)}</p><ul class="liste">${konular(m.id, m.konular)}</ul></section>
 ${m.ortak === 0 ? '' : `<section><h2>Ortak güvenlik konuları</h2><p class="kucuk">Bütün meslekler için geçerlidir.</p><ul class="liste">${konular('ortak', V.ortakKonular)}</ul></section>`}
-<section class="kart"><h2>${m.tur === 'egitim' ? 'Eğitim mi alacaksınız?' : 'Belge mi alacaksınız?'}</h2><p>${m.tur === 'egitim' ? 'Bu uygulama eğitim belgesi vermez. Eğitim için LİNK OSGB ile görüşebilirsiniz.' : 'Mesleki yeterlilik belgesi başvurusu için LİNK OSGB ile görüşebilirsiniz.'}</p><a class="btn" href="${SITE}" target="_blank" rel="noopener">LİNK OSGB'den bilgi al</a></section>
+${tanitim(m.tur === 'egitim')}
 <footer>Bu uygulama Mesleki Yeterlilik Kurumunun veya başka bir kamu kurumunun uygulaması değildir. Sorular özgündür, resmî sınav sorusu değildir. İş yerinizde her zaman yetkilinin talimatına uyun.<br>
 Kaynaklar: <a href="https://www.mevzuat.gov.tr" target="_blank" rel="noopener">mevzuat.gov.tr</a>, <a href="https://www.myk.gov.tr" target="_blank" rel="noopener">myk.gov.tr</a>, <a href="https://www.csgb.gov.tr" target="_blank" rel="noopener">csgb.gov.tr</a><br>
 Sorular internet varken güncellenir. Son güncelleme: ${V.tarih.split('-').reverse().join('.')}. ${R.gizlilikFormuVar() ? '<br><button data-is="tercih">Reklam tercihleri</button>' : ''}</footer></div>`);
@@ -82,7 +92,7 @@ function sonuc() {
   goster(`<div class="sonuc" style="--sr:${gecti ? '#00713d' : '#0057b8'}"><div class="ic"><strong>${p.yuzde}</strong><h2>${sinav ? (gecti ? 'Geçtiniz' : `Geçme notu ${S.GECME}, biraz daha çalışın`) : 'Test bitti'}</h2><p>${p.toplam} soruda ${p.dogru} doğru</p></div></div>
 <div class="ic"><div class="alt"><button class="btn cizgi" data-is="ana">Ana sayfa</button><button class="btn" data-is="yanlis" ${yanlislar().length ? '' : 'disabled hidden'}>Yanlışları çöz</button></div>
 ${kotu.length ? `<section><h2>Gözden geçirin</h2>${kotu.map(([s, c]) => `<div class="ince"><p><b>${esc(s.soru)}</b></p>${c === null ? '<p class="yy">Boş bıraktınız</p>' : `<p class="yy">Cevabınız: ${esc(s.sik[c])}</p>`}<p class="dy">Doğrusu: ${esc(s.sik[s.dogru])}</p><p class="kucuk">${esc(s.aciklama)}</p></div>`).join('')}</section>` : ''}
-${gecti ? `<section class="kart"><h2>Gerçek sınava hazır mısınız?</h2><a class="btn" href="${SITE}" target="_blank" rel="noopener">LİNK OSGB'den bilgi al</a></section>` : ''}</div>`);
+${gecti ? `${tanitim(V.meslekler.find(x => x.id === O.m)?.tur === 'egitim')}` : ''}</div>`);
 }
 async function cik() {
   if (O.tur === 'deneme' && !await sor('Denemeden çıkılsın mı?', 'Cevaplarınız kalır ama süre işlemeye devam eder.', 'Çık')) return;

@@ -35,3 +35,4 @@ dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);max-wid
 .reklam-ornek{position:fixed;inset:auto 0 0;height:56px;display:grid;place-items:center;background:#d8d8d8;color:#333;font-size:15px;z-index:3}
 .reklam-tam{min-height:60vh;text-align:center;background:#d8d8d8;color:#222}.reklam-tam p{margin:20vh 0 24px}
 small{font-size:15px;color:var(--soluk)}
+.osgb{background:#fff;color:#0a1c33;border:2px solid #0057b8;border-radius:18px;padding:20px 18px}.osgb img{display:block;width:min(250px,80%);height:auto;margin:0 auto 16px}.osgb ul{margin:10px 0 16px;padding-left:20px}.osgb li{margin:4px 0}.osgb li::marker{color:#c8102e}.osgb .btn+.btn{margin-top:10px}.osgb .cizgi{color:#0057b8;border-color:#0057b8}.osgb .kucuk{color:#4c5d73;margin:14px 0 0}
