@@ -1,0 +1,8 @@
+Starting: Intent { cmp=com.linkosgb.ustasinav.deneme/com.linkosgb.ustasinav.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.linkosgb.ustasinav.deneme/com.linkosgb.ustasinav.MainActivity
+TotalTime: 1466
+WaitTime: 1469
+Complete
+6622

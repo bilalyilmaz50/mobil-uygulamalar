@@ -1,0 +1,8 @@
+Starting: Intent { cmp=com.linkosgb.gunlukhesap.deneme/com.linkosgb.gunlukhesap.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.linkosgb.gunlukhesap.deneme/com.linkosgb.gunlukhesap.MainActivity
+TotalTime: 6093
+WaitTime: 6145
+Complete
+2454
