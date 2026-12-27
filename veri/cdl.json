@@ -1,6 +1,6 @@
 {
- "surum": 2026122602,
- "tarih": "2026-12-26",
+ "surum": 2026122701,
+ "tarih": "2026-12-27",
  "testler": [
   {
    "id": "general",
@@ -7320,6 +7320,81 @@
    "aciklama": "Use it in fog, rain or snow. Know your local rules for strobe lights.",
    "kaynak": "CDL Manual, Section 10.7",
    "eklendi": "2026-12-26"
+  },
+  {
+   "id": "s43",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "How far out from each side of a school bus does the danger zone reach?",
+   "sik": [
+    "10 feet",
+    "2 feet",
+    "50 feet",
+    "100 feet"
+   ],
+   "aciklama": "The danger zone also covers 10 feet behind the rear bumper and up to 30 feet in front.",
+   "kaynak": "CDL Manual, Section 10.1",
+   "eklendi": "2026-12-27"
+  },
+  {
+   "id": "p41",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "You have a learner's permit with the P endorsement. Who may ride in the bus while you practice?",
+   "sik": [
+    "Other trainees and your CDL trainer",
+    "Paying riders on short trips only",
+    "Friends who sign a release form",
+    "Any adult who wears a seat belt"
+   ],
+   "aciklama": "Test examiners and government inspectors may ride too. Regular passengers may not.",
+   "kaynak": "49 CFR 383.25",
+   "eklendi": "2026-12-27"
+  },
+  {
+   "id": "d39",
+   "grup": "doubles",
+   "konu": "driving",
+   "soru": "You hold only a commercial learner's permit. May you practice pulling doubles on public roads?",
+   "sik": [
+    "No, a permit cannot carry the T endorsement",
+    "Yes, if a CDL holder sits beside you",
+    "Yes, if both of the trailers are empty",
+    "Yes, but only during daylight hours"
+   ],
+   "aciklama": "The only endorsements allowed on a learner's permit are P, S and N.",
+   "kaynak": "49 CFR 383.25",
+   "eklendi": "2026-12-27"
+  },
+  {
+   "id": "t40",
+   "grup": "tank",
+   "konu": "driving",
+   "soru": "You have a learner's permit with the N endorsement. Which tank vehicle may you drive?",
+   "sik": [
+    "Only an empty one",
+    "One that is up to half full",
+    "A full one with a trainer aboard",
+    "Any tank that has baffles"
+   ],
+   "aciklama": "You may haul liquid only after you get your CDL with the N endorsement.",
+   "kaynak": "49 CFR 383.25",
+   "eklendi": "2026-12-27"
+  },
+  {
+   "id": "c54",
+   "grup": "combo",
+   "konu": "airlines",
+   "soru": "A trailer breaks away from the tractor. Its brakes come on by themselves. How long must they stay on at the least?",
+   "sik": [
+    "15 minutes",
+    "1 minute",
+    "2 minutes",
+    "5 minutes"
+   ],
+   "aciklama": "The brakes must apply at once when the trailer breaks away and hold for at least 15 minutes.",
+   "kaynak": "49 CFR 393.43",
+   "eklendi": "2026-12-27"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "surum": 2026122601,
- "tarih": "2026-12-26",
+ "surum": 2026122701,
+ "tarih": "2026-12-27",
  "meslekler": [
   {
    "id": "kaynakci",
@@ -578,6 +578,11 @@
   {"id": "f052", "grup": "yangin", "konu": "tahliye", "soru": "Kaçış yolunda geçici olarak malzeme bırakılabilir mi?", "sik": ["Hayır, hiçbir zaman bırakılmaz", "Evet, bir günden kısa süreyle", "Evet, gece vardiyasında", "Evet, malzeme hafifse"], "aciklama": "Dumanlı ortamda küçük bir engel bile ölümcül olabilir.", "eklendi": "2026-12-26"},
   {"id": "f053", "grup": "yangin", "konu": "tahliye", "soru": "Merdivenden tahliyede nasıl hareket edilir?", "sik": ["Koşmadan, tırabzana tutunarak, tek sıra", "Öndekileri iterek, olabildiğince hızlı", "Basamakları üçer üçer atlayarak", "Durup telefonla çekim yaparak"], "aciklama": "Panik ve itişme, düşme ve ezilmeye yol açar.", "eklendi": "2026-12-26"},
   {"id": "f054", "grup": "yangin", "konu": "tahliye", "soru": "İtfaiye geldiğinde ona hangi bilgi verilir?", "sik": ["İçeride kalan olup olmadığı ve tehlikeli maddelerin yeri", "İşyerinin geçen yılki kazancı ve müşteri sayısı", "Çalışanların izin günleri", "Binanın satış fiyatı"], "aciklama": "LPG, kimyasal ve elektrik ana şalterinin yeri de söylenir.", "eklendi": "2026-12-26"},
-  {"id": "f055", "grup": "yangin", "konu": "tahliye", "soru": "Acil aydınlatma ne işe yarar?", "sik": ["Elektrik kesilince kaçış yolunu görünür kılar", "Mesai sonunda enerji tasarrufu sağlar", "Yangını söndürür", "Dumanı emer"], "aciklama": "Düzenli test edilir ve önü kapatılmaz.", "eklendi": "2026-12-26"}
+  {"id": "f055", "grup": "yangin", "konu": "tahliye", "soru": "Acil aydınlatma ne işe yarar?", "sik": ["Elektrik kesilince kaçış yolunu görünür kılar", "Mesai sonunda enerji tasarrufu sağlar", "Yangını söndürür", "Dumanı emer"], "aciklama": "Düzenli test edilir ve önü kapatılmaz.", "eklendi": "2026-12-26"},
+  {"id": "e063", "grup": "isg", "konu": "saglik", "soru": "Kulak koruyucunun etkisi hesaba katıldığında, çalışanın günlük gürültü maruziyeti en fazla kaç dB(A) olabilir?", "sik": ["87", "95", "100", "110"], "aciklama": "Maruziyet sınır değeri 87 dB(A)'dır ve aşılamaz. 80 ve 85 dB(A) ise önlem almayı gerektiren eylem değerleridir.", "kaynak": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik, md. 5", "eklendi": "2026-12-27"},
+  {"id": "o104", "grup": "ortak", "konu": "ilkyardim", "soru": "İlkyardımcı belgesi kaç yıl geçerlidir?", "sik": ["3", "1", "5", "10"], "aciklama": "Belgenin yenilenmesi için süre dolmadan önceki üç ay içinde güncelleme eğitimi alınır.", "kaynak": "İlkyardım Yönetmeliği, md. 23", "eklendi": "2026-12-27"},
+  {"id": "y055", "grup": "yuksekte", "konu": "ekipman", "soru": "İple erişim yönteminde (ipe asılı çalışmada) kural olarak en az kaç ayrı ip bulunur?", "sik": ["İki: çalışma ipi ve güvenlik ipi", "Bir: yalnız çalışma ipi", "Dört: her kol ve bacak için bir ip", "Sayısı önemsizdir, kalın olması yeter"], "aciklama": "Çalışma ipi koparsa güvenlik ipi düşmeyi önler. Tek ip, ancak ikinci ipin işi daha tehlikeli yaptığı istisnai durumda ve ek önlemle kullanılabilir.", "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Ek-2 md. 4.4", "eklendi": "2026-12-27"},
+  {"id": "f056", "grup": "yangin", "konu": "sondurucu", "soru": "Yüksek tehlike sınıfındaki binada her kaç metrekare için en az bir adet 6 kg'lık kuru tozlu söndürücü bulundurulur?", "sik": ["250", "500", "750", "1000"], "aciklama": "Orta ve yüksek tehlike sınıfında her 250 m², düşük tehlike sınıfında her 500 m² inşaat alanı için en az bir adet gerekir.", "kaynak": "Binaların Yangından Korunması Hakkında Yönetmelik, md. 99", "eklendi": "2026-12-27"},
+  {"id": "c071", "grup": "kalipci", "konu": "beton", "soru": "Beton dökümü sürerken kalıplar ne zaman kontrol edilir?", "sik": ["Döküm bitene kadar sürekli", "Yalnız ilk beton döküldüğünde", "Yalnız bir ses duyulursa", "Ertesi gün, beton sertleşince"], "aciklama": "Kalıptaki açılma veya oturma erken görülürse döküm durdurulup alan boşaltılabilir.", "kaynak": "Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği, Ek-4 md. 81", "eklendi": "2026-12-27"}
  ]
 }
