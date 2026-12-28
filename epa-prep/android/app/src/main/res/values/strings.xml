@@ -4,5 +4,5 @@
     <string name="title_activity_main">Low Side</string>
     <string name="package_name">com.linkosgb.epaprep</string>
     <string name="custom_url_scheme">com.linkosgb.epaprep</string>
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-3818496549830386~6519138741</string>
 </resources>

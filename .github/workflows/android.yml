@@ -33,7 +33,7 @@ jobs:
         env: { YAYIN: '1' }
         run: |
           npm run sync
-          [ "${{ matrix.uygulama }}" = epa-prep ] || grep -q 'ca-app-pub-3818496549830386' www/index.html
+          grep -q 'ca-app-pub-3818496549830386' www/index.html
           cd android && ./gradlew bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:

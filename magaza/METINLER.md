@@ -56,6 +56,27 @@ The app is free and shows ads. The first practice exam each day is free; a short
 
 Exit 80 is an independent study app. It does not represent and is not affiliated with FMCSA, AAMVA, any DMV or any other government agency. Questions are our own, not actual test questions, and passing is not guaranteed. The number of questions and time limits differ by state. Sources: https://www.fmcsa.dot.gov/registration/commercial-drivers-license and https://www.ecfr.gov/current/title-49
 
+## Low Side (ABD, İngilizce)
+**Ad (30):** Low Side: EPA 608 Practice
+**Kısa açıklama (80):** EPA 608 exam practice for HVAC techs: Core, Type I, II, III, A2L and PT gauge.
+**Kategori:** Education  **Hedef kitle:** 18+
+
+Studying for the EPA Section 608 exam? Practice each section, see what you missed and learn why.
+
+- Core, Type I, Type II and Type III, plus everything you need for Universal.
+- A2L and A3 refrigerants such as R-32, R-454B and R-290, which are part of the updated 2027 exam.
+- 320+ original questions, each with a short explanation and its source.
+- Timed 25-question practice exams with the real 70% passing score.
+- PT gauge: pick one of 12 refrigerants, set the temperature and read the pressure.
+- Key numbers on one page: evacuation levels, leak rates, recovery percentages and cylinder limits.
+- Missed questions stay on a list until you get them right.
+
+Questions update when you are online and work without a connection too. No account needed.
+
+The app is free and shows ads. The first practice exam each day is free; a short video ad unlocks more. Topic practice is always open.
+
+Low Side is an independent study app. It does not represent and is not affiliated with the EPA, any other government agency or any certifying organization. Using it does not certify you. Questions are our own, not actual exam questions, and passing is not guaranteed. Sources: https://www.epa.gov/section608 and https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F
+
 ## Play Console formları (iki uygulama için)
 - Reklam içerir: Evet. Reklam kimliği (AD_ID) kullanır: Evet, reklam amacıyla.
 - Veri güvenliği: Google Mobile Ads SDK'nın topladıkları beyan edilir (yaklaşık konum/IP, cihaz kimliği, uygulama etkileşimi, tanılama). Güncel listeyi Google'ın AdMob veri açıklaması sayfasından işaretleyin.
