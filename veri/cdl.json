@@ -1,6 +1,6 @@
 {
- "surum": 2026122701,
- "tarih": "2026-12-27",
+ "surum": 2026122801,
+ "tarih": "2026-12-28",
  "testler": [
   {
    "id": "general",
@@ -7395,6 +7395,81 @@
    "aciklama": "The brakes must apply at once when the trailer breaks away and hold for at least 15 minutes.",
    "kaynak": "49 CFR 393.43",
    "eklendi": "2026-12-27"
+  },
+  {
+   "id": "d40",
+   "grup": "doubles",
+   "konu": "coupling",
+   "soru": "The converter dolly carries a spare tire. What should you check about it?",
+   "sik": [
+    "That it is secured",
+    "That it is painted yellow",
+    "That it touches the road",
+    "That it has no air in it"
+   ],
+   "aciklama": "Check this during the walk-around, along with the pintle hook, safety chains and light cords.",
+   "kaynak": "CDL Manual, Section 7.3",
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "t41",
+   "grup": "tank",
+   "konu": "design",
+   "soru": "A cargo tank is marked \"6-26 P, V\". What does \"6-26\" tell you?",
+   "sik": [
+    "The month and year of the tests",
+    "The date the next tests are due",
+    "The serial number of the tank",
+    "The legal speed and weight limits"
+   ],
+   "aciklama": "The letters show the type of test. P is a pressure test and V is an external visual inspection.",
+   "kaynak": "49 CFR 180.415",
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "p42",
+   "grup": "passenger",
+   "konu": "inspection",
+   "soru": "Some buses have seats in the aisle. What must such a seat do when nobody is sitting in it?",
+   "sik": [
+    "Fold up by itself",
+    "Lock in the open position",
+    "Turn to face the rear door",
+    "Slide under the seat behind it"
+   ],
+   "aciklama": "The aisle must be left clear so that riders can get out. Every seat must also be fastened to the bus.",
+   "kaynak": "49 CFR 393.91",
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "s44",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "Students have just boarded your school bus. What must you wait for before you move?",
+   "sik": [
+    "All are seated and facing forward",
+    "Most of them have found a seat",
+    "They have put bags in the aisle",
+    "They have opened the windows"
+   ],
+   "aciklama": "A student who is still standing can fall when the bus starts to move.",
+   "kaynak": "CDL Manual, Section 10.2",
+   "eklendi": "2026-12-28"
+  },
+  {
+   "id": "s45",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "A student misbehaves badly on the way home. Where may you put the student off the bus?",
+   "sik": [
+    "Only at school or the student's own stop",
+    "At the next stop on the route, whichever it is",
+    "At any corner with a sidewalk",
+    "At the nearest open store"
+   ],
+   "aciklama": "If you cannot drive safely, stop in a safe place and call a school administrator or the police to come for the student.",
+   "kaynak": "CDL Manual, Section 10.5",
+   "eklendi": "2026-12-28"
   }
  ]
 }
