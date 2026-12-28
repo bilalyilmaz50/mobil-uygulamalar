@@ -3,14 +3,14 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['gunluk-hesap/**', 'myk-deneme/**', 'cdl-prep/**', '.github/workflows/android.yml']
+    paths: ['gunluk-hesap/**', 'myk-deneme/**', 'cdl-prep/**', 'epa-prep/**', '.github/workflows/android.yml']
 permissions: { contents: read }
 jobs:
   derle:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      matrix: { uygulama: [gunluk-hesap, myk-deneme, cdl-prep] }
+      matrix: { uygulama: [gunluk-hesap, myk-deneme, cdl-prep, epa-prep] }
     defaults: { run: { working-directory: '${{ matrix.uygulama }}' } }
     env:
       SURUM_KODU: ${{ github.run_number }}
@@ -33,7 +33,7 @@ jobs:
         env: { YAYIN: '1' }
         run: |
           npm run sync
-          grep -q 'ca-app-pub-3818496549830386' www/index.html
+          [ "${{ matrix.uygulama }}" = epa-prep ] || grep -q 'ca-app-pub-3818496549830386' www/index.html
           cd android && ./gradlew bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
@@ -80,9 +80,11 @@ jobs:
           cp /tmp/gelen/gunluk-hesap-deneme-apk/*.apk Gunluk-Hesap-deneme.apk
           cp /tmp/gelen/myk-deneme-deneme-apk/*.apk Usta-Sinav-deneme.apk
           cp /tmp/gelen/cdl-prep-deneme-apk/*.apk Exit-80-deneme.apk
+          cp /tmp/gelen/epa-prep-deneme-apk/*.apk Low-Side-deneme.apk
           cp /tmp/gelen/gunluk-hesap-magaza-aab/*.aab Gunluk-Hesap-imzasiz.aab
           cp /tmp/gelen/myk-deneme-magaza-aab/*.aab Usta-Sinav-imzasiz.aab
           cp /tmp/gelen/cdl-prep-magaza-aab/*.aab Exit-80-imzasiz.aab
+          cp /tmp/gelen/epa-prep-magaza-aab/*.aab Low-Side-imzasiz.aab
           cp -r /tmp/gelen/test-* . || true
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Deneme APK ${{ github.run_number }}" && git push -f origin apk

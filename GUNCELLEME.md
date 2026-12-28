@@ -1,6 +1,6 @@
 # Otomatik mevzuat güncellemesi: kurallar
 
-Uygulamalar `veri/hesap.json`, `veri/sorular.json` ve `veri/cdl.json` dosyalarını `main` dalından okur (en çok 6 saatte bir).
+Uygulamalar `veri/hesap.json`, `veri/sorular.json`, `veri/cdl.json` ve `veri/epa.json` dosyalarını `main` dalından okur (en çok 6 saatte bir).
 Bu dosyalara yazılan her şey doğrudan kullanıcıya gider.
 
 ## Kaynak
@@ -62,8 +62,22 @@ Biçim sorular.json ile aynıdır; gruplar `testler`, özet rakamlar `sayilar` i
 - `id`: g general, a air, c combo, h hazmat, t tank, d doubles, p passenger, s school + sıradaki sayı. Az soru olan gruba öncelik verilir. "Cevap denetimi" adımları aynen uygulanır.
 - Her gün 20 eski CDL sorusu sırayla yeniden okunur.
 
+## epa.json: Low Side (ABD, EPA 608 sınavı, İngilizce)
+Biçim cdl.json ile aynıdır; ayrıca `pt` basınç tablosu vardır ve günlük görev ona DOKUNMAZ. Her soruda `kaynak` zorunludur.
+
+### Kural takibi (her gün)
+- 40 CFR Part 82 Subpart F (82.150-82.169), 40 CFR 19.4 (en yüksek ceza), epa.gov/section608, Federal Register, ESCO Institute ve RSES sınav duyuruları.
+- Yalnız YÜRÜRLÜĞE GİRMİŞ nihai kural işlenir; öneri raporda bir satırla anılır. Değişen rakam soru, açıklama ve `sayilar` içinde birlikte düzeltilir.
+- Yeni soru havuzu 1 Ocak 2027'den beri tek geçerli havuzdur. AIM Act kuralları (15 lb sızıntı kuralı, GWP 700 sınırı, HFC kotası) SINAV KAPSAMI DIŞINDADIR, soru yapılmaz.
+- 82.157 sızıntı onarımı yalnız 50 lb ve üzeri, ozon tüketen soğutucu içeren cihazlar içindir (%10, %20, %30). Eski kitaplardaki %15 ve %35 yanlıştır.
+
+### Her gün 5 yeni soru
+- Az sorusu olan bölüm ve konuya öncelik verilir. `id`: c core, a type1, h type2, l type3 + sıradaki sayı.
+- Doğru cevap bugün açılıp okunan bir kaynakta yazmalıdır: eCFR, EPA, ASHRAE, AHRI, DOT, ESCO kitabı veya üretici kılavuzu. Kaynaklar çelişirse eCFR geçerlidir.
+- Kitap ve başka uygulama cümlesi kopyalanmaz. "Cevap denetimi" adımları aynen uygulanır. Her gün 15 eski EPA sorusu yeniden okunur.
+
 ## Yayınlama
 1. Dosyayı düzenle; `surum`u artır (YYYYAAGGnn), `tarih`i bugüne getir.
 2. `node araclar/denetle.mjs HEAD` çalıştır. HATALI derse yayınlama; dosyayı geri al ve raporla. Denetim betiğini veya `dogrula.js` dosyalarını DEĞİŞTİRME. `TOPLU=1` ve commit mesajında `[toplu]` yalnız elle yapılan büyük düzenlemeler içindir, günlük görev KULLANMAZ.
-3. `cd gunluk-hesap && node --test`, `cd myk-deneme && node --test` ve `cd cdl-prep && node --test`.
+3. `cd gunluk-hesap && node --test`, `cd myk-deneme && node --test` `cd cdl-prep && node --test` ve `cd epa-prep && npm ci --ignore-scripts && node --test`.
 4. Yalnız `veri/` altını commit et. Mesajda değişen rakam, tebliğ adı, Resmî Gazete tarih ve sayısı bulunsun. `main` dalına gönder.

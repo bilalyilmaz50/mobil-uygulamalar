@@ -1,0 +1,5417 @@
+{
+ "surum": 2026122801,
+ "tarih": "2026-12-28",
+ "testler": [
+  {
+   "id": "core",
+   "ad": "Core",
+   "soru": 25,
+   "bilgi": "Everyone takes Core. You need it for any type of certification.",
+   "konular": {
+    "ozone": "Ozone, climate and refrigerant types",
+    "law": "Clean Air Act and venting",
+    "cert": "Certification, sales and records",
+    "a2l": "A2L and A3 refrigerants",
+    "cycle": "Refrigeration cycle, oils and blends",
+    "three": "Recover, recycle, reclaim",
+    "safety": "Safety, cylinders and shipping"
+   }
+  },
+  {
+   "id": "type1",
+   "ad": "Type I: Small Appliances",
+   "soru": 25,
+   "bilgi": "For factory-sealed units with 5 lb or less, such as refrigerators and window units.",
+   "konular": {
+    "rules": "Definitions and recovery rules",
+    "technique": "Recovery techniques",
+    "safety": "Safety and flammable refrigerants"
+   }
+  },
+  {
+   "id": "type2",
+   "ad": "Type II: High Pressure",
+   "soru": 25,
+   "bilgi": "For split systems, heat pumps, rooftop units and supermarket refrigeration.",
+   "konular": {
+    "leak": "Leak detection and repair",
+    "levels": "Evacuation levels and repairs",
+    "recovery": "Recovery techniques",
+    "system": "Systems, charging and vacuum"
+   }
+  },
+  {
+   "id": "type3",
+   "ad": "Type III: Low Pressure",
+   "soru": 25,
+   "bilgi": "For low-pressure chillers with refrigerants such as R-123 and R-1233zd(E).",
+   "konular": {
+    "leak": "Leak detection and repair",
+    "recovery": "Recovery rules and techniques",
+    "service": "Purge units, charging and operation",
+    "safety": "Machine room safety"
+   }
+  }
+ ],
+ "sayilar": [
+  {
+   "baslik": "Evacuation levels, equipment made after 1993",
+   "satir": [
+    [
+     "High pressure under 200 lb (R-22, R-410A)",
+     "0 in. Hg"
+    ],
+    [
+     "High pressure, 200 lb or more",
+     "10 in. Hg"
+    ],
+    [
+     "Medium pressure under 200 lb (R-134a)",
+     "10 in. Hg"
+    ],
+    [
+     "Medium pressure, 200 lb or more",
+     "15 in. Hg"
+    ],
+    [
+     "Very high pressure",
+     "0 in. Hg"
+    ],
+    [
+     "Low pressure (R-123)",
+     "25 mm Hg absolute"
+    ]
+   ]
+  },
+  {
+   "baslik": "Small appliances",
+   "satir": [
+    [
+     "Definition",
+     "Factory sealed, 5 lb or less"
+    ],
+    [
+     "Recover, compressor runs",
+     "90%"
+    ],
+    [
+     "Recover, compressor does not run",
+     "80%"
+    ],
+    [
+     "Or evacuate to",
+     "4 in. Hg"
+    ],
+    [
+     "Passive recovery allowed up to",
+     "15 lb"
+    ]
+   ]
+  },
+  {
+   "baslik": "Leak repair, 50 lb or more of R-22, R-123 and other ozone-depleting types",
+   "satir": [
+    [
+     "Comfort cooling",
+     "10% a year"
+    ],
+    [
+     "Commercial refrigeration",
+     "20% a year"
+    ],
+    [
+     "Industrial process",
+     "30% a year"
+    ],
+    [
+     "Time to repair",
+     "30 days"
+    ],
+    [
+     "With process shutdown",
+     "120 days"
+    ],
+    [
+     "Follow-up test",
+     "Within 10 days"
+    ],
+    [
+     "Report chronic leaks to EPA",
+     "125% a year"
+    ]
+   ]
+  },
+  {
+   "baslik": "Low-pressure chillers",
+   "satir": [
+    [
+     "Highest leak test pressure",
+     "10 psig"
+    ],
+    [
+     "Rupture disc opens",
+     "15 psig"
+    ],
+    [
+     "Heat oil before draining to",
+     "130°F"
+    ],
+    [
+     "Recovery unit high-pressure cutout",
+     "10 psig"
+    ],
+    [
+     "Oil change, highest pressure",
+     "5 psig"
+    ]
+   ]
+  },
+  {
+   "baslik": "Safety and cylinders",
+   "satir": [
+    [
+     "Fill limit",
+     "80%"
+    ],
+    [
+     "Cylinder retest",
+     "Every 5 years"
+    ],
+    [
+     "Recovery cylinder colors",
+     "Gray, yellow top"
+    ],
+    [
+     "Flammable refrigerant",
+     "Red band or top"
+    ],
+    [
+     "Good deep vacuum",
+     "500 microns"
+    ]
+   ]
+  },
+  {
+   "baslik": "Exam and records",
+   "satir": [
+    [
+     "Questions in each section",
+     "25"
+    ],
+    [
+     "Needed to pass",
+     "18 (70%)"
+    ],
+    [
+     "Keep records",
+     "3 years"
+    ],
+    [
+     "Highest penalty",
+     "$124,426 a day"
+    ],
+    [
+     "Certification expires",
+     "Never"
+    ]
+   ]
+  },
+  {
+   "baslik": "Safety groups",
+   "satir": [
+    [
+     "A1",
+     "R-22, R-134a, R-410A, R-1233zd(E)"
+    ],
+    [
+     "A2L",
+     "R-32, R-454B, R-1234yf"
+    ],
+    [
+     "A3",
+     "R-290, R-600a"
+    ],
+    [
+     "B1",
+     "R-123"
+    ],
+    [
+     "B2L",
+     "R-717 (ammonia)"
+    ]
+   ]
+  }
+ ],
+ "pt": {
+  "sicaklik": [
+   -40,
+   -35,
+   -30,
+   -25,
+   -20,
+   -15,
+   -10,
+   -5,
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   55,
+   60,
+   65,
+   70,
+   75,
+   80,
+   85,
+   90,
+   95,
+   100,
+   105,
+   110,
+   115,
+   120,
+   125,
+   130,
+   135,
+   140
+  ],
+  "gaz": [
+   {
+    "ad": "R-454B",
+    "sinif": "A2L",
+    "b": [
+     9.8,
+     13.0,
+     16.6,
+     20.5,
+     24.8,
+     29.4,
+     34.5,
+     40.0,
+     45.9,
+     52.3,
+     59.3,
+     66.8,
+     74.8,
+     83.4,
+     92.7,
+     102.6,
+     113.1,
+     124.4,
+     136.4,
+     149.2,
+     162.7,
+     177.1,
+     192.3,
+     208.4,
+     225.4,
+     243.4,
+     262.4,
+     282.3,
+     303.3,
+     325.4,
+     348.6,
+     372.9,
+     398.4,
+     425.1,
+     453.1,
+     482.3,
+     512.8
+    ],
+    "d": [
+     8.4,
+     11.5,
+     14.9,
+     18.6,
+     22.7,
+     27.1,
+     32.0,
+     37.2,
+     42.9,
+     49.1,
+     55.7,
+     62.9,
+     70.6,
+     78.9,
+     87.7,
+     97.3,
+     107.4,
+     118.3,
+     129.8,
+     142.2,
+     155.2,
+     169.2,
+     183.9,
+     199.5,
+     216.1,
+     233.5,
+     252.0,
+     271.4,
+     292.0,
+     313.5,
+     336.3,
+     360.1,
+     385.2,
+     411.5,
+     439.1,
+     467.9,
+     498.1
+    ]
+   },
+   {
+    "ad": "R-32",
+    "sinif": "A2L",
+    "b": [
+     11.0,
+     14.4,
+     18.2,
+     22.3,
+     26.8,
+     31.7,
+     37.1,
+     42.9,
+     49.3,
+     56.1,
+     63.5,
+     71.4,
+     80.0,
+     89.2,
+     99.1,
+     109.7,
+     121.0,
+     133.0,
+     145.8,
+     159.5,
+     174.0,
+     189.5,
+     205.8,
+     223.2,
+     241.5,
+     260.9,
+     281.3,
+     302.9,
+     325.7,
+     349.6,
+     374.9,
+     401.4,
+     429.3,
+     458.7,
+     489.5,
+     521.8,
+     555.8
+    ]
+   },
+   {
+    "ad": "R-410A",
+    "sinif": "A1",
+    "b": [
+     10.8,
+     14.1,
+     17.8,
+     21.9,
+     26.3,
+     31.2,
+     36.5,
+     42.2,
+     48.4,
+     55.2,
+     62.4,
+     70.3,
+     78.7,
+     87.7,
+     97.4,
+     107.7,
+     118.8,
+     130.6,
+     143.1,
+     156.5,
+     170.7,
+     185.8,
+     201.7,
+     218.6,
+     236.5,
+     255.4,
+     275.3,
+     296.4,
+     318.5,
+     341.9,
+     366.5,
+     392.3,
+     419.5,
+     448.0,
+     478.0,
+     509.5,
+     542.6
+    ]
+   },
+   {
+    "ad": "R-22",
+    "sinif": "A1",
+    "b": [
+     0.6,
+     2.6,
+     4.9,
+     7.4,
+     10.2,
+     13.2,
+     16.5,
+     20.1,
+     24.0,
+     28.3,
+     32.8,
+     37.8,
+     43.1,
+     48.8,
+     55.0,
+     61.5,
+     68.6,
+     76.1,
+     84.1,
+     92.6,
+     101.6,
+     111.2,
+     121.4,
+     132.2,
+     143.6,
+     155.7,
+     168.4,
+     181.8,
+     195.9,
+     210.8,
+     226.4,
+     242.8,
+     260.0,
+     278.0,
+     296.9,
+     316.7,
+     337.4
+    ]
+   },
+   {
+    "ad": "R-134a",
+    "sinif": "A1",
+    "b": [
+     -7.3,
+     -6.1,
+     -4.8,
+     -3.4,
+     -1.8,
+     -0.0,
+     1.9,
+     4.1,
+     6.5,
+     9.1,
+     11.9,
+     15.0,
+     18.4,
+     22.1,
+     26.1,
+     30.4,
+     35.0,
+     40.1,
+     45.4,
+     51.2,
+     57.4,
+     64.0,
+     71.1,
+     78.7,
+     86.7,
+     95.2,
+     104.3,
+     113.9,
+     124.2,
+     135.0,
+     146.4,
+     158.4,
+     171.2,
+     184.6,
+     198.7,
+     213.6,
+     229.2
+    ]
+   },
+   {
+    "ad": "R-1234yf",
+    "sinif": "A2L",
+    "b": [
+     -5.7,
+     -4.4,
+     -3.0,
+     -1.4,
+     0.4,
+     2.3,
+     4.4,
+     6.7,
+     9.2,
+     11.9,
+     14.9,
+     18.1,
+     21.6,
+     25.4,
+     29.4,
+     33.8,
+     38.4,
+     43.4,
+     48.8,
+     54.5,
+     60.6,
+     67.1,
+     73.9,
+     81.3,
+     89.0,
+     97.3,
+     106.0,
+     115.2,
+     124.9,
+     135.1,
+     145.9,
+     157.3,
+     169.2,
+     181.8,
+     195.0,
+     208.9,
+     223.4
+    ]
+   },
+   {
+    "ad": "R-404A",
+    "sinif": "A1",
+    "b": [
+     4.9,
+     7.5,
+     10.3,
+     13.4,
+     16.8,
+     20.5,
+     24.6,
+     28.9,
+     33.7,
+     38.8,
+     44.3,
+     50.2,
+     56.6,
+     63.4,
+     70.7,
+     78.6,
+     86.9,
+     95.8,
+     105.3,
+     115.3,
+     126.0,
+     137.3,
+     149.3,
+     162.0,
+     175.4,
+     189.5,
+     204.5,
+     220.2,
+     236.8,
+     254.2,
+     272.6,
+     291.8,
+     312.1,
+     333.4,
+     355.7,
+     379.1,
+     403.7
+    ],
+    "d": [
+     4.3,
+     6.8,
+     9.6,
+     12.7,
+     16.0,
+     19.7,
+     23.6,
+     27.9,
+     32.6,
+     37.7,
+     43.1,
+     49.0,
+     55.3,
+     62.1,
+     69.3,
+     77.1,
+     85.4,
+     94.2,
+     103.6,
+     113.6,
+     124.2,
+     135.5,
+     147.4,
+     160.1,
+     173.4,
+     187.5,
+     202.4,
+     218.1,
+     234.7,
+     252.1,
+     270.4,
+     289.7,
+     309.9,
+     331.2,
+     353.6,
+     377.1,
+     401.7
+    ]
+   },
+   {
+    "ad": "R-407C",
+    "sinif": "A1",
+    "b": [
+     2.7,
+     5.1,
+     7.7,
+     10.6,
+     13.7,
+     17.2,
+     20.9,
+     25.0,
+     29.5,
+     34.3,
+     39.5,
+     45.2,
+     51.2,
+     57.7,
+     64.7,
+     72.2,
+     80.2,
+     88.8,
+     97.9,
+     107.6,
+     117.9,
+     128.9,
+     140.5,
+     152.8,
+     165.8,
+     179.6,
+     194.1,
+     209.4,
+     225.5,
+     242.4,
+     260.2,
+     278.9,
+     298.6,
+     319.2,
+     340.7,
+     363.3,
+     387.0
+    ],
+    "d": [
+     -2.3,
+     -0.4,
+     1.6,
+     3.9,
+     6.5,
+     9.3,
+     12.3,
+     15.7,
+     19.4,
+     23.5,
+     27.9,
+     32.7,
+     37.9,
+     43.5,
+     49.6,
+     56.1,
+     63.2,
+     70.7,
+     78.8,
+     87.5,
+     96.8,
+     106.7,
+     117.3,
+     128.5,
+     140.5,
+     153.2,
+     166.7,
+     181.0,
+     196.1,
+     212.1,
+     229.0,
+     246.9,
+     265.8,
+     285.6,
+     306.6,
+     328.7,
+     352.0
+    ]
+   },
+   {
+    "ad": "R-290",
+    "sinif": "A3",
+    "b": [
+     1.4,
+     3.4,
+     5.7,
+     8.1,
+     10.7,
+     13.6,
+     16.7,
+     20.1,
+     23.7,
+     27.6,
+     31.8,
+     36.3,
+     41.1,
+     46.3,
+     51.8,
+     57.7,
+     63.9,
+     70.6,
+     77.6,
+     85.1,
+     93.0,
+     101.4,
+     110.2,
+     119.5,
+     129.3,
+     139.7,
+     150.5,
+     161.9,
+     173.9,
+     186.5,
+     199.6,
+     213.4,
+     227.8,
+     242.9,
+     258.7,
+     275.1,
+     292.3
+    ]
+   },
+   {
+    "ad": "R-600a",
+    "sinif": "A3",
+    "b": [
+     -10.5,
+     -9.9,
+     -9.2,
+     -8.4,
+     -7.6,
+     -6.6,
+     -5.6,
+     -4.4,
+     -3.2,
+     -1.8,
+     -0.3,
+     1.4,
+     3.2,
+     5.1,
+     7.2,
+     9.4,
+     11.9,
+     14.5,
+     17.3,
+     20.3,
+     23.5,
+     27.0,
+     30.6,
+     34.5,
+     38.7,
+     43.1,
+     47.8,
+     52.7,
+     57.9,
+     63.5,
+     69.3,
+     75.5,
+     82.0,
+     88.8,
+     95.9,
+     103.5,
+     111.4
+    ]
+   },
+   {
+    "ad": "R-123",
+    "sinif": "B1",
+    "b": [
+     -14.2,
+     -14.1,
+     -14.0,
+     -13.8,
+     -13.6,
+     -13.5,
+     -13.3,
+     -13.0,
+     -12.7,
+     -12.4,
+     -12.1,
+     -11.7,
+     -11.2,
+     -10.7,
+     -10.2,
+     -9.6,
+     -8.9,
+     -8.2,
+     -7.4,
+     -6.5,
+     -5.5,
+     -4.4,
+     -3.3,
+     -2.0,
+     -0.6,
+     0.9,
+     2.5,
+     4.2,
+     6.1,
+     8.1,
+     10.3,
+     12.6,
+     15.1,
+     17.7,
+     20.6,
+     23.6,
+     26.8
+    ]
+   },
+   {
+    "ad": "R-1233zd(E)",
+    "sinif": "A1",
+    "b": [
+     -13.9,
+     -13.7,
+     -13.5,
+     -13.3,
+     -13.0,
+     -12.8,
+     -12.4,
+     -12.1,
+     -11.7,
+     -11.2,
+     -10.7,
+     -10.1,
+     -9.5,
+     -8.8,
+     -8.0,
+     -7.1,
+     -6.2,
+     -5.1,
+     -4.0,
+     -2.7,
+     -1.4,
+     0.1,
+     1.7,
+     3.5,
+     5.4,
+     7.4,
+     9.6,
+     12.0,
+     14.5,
+     17.2,
+     20.1,
+     23.2,
+     26.5,
+     30.1,
+     33.8,
+     37.8,
+     42.1
+    ]
+   }
+  ]
+ },
+ "sorular": [
+  {
+   "id": "c1",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which element in CFC and HCFC refrigerants destroys stratospheric ozone?",
+   "sik": [
+    "Chlorine",
+    "Fluorine",
+    "Hydrogen",
+    "Carbon"
+   ],
+   "aciklama": "Chlorine breaks ozone apart. It is released when CFCs and HCFCs reach the stratosphere.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c2",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which layer of the atmosphere holds the protective ozone layer?",
+   "sik": [
+    "The stratosphere",
+    "The troposphere",
+    "The mesosphere",
+    "The ionosphere"
+   ],
+   "aciklama": "The ozone layer sits in the stratosphere, high above the weather.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c3",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "What does the ozone layer protect people from?",
+   "sik": [
+    "Ultraviolet radiation",
+    "Infrared radiation",
+    "Carbon monoxide",
+    "Acid rain"
+   ],
+   "aciklama": "Ozone filters out much of the sun's harmful ultraviolet radiation.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c4",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which health problem is linked to ozone depletion?",
+   "sik": [
+    "Cataracts",
+    "Food poisoning",
+    "Hearing loss",
+    "Lead poisoning"
+   ],
+   "aciklama": "More ultraviolet light at ground level means more skin cancer and cataracts.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c5",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which refrigerant is a CFC?",
+   "sik": [
+    "R-12",
+    "R-22",
+    "R-32",
+    "R-134a"
+   ],
+   "aciklama": "R-12 is a chlorofluorocarbon. R-22 is an HCFC, and R-32 and R-134a are HFCs.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c6",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which refrigerant is an HCFC?",
+   "sik": [
+    "R-22",
+    "R-12",
+    "R-134a",
+    "R-1234yf"
+   ],
+   "aciklama": "R-22 contains hydrogen, chlorine, fluorine and carbon, which makes it an HCFC.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c7",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which refrigerant is an HFC?",
+   "sik": [
+    "R-32",
+    "R-22",
+    "R-123",
+    "R-11"
+   ],
+   "aciklama": "R-32 holds hydrogen, fluorine and carbon but no chlorine.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c8",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which refrigerant is an HFO?",
+   "sik": [
+    "R-1234yf",
+    "R-410A",
+    "R-134a",
+    "R-290"
+   ],
+   "aciklama": "HFOs are hydrofluoroolefins. R-1234yf is one of the most common.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c9",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which group of refrigerants has the highest ozone depletion potential?",
+   "sik": [
+    "CFCs",
+    "HCFCs",
+    "HFCs",
+    "HFOs"
+   ],
+   "aciklama": "CFCs carry chlorine and are very stable, so they do the most damage to ozone.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c10",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "What is the ozone depletion potential of an HFC such as R-134a?",
+   "sik": [
+    "Zero",
+    "0.05",
+    "0.50",
+    "1.00"
+   ],
+   "aciklama": "HFCs contain no chlorine or bromine, so their ODP is zero.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c11",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Why do HCFCs harm ozone less than CFCs?",
+   "sik": [
+    "Hydrogen makes them break down sooner",
+    "They contain no chlorine atoms at all",
+    "They are too heavy to rise in the air",
+    "They turn into ozone in sunlight"
+   ],
+   "aciklama": "The hydrogen makes the molecule less stable, so most of it breaks down before it gets to the stratosphere.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c12",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which substance is the reference point with a global warming potential of 1?",
+   "sik": [
+    "Carbon dioxide",
+    "R-11",
+    "Methane",
+    "Water vapor"
+   ],
+   "aciklama": "GWP compares a gas with the same mass of carbon dioxide.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c13",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which refrigerant is the reference point with an ozone depletion potential of 1?",
+   "sik": [
+    "R-11",
+    "R-22",
+    "R-134a",
+    "R-744"
+   ],
+   "aciklama": "ODP is measured against CFC-11.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c14",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Why are HFCs being replaced even though they do not harm ozone?",
+   "sik": [
+    "Their global warming potential is high",
+    "They are all highly flammable",
+    "They are toxic at low levels",
+    "They corrode copper tubing"
+   ],
+   "aciklama": "Many HFCs trap far more heat than carbon dioxide.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c15",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "What does a high global warming potential tell you about a refrigerant?",
+   "sik": [
+    "It traps a lot of heat if released",
+    "It cools better than other types",
+    "It runs at a very high pressure",
+    "It destroys ozone quickly"
+   ],
+   "aciklama": "GWP measures how much heat a released gas traps in the atmosphere.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c16",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which refrigerant has the lowest global warming potential?",
+   "sik": [
+    "R-290",
+    "R-32",
+    "R-134a",
+    "R-410A"
+   ],
+   "aciklama": "Propane (R-290) has a GWP in the single digits. The others are in the hundreds or thousands.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c17",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "What makes up R-454B?",
+   "sik": [
+    "R-32 and R-1234yf",
+    "R-32 and R-125",
+    "R-22 and R-152a",
+    "R-134a and R-125"
+   ],
+   "aciklama": "R-454B is a blend of about 69% R-32 and 31% R-1234yf.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c18",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "What makes up R-410A?",
+   "sik": [
+    "R-32 and R-125",
+    "R-32 and R-1234yf",
+    "R-22 and R-12",
+    "R-134a and R-143a"
+   ],
+   "aciklama": "R-410A is an equal mix by weight of R-32 and R-125.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c19",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Chlorine from a refrigerant leak and chlorine from a volcano differ because refrigerant chlorine",
+   "sik": [
+    "does not dissolve in rain",
+    "is much heavier than air",
+    "reacts only at ground level",
+    "comes in smaller amounts"
+   ],
+   "aciklama": "Volcanic chlorine mostly washes out in rain. CFCs do not dissolve in water, so they reach the stratosphere.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c20",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "How many ozone molecules can one chlorine atom destroy?",
+   "sik": [
+    "Up to 100,000",
+    "Exactly 1",
+    "About 10",
+    "Up to 500"
+   ],
+   "aciklama": "Chlorine is not used up in the reaction, so one atom can destroy a very large number.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c21",
+   "grup": "core",
+   "konu": "ozone",
+   "soru": "Which event happens when ozone thins over an area?",
+   "sik": [
+    "More UV-B reaches the ground",
+    "Less sunlight reaches the ground",
+    "Air pressure rises sharply",
+    "Oxygen levels fall sharply"
+   ],
+   "aciklama": "Less ozone means more ultraviolet-B radiation at the surface.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c22",
+   "grup": "core",
+   "konu": "law",
+   "soru": "What does Section 608 of the Clean Air Act forbid?",
+   "sik": [
+    "Knowingly venting refrigerant",
+    "Owning an R-22 system",
+    "Selling used air conditioners",
+    "Repairing your own equipment"
+   ],
+   "aciklama": "It is illegal to knowingly release refrigerant while servicing or disposing of equipment.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c23",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Is it legal to vent R-410A during a repair?",
+   "sik": [
+    "No, the ban covers HFCs too",
+    "Yes, because it has zero ODP",
+    "Yes, if the charge is under 5 lb",
+    "Only outdoors with good airflow"
+   ],
+   "aciklama": "The venting ban covers HFCs and other substitutes unless EPA has exempted them.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c24",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Which refrigerant may be released in any application?",
+   "sik": [
+    "Carbon dioxide",
+    "R-134a",
+    "R-1234yf",
+    "R-32"
+   ],
+   "aciklama": "Carbon dioxide, nitrogen and water are exempt from the venting ban in every use.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c25",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Which release counts as \"de minimis\" and is not a violation?",
+   "sik": [
+    "Small loss from connecting hoses",
+    "Venting a charge under one pound",
+    "Emptying a cylinder heel outdoors",
+    "Purging a system with refrigerant"
+   ],
+   "aciklama": "Tiny losses during good-faith recovery work are allowed when the rules are followed.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c26",
+   "grup": "core",
+   "konu": "law",
+   "soru": "What was the Montreal Protocol written to do?",
+   "sik": [
+    "Phase out ozone-depleting substances",
+    "Set wages for technicians",
+    "Limit noise from condensers",
+    "Ban all flammable refrigerants"
+   ],
+   "aciklama": "It is the international treaty that phases out substances that harm the ozone layer.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c27",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Since what date has the production and import of new R-22 been banned in the US?",
+   "sik": [
+    "January 1, 2020",
+    "January 1, 1996",
+    "July 1, 1992",
+    "January 1, 2030"
+   ],
+   "aciklama": "New R-22 ended in 2020. Existing systems are serviced with stockpiled or reclaimed R-22.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c28",
+   "grup": "core",
+   "konu": "law",
+   "soru": "When did US production of CFC refrigerants end?",
+   "sik": [
+    "The end of 1995",
+    "The end of 1980",
+    "The end of 2009",
+    "The end of 2019"
+   ],
+   "aciklama": "CFC production for refrigerant use stopped at the end of 1995.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c29",
+   "grup": "core",
+   "konu": "law",
+   "soru": "How can an R-22 system be serviced legally today?",
+   "sik": [
+    "With reclaimed or stockpiled R-22",
+    "With newly imported R-22",
+    "With R-410A as a drop-in",
+    "Only by a full replacement"
+   ],
+   "aciklama": "R-22 equipment may stay in use. Only new production and import are banned.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c30",
+   "grup": "core",
+   "konu": "law",
+   "soru": "What is the maximum federal civil penalty for a Clean Air Act violation such as venting?",
+   "sik": [
+    "$124,426 per day",
+    "$500 per day",
+    "$2,500 per day",
+    "$10,000 per year"
+   ],
+   "aciklama": "The maximum is $124,426 per day for each violation. It was not raised in 2026.",
+   "kaynak": "40 CFR 19.4"
+  },
+  {
+   "id": "c31",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Which agency enforces the Section 608 refrigerant rules?",
+   "sik": [
+    "EPA",
+    "OSHA",
+    "DOT",
+    "ASHRAE"
+   ],
+   "aciklama": "The Environmental Protection Agency wrote and enforces Section 608.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c32",
+   "grup": "core",
+   "konu": "law",
+   "soru": "A technician cuts a line to dump the charge before scrapping a unit. This is",
+   "sik": [
+    "a violation of the venting ban",
+    "legal if the unit is over 10 years old",
+    "legal if the owner signs a waiver",
+    "allowed for units under 50 lb"
+   ],
+   "aciklama": "Refrigerant must be recovered before disposal. Cutting the line is a knowing release.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c33",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Which refrigerant loss would be a violation?",
+   "sik": [
+    "Releasing nitrogen mixed into a full R-22 charge",
+    "Venting nitrogen used as a holding charge",
+    "Losing traces when removing a gauge hose",
+    "Venting carbon dioxide from a CO2 system"
+   ],
+   "aciklama": "Adding nitrogen to a charged system and releasing the mix still vents refrigerant.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c34",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Can a state or city have refrigerant rules stricter than EPA's?",
+   "sik": [
+    "Yes, they may be stricter",
+    "No, federal rules replace them",
+    "Only for ammonia systems",
+    "Only with a treaty change"
+   ],
+   "aciklama": "States may add their own tougher rules. Technicians must follow both.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c35",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Since 2018, the Section 608 rules for ozone-depleting refrigerants have also covered",
+   "sik": [
+    "non-exempt substitutes such as HFCs",
+    "window units sold before 1990",
+    "water used as a refrigerant",
+    "compressed air systems"
+   ],
+   "aciklama": "From January 1, 2018 the certification and sales rules also apply to non-exempt substitute refrigerants.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c36",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Which act of a technician is always covered by the venting ban?",
+   "sik": [
+    "Disposing of an appliance",
+    "Cleaning a condenser coil",
+    "Replacing a thermostat",
+    "Painting a line set"
+   ],
+   "aciklama": "The ban applies while maintaining, servicing, repairing or disposing of appliances.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c37",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Who may buy a 25 lb cylinder of R-410A for stationary equipment?",
+   "sik": [
+    "A Section 608 certified technician",
+    "Any homeowner with a receipt",
+    "Anyone over the age of 18",
+    "Any licensed electrician"
+   ],
+   "aciklama": "Sales are limited to certified technicians, their employers and a few other listed buyers.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c38",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Which certification covers low-pressure chillers?",
+   "sik": [
+    "Type III",
+    "Type I",
+    "Type II",
+    "Section 609"
+   ],
+   "aciklama": "Type III is for low-pressure appliances.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c39",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Which certification covers a household refrigerator?",
+   "sik": [
+    "Type I",
+    "Type II",
+    "Type III",
+    "None is needed"
+   ],
+   "aciklama": "Type I is for small appliances.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c40",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Which certification covers a residential R-410A split system?",
+   "sik": [
+    "Type II",
+    "Type I",
+    "Type III",
+    "Section 609"
+   ],
+   "aciklama": "Split systems are charged in the field, so they are not small appliances. R-410A is high pressure, which is Type II.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c41",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "A technician who passes Core, Type I, Type II and Type III holds",
+   "sik": [
+    "Universal certification",
+    "Master certification",
+    "Section 609 certification",
+    "Type IV certification"
+   ],
+   "aciklama": "Universal covers all appliance types under Section 608.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c42",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "How long is a Section 608 certification valid?",
+   "sik": [
+    "For life",
+    "1 year",
+    "3 years",
+    "5 years"
+   ],
+   "aciklama": "EPA does not currently require recertification.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c43",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "How long must a technician keep a copy of the certificate after leaving the trade?",
+   "sik": [
+    "3 years",
+    "1 year",
+    "5 years",
+    "10 years"
+   ],
+   "aciklama": "The copy stays at the place of business and is kept for three years after you stop working as a technician.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c44",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "When can an apprentice handle refrigerant without being certified?",
+   "sik": [
+    "Under close, continual supervision",
+    "After 30 days on the job",
+    "When the charge is under 50 lb",
+    "On weekends and emergencies"
+   ],
+   "aciklama": "A certified technician must closely and continually supervise the apprentice.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c45",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Which job needs Section 608 certification?",
+   "sik": [
+    "Attaching gauges to a rooftop unit",
+    "Changing a furnace filter",
+    "Wiring a new thermostat",
+    "Tightening a unit's cabinet bolts"
+   ],
+   "aciklama": "Work that could reasonably open the refrigerant circuit, such as attaching hoses and gauges, needs certification.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c46",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "How long must a wholesaler keep invoices for refrigerant sales?",
+   "sik": [
+    "3 years",
+    "6 months",
+    "1 year",
+    "7 years"
+   ],
+   "aciklama": "Invoices show the buyer's name, the date and the quantity, and are kept for three years.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c47",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "What is the passing score on each section of the proctored exam?",
+   "sik": [
+    "70%",
+    "50%",
+    "60%",
+    "90%"
+   ],
+   "aciklama": "You need 70%, which is 18 of 25 questions.",
+   "kaynak": "40 CFR Part 82, Subpart F, Appendix D"
+  },
+  {
+   "id": "c48",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "How many questions are in each section of the exam?",
+   "sik": [
+    "25",
+    "10",
+    "50",
+    "100"
+   ],
+   "aciklama": "Core and each Type section have 25 questions. Universal is 100 in total.",
+   "kaynak": "40 CFR Part 82, Subpart F, Appendix D"
+  },
+  {
+   "id": "c49",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Which section must be passed along with any Type to be certified?",
+   "sik": [
+    "Core",
+    "Type I",
+    "Type II",
+    "Universal"
+   ],
+   "aciklama": "Core covers general knowledge and is part of every certification.",
+   "kaynak": "40 CFR Part 82, Subpart F, Appendix D"
+  },
+  {
+   "id": "c50",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Is there a separate Section 608 certification for A2L refrigerants?",
+   "sik": [
+    "No, the same Types apply",
+    "Yes, it is called Type IV",
+    "Yes, it is called Type A2L",
+    "Only for R-32 systems"
+   ],
+   "aciklama": "The four sections stay the same. A2L questions are now part of the exam.",
+   "kaynak": "EPA and ESCO Institute notes on the 2027 Section 608 exam update"
+  },
+  {
+   "id": "c51",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Working for pay on a car's air conditioner requires",
+   "sik": [
+    "Section 609 certification",
+    "Type I certification",
+    "Type III certification",
+    "No certification"
+   ],
+   "aciklama": "Motor vehicle air conditioning falls under Section 609, not 608.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "c52",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "Records for disposal of an appliance holding 5 to 50 lb of refrigerant are kept for",
+   "sik": [
+    "3 years",
+    "30 days",
+    "1 year",
+    "10 years"
+   ],
+   "aciklama": "The technician records the location, date, refrigerant type and amounts, and keeps the records for three years.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "c53",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "What does the \"2L\" in safety class A2L mean?",
+   "sik": [
+    "Lower flammability, slow burning",
+    "Two pounds is the charge limit",
+    "Two-stage compressor needed",
+    "Low temperature use only"
+   ],
+   "aciklama": "Class 2L refrigerants can burn, but the flame spreads slowly.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c54",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "What does the letter \"A\" in safety class A2L mean?",
+   "sik": [
+    "Lower toxicity",
+    "Approved by EPA",
+    "Air cooled only",
+    "Ammonia based"
+   ],
+   "aciklama": "In ASHRAE 34, A is lower toxicity and B is higher toxicity.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c55",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which safety class is R-32 in?",
+   "sik": [
+    "A2L",
+    "A1",
+    "A3",
+    "B1"
+   ],
+   "aciklama": "R-32 has lower toxicity and is mildly flammable.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c56",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which safety class is R-454B in?",
+   "sik": [
+    "A2L",
+    "A1",
+    "A3",
+    "B2L"
+   ],
+   "aciklama": "R-454B is mildly flammable, like R-32.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c57",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which safety class is propane (R-290) in?",
+   "sik": [
+    "A3",
+    "A1",
+    "A2L",
+    "B1"
+   ],
+   "aciklama": "Hydrocarbons are higher flammability, class A3.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c58",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which safety class is R-410A in?",
+   "sik": [
+    "A1",
+    "A2L",
+    "A3",
+    "B1"
+   ],
+   "aciklama": "R-410A does not spread flame and has lower toxicity.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c59",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which refrigerant is NOT flammable under ASHRAE 34?",
+   "sik": [
+    "R-134a",
+    "R-1234yf",
+    "R-32",
+    "R-600a"
+   ],
+   "aciklama": "R-134a is class A1. R-1234yf and R-32 are A2L, and R-600a is A3.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c60",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which safety class is ammonia (R-717) in?",
+   "sik": [
+    "B2L",
+    "A1",
+    "A2L",
+    "A3"
+   ],
+   "aciklama": "Ammonia has higher toxicity (B) and lower flammability (2L).",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c61",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Why are many A2L cylinders fitted with a left-hand thread?",
+   "sik": [
+    "To prevent mix-ups with nonflammable types",
+    "To let the cylinder fill faster than usual",
+    "To raise the pressure rating of the valve",
+    "To allow use with any older gauge hose"
+   ],
+   "aciklama": "The reverse thread warns the technician that the contents are flammable.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c62",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "What marking shows that a cylinder holds a flammable refrigerant?",
+   "sik": [
+    "A red band or red top",
+    "A yellow top",
+    "A blue stripe",
+    "A green valve cap"
+   ],
+   "aciklama": "Cylinders are gray, and a red band or red top marks flammable contents.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c63",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "An R-410A system has a failed compressor. Can the new charge be R-454B?",
+   "sik": [
+    "No, the system is not listed for it",
+    "Yes, the pressures are similar",
+    "Yes, if the oil is also changed",
+    "Yes, if the charge is reduced"
+   ],
+   "aciklama": "There is no drop-in replacement. A2L refrigerants go only in equipment designed for them.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c64",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which recovery machine should be used on an R-32 system?",
+   "sik": [
+    "One rated for A2L refrigerants",
+    "Any machine rated for R-22",
+    "Any machine made before 1993",
+    "One used only for ammonia"
+   ],
+   "aciklama": "Tools must be rated for flammable refrigerant so they do not become an ignition source.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c65",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Before brazing on an A2L system you should first",
+   "sik": [
+    "recover the charge and purge with nitrogen",
+    "close the service valves and work quickly",
+    "add nitrogen on top of the full charge",
+    "raise the pressure with dry oxygen"
+   ],
+   "aciklama": "Remove the flammable refrigerant, then purge and flow nitrogen while brazing.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c66",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which is true about venting R-32 and R-454B?",
+   "sik": [
+    "It is illegal, they must be recovered",
+    "It is legal because they have low GWP",
+    "It is legal because they are flammable",
+    "It is legal outdoors under 15 lb"
+   ],
+   "aciklama": "Both are non-exempt substitutes, so the venting ban applies.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c67",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "What must be present for an A2L refrigerant to burn?",
+   "sik": [
+    "The right mix with air plus an ignition source",
+    "Any contact at all with copper tubing",
+    "A pressure above 500 psig in the pipe",
+    "A temperature below its boiling point"
+   ],
+   "aciklama": "Fire needs fuel in the right concentration, oxygen and enough ignition energy.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c68",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Where does leaked R-32 or R-454B tend to collect?",
+   "sik": [
+    "Near the floor",
+    "Near the ceiling",
+    "Inside the ductwork only",
+    "Evenly in the whole room"
+   ],
+   "aciklama": "Both vapors are heavier than air, so they sink to low spots.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c69",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "What should you do first if you suspect an A2L leak indoors?",
+   "sik": [
+    "Remove ignition sources and ventilate",
+    "Light a torch to find the leak",
+    "Turn on every electrical switch",
+    "Add more refrigerant to the unit"
+   ],
+   "aciklama": "Keep flames and sparks away and bring in fresh air before going on.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c70",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "How should R-454B be added to a system?",
+   "sik": [
+    "As a liquid from the cylinder",
+    "As a vapor from the cylinder",
+    "As a gas mixed with nitrogen",
+    "In any state, it does not matter"
+   ],
+   "aciklama": "R-454B is a zeotropic blend. Taking liquid keeps the blend at the right mix.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c71",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which tool is a poor choice for finding a leak of flammable refrigerant?",
+   "sik": [
+    "A halide torch",
+    "A soap bubble solution",
+    "A rated electronic detector",
+    "An ultrasonic detector"
+   ],
+   "aciklama": "A halide torch uses an open flame.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "c72",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Compared with A3 refrigerants, A2L refrigerants are",
+   "sik": [
+    "harder to ignite and slower to burn",
+    "easier to ignite and faster to burn",
+    "equally flammable but more toxic",
+    "not flammable under any conditions"
+   ],
+   "aciklama": "A2L refrigerants need more energy to ignite, and the flame moves slowly.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c73",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which refrigerant could be found in a new home air conditioner as a lower-GWP replacement for R-410A?",
+   "sik": [
+    "R-454B",
+    "R-12",
+    "R-123",
+    "R-502"
+   ],
+   "aciklama": "R-454B and R-32 are the main replacements for R-410A in new home systems.",
+   "kaynak": "EPA and ESCO Institute notes on the 2027 Section 608 exam update"
+  },
+  {
+   "id": "c74",
+   "grup": "core",
+   "konu": "a2l",
+   "soru": "Which safety class carries the highest fire risk?",
+   "sik": [
+    "A3",
+    "A1",
+    "A2L",
+    "B1"
+   ],
+   "aciklama": "Class 3 is higher flammability. Propane and isobutane are A3.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c75",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What does the compressor do in a refrigeration system?",
+   "sik": [
+    "Raises vapor pressure and temperature",
+    "Turns liquid refrigerant into a solid",
+    "Lowers the pressure of the liquid",
+    "Removes moisture from the oil"
+   ],
+   "aciklama": "It draws in low-pressure vapor and discharges high-pressure, high-temperature vapor.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c76",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "In what state does refrigerant normally leave the condenser?",
+   "sik": [
+    "High-pressure liquid",
+    "Low-pressure liquid",
+    "High-pressure vapor",
+    "Low-pressure vapor"
+   ],
+   "aciklama": "The condenser rejects heat until the vapor turns to liquid at high pressure.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c77",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "In what state does refrigerant normally enter the compressor?",
+   "sik": [
+    "Low-pressure vapor",
+    "Low-pressure liquid",
+    "High-pressure vapor",
+    "High-pressure liquid"
+   ],
+   "aciklama": "The compressor should receive only superheated vapor from the evaporator.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c78",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Where does the refrigerant absorb heat from the cooled space?",
+   "sik": [
+    "Evaporator",
+    "Condenser",
+    "Compressor",
+    "Receiver"
+   ],
+   "aciklama": "Liquid refrigerant boils in the evaporator and takes in heat.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c79",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Which component drops the refrigerant from high to low pressure?",
+   "sik": [
+    "Metering device",
+    "Compressor",
+    "Accumulator",
+    "Condenser fan"
+   ],
+   "aciklama": "A capillary tube, orifice or expansion valve causes the pressure drop before the evaporator.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c80",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What is superheat?",
+   "sik": [
+    "Heat added to vapor above its boiling point",
+    "Heat removed from liquid below condensing point",
+    "Heat given off by the compressor motor only",
+    "Heat needed to melt ice on the coil"
+   ],
+   "aciklama": "Superheat is the vapor temperature minus the saturation temperature at that pressure.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c81",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What is subcooling?",
+   "sik": [
+    "Cooling liquid below its condensing temperature",
+    "Cooling vapor before it enters the compressor",
+    "Lowering the air temperature below 32 degrees",
+    "Cooling the compressor oil in the crankcase"
+   ],
+   "aciklama": "Subcooling shows how far the liquid is below saturation temperature.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c82",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What color is the low-side gauge and hose on a standard manifold?",
+   "sik": [
+    "Blue",
+    "Red",
+    "Yellow",
+    "Green"
+   ],
+   "aciklama": "Blue is low side, red is high side and yellow is the center service hose.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c83",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Which gauge can read both vacuum and pressure?",
+   "sik": [
+    "The compound gauge",
+    "The high-side gauge",
+    "The barometer",
+    "The ammeter"
+   ],
+   "aciklama": "The low-side gauge is a compound gauge: psig above zero and inches of mercury below.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c84",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What reading does a gauge show when it is open to the air at sea level?",
+   "sik": [
+    "0 psig",
+    "14.7 psig",
+    "29.9 psig",
+    "0 psia"
+   ],
+   "aciklama": "Gauge pressure starts at zero at atmospheric pressure. Absolute pressure there is 14.7 psia.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c85",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "A gauge reads 100 psig at sea level. What is the absolute pressure?",
+   "sik": [
+    "About 115 psia",
+    "About 85 psia",
+    "100 psia",
+    "About 130 psia"
+   ],
+   "aciklama": "Add 14.7 to the gauge pressure to get absolute pressure.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c86",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Which part protects the compressor from liquid by sitting in the suction line?",
+   "sik": [
+    "Accumulator",
+    "Receiver",
+    "Filter-drier",
+    "Sight glass"
+   ],
+   "aciklama": "The accumulator holds back liquid so that only vapor gets to the compressor.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c87",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Where is a receiver located?",
+   "sik": [
+    "After the condenser, in the liquid line",
+    "Before the compressor, in the suction line",
+    "Between the metering device and evaporator",
+    "Inside the compressor shell"
+   ],
+   "aciklama": "The receiver stores liquid refrigerant that leaves the condenser.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c88",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Which oil is normally used with R-410A, R-32 and R-454B?",
+   "sik": [
+    "Polyolester (POE)",
+    "Mineral oil",
+    "Motor oil",
+    "Vegetable oil"
+   ],
+   "aciklama": "HFC and HFO blends need POE oil because they do not mix well with mineral oil.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c89",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Why must POE oil containers be kept sealed?",
+   "sik": [
+    "The oil absorbs moisture from the air",
+    "The oil evaporates within an hour",
+    "The oil turns solid at room temperature",
+    "The oil releases refrigerant vapor"
+   ],
+   "aciklama": "POE is hygroscopic. Moisture in the oil forms acid in the system.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c90",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What is temperature glide?",
+   "sik": [
+    "Temperature change as a blend boils at constant pressure",
+    "Slow drift of a thermostat setting over time",
+    "Pressure drop through a long suction line",
+    "Speed of the air across the evaporator coil"
+   ],
+   "aciklama": "The parts of a zeotropic blend boil at different temperatures, so the temperature slides during the change.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c91",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Blend refrigerants numbered in the 400s are",
+   "sik": [
+    "zeotropic",
+    "azeotropic",
+    "pure compounds",
+    "hydrocarbons only"
+   ],
+   "aciklama": "The 400 series is zeotropic and has some glide. The 500 series is azeotropic.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "c92",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "What can happen when a zeotropic blend leaks as a vapor?",
+   "sik": [
+    "Its composition can change",
+    "It turns into a pure CFC",
+    "Its oil becomes flammable",
+    "Its boiling point stays exactly fixed"
+   ],
+   "aciklama": "The parts leak at different rates. This is called fractionation.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c93",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "Which statement about \"drop-in\" refrigerants is correct?",
+   "sik": [
+    "No replacement works with no changes at all",
+    "R-134a is a drop-in for every R-12 system",
+    "R-410A is a drop-in for every R-22 system",
+    "Any HFC may top off any HCFC system"
+   ],
+   "aciklama": "Changing refrigerant can require new oil, controls or parts. EPA lists the lack of drop-ins as a test topic.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c94",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "At constant pressure, what happens to a pure refrigerant's temperature while it boils?",
+   "sik": [
+    "It stays the same",
+    "It rises steadily",
+    "It falls steadily",
+    "It doubles"
+   ],
+   "aciklama": "Boiling absorbs latent heat with no change in temperature.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "c95",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "On a day at 75°F, an idle R-22 cylinder with some liquid in it should read about",
+   "sik": [
+    "132 psig",
+    "76 psig",
+    "217 psig",
+    "30 psig"
+   ],
+   "aciklama": "The pressure follows the pressure-temperature chart: R-22 at 75°F is about 132 psig.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "c96",
+   "grup": "core",
+   "konu": "cycle",
+   "soru": "An idle cylinder at 70°F holds liquid and reads about 71 psig. Which refrigerant could it be?",
+   "sik": [
+    "R-134a",
+    "R-22",
+    "R-410A",
+    "R-32"
+   ],
+   "aciklama": "R-134a at 70°F is about 71 psig. R-22 would be about 121 psig.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "c97",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What does \"recover\" mean under Section 608?",
+   "sik": [
+    "Remove refrigerant and store it outside the system",
+    "Clean refrigerant to new product standards",
+    "Filter refrigerant while the system runs",
+    "Vent refrigerant and replace it with nitrogen"
+   ],
+   "aciklama": "Recovery is removing refrigerant in any condition into an external container, without testing it.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c98",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What does \"recycle\" mean under Section 608?",
+   "sik": [
+    "Clean refrigerant for reuse by the same owner",
+    "Restore refrigerant to new product purity",
+    "Remove refrigerant with no cleaning at all",
+    "Destroy refrigerant in a furnace"
+   ],
+   "aciklama": "Recycling uses oil separation and filter-driers. It does not meet the full reclaim standard.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c99",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What does \"reclaim\" mean under Section 608?",
+   "sik": [
+    "Process refrigerant to new purity and test it",
+    "Pass refrigerant once through a filter-drier",
+    "Move refrigerant to another appliance on site",
+    "Return an empty cylinder to the supplier"
+   ],
+   "aciklama": "Reclaimed refrigerant must meet the AHRI 700 purity standard and be verified by chemical analysis.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c100",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Which standard sets the purity level for reclaimed refrigerant?",
+   "sik": [
+    "AHRI 700",
+    "ASHRAE 15",
+    "ASHRAE 34",
+    "UL 1769"
+   ],
+   "aciklama": "EPA's reclaim specifications are based on AHRI Standard 700.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c101",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Used refrigerant can be sold to a new owner only if it has been",
+   "sik": [
+    "reclaimed",
+    "recovered",
+    "filtered once",
+    "weighed"
+   ],
+   "aciklama": "Refrigerant that changes ownership must be reclaimed by an EPA-certified reclaimer, with a few narrow exceptions.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "c102",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Recovered refrigerant may be put back without reclaiming if it goes into",
+   "sik": [
+    "equipment of the same owner",
+    "any equipment of the same brand",
+    "any system in the same city",
+    "equipment sold at auction"
+   ],
+   "aciklama": "It can go back into the same system or another one owned by the same person.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "c103",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What happens if two refrigerants are mixed in one recovery cylinder?",
+   "sik": [
+    "They may be impossible to reclaim",
+    "They separate when cooled overnight",
+    "They become a certified blend",
+    "They return to pure form in the oil"
+   ],
+   "aciklama": "Mixed refrigerant often cannot be separated and must be destroyed at a cost.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c104",
+   "grup": "core",
+   "konu": "three",
+   "soru": "How do you avoid mixing refrigerants during recovery?",
+   "sik": [
+    "Use a dedicated cylinder for each type",
+    "Fill each cylinder to only half full",
+    "Recover only on cool, dry mornings",
+    "Keep all cylinders upside down"
+   ],
+   "aciklama": "Use separate, labeled cylinders and clear the machine and hoses between jobs.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c105",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Which change makes recovery go faster?",
+   "sik": [
+    "Shorter, larger-diameter hoses",
+    "Longer, smaller-diameter hoses",
+    "A warmer recovery cylinder",
+    "A colder appliance"
+   ],
+   "aciklama": "Short, wide hoses reduce the pressure drop.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c106",
+   "grup": "core",
+   "konu": "three",
+   "soru": "How does a lower outdoor temperature affect recovery?",
+   "sik": [
+    "It slows recovery",
+    "It speeds up recovery",
+    "It stops all recovery",
+    "It has no effect"
+   ],
+   "aciklama": "Colder refrigerant has lower pressure, so it moves more slowly out of the system.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c107",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Why is a system evacuated after repair?",
+   "sik": [
+    "To remove air and moisture",
+    "To test the thermostat",
+    "To add oil to the compressor",
+    "To raise the head pressure"
+   ],
+   "aciklama": "Air and water in the system cause high pressure, acid and ice.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c108",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Which gas left in a system will raise the head pressure?",
+   "sik": [
+    "Air or nitrogen",
+    "Pure refrigerant vapor",
+    "Refrigerant at saturation",
+    "No gas can do this"
+   ],
+   "aciklama": "Air is a noncondensable gas. It takes up space in the condenser and raises the pressure.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c109",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What vacuum level is commonly used as proof of a dry, tight system?",
+   "sik": [
+    "500 microns",
+    "5,000 microns",
+    "25,000 microns",
+    "760,000 microns"
+   ],
+   "aciklama": "A system that reaches about 500 microns and holds is generally dry and leak free.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "c110",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What is the most accurate way to measure a deep vacuum?",
+   "sik": [
+    "A micron gauge",
+    "A compound gauge",
+    "A high-side gauge",
+    "A thermometer"
+   ],
+   "aciklama": "A compound gauge cannot show the small differences that matter in a deep vacuum.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "c111",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Recovery equipment made on or after November 15, 1993 must be",
+   "sik": [
+    "certified by an EPA-approved testing organization",
+    "painted yellow and gray by its owner",
+    "rebuilt every year by the manufacturer",
+    "registered with the local fire marshal"
+   ],
+   "aciklama": "It must carry a label that shows it was certified by an approved testing organization.",
+   "kaynak": "40 CFR 82.158"
+  },
+  {
+   "id": "c112",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What is self-contained (active) recovery equipment?",
+   "sik": [
+    "It has its own means of drawing out refrigerant",
+    "It relies on the appliance's own compressor",
+    "It can only be used on small appliances",
+    "It vents refrigerant once it is full"
+   ],
+   "aciklama": "Self-contained equipment removes refrigerant without help from parts of the appliance.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c113",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What is system-dependent (passive) recovery equipment?",
+   "sik": [
+    "It relies on parts of the appliance",
+    "It has its own built-in compressor",
+    "It is used only for chillers",
+    "It works only under a deep vacuum"
+   ],
+   "aciklama": "System-dependent equipment uses the appliance's compressor or its internal pressure.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "c114",
+   "grup": "core",
+   "konu": "three",
+   "soru": "What are low-loss fittings for?",
+   "sik": [
+    "Limiting refrigerant loss at the hoses",
+    "Raising the speed of the compressor",
+    "Measuring the amount of oil in a system",
+    "Joining copper pipe without any heat"
+   ],
+   "aciklama": "They close automatically or by hand to trap refrigerant in the hose. Recovery equipment hoses must have them.",
+   "kaynak": "40 CFR 82.158"
+  },
+  {
+   "id": "c115",
+   "grup": "core",
+   "konu": "three",
+   "soru": "Why should the recovery machine's oil and filters be changed often?",
+   "sik": [
+    "Recovered refrigerant carries acid and dirt",
+    "The oil evaporates during each job",
+    "New oil changes the refrigerant's type",
+    "EPA requires new oil every single day"
+   ],
+   "aciklama": "Contaminants from failed systems collect in the machine and can spread to the next job.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c116",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What is the greatest danger of a large refrigerant leak in a closed room?",
+   "sik": [
+    "Suffocation",
+    "Skin sunburn",
+    "Hearing damage",
+    "Lead poisoning"
+   ],
+   "aciklama": "Most refrigerant vapors are heavier than air and push oxygen out of the space.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c117",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What should you do if there is a large leak and no breathing equipment nearby?",
+   "sik": [
+    "Leave and ventilate the area",
+    "Hold your breath and find the leak",
+    "Stay low to the floor",
+    "Open the cylinder further"
+   ],
+   "aciklama": "Vapor collects near the floor. Get out and let fresh air in.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c118",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What protection is needed when handling liquid refrigerant?",
+   "sik": [
+    "Safety glasses and insulated gloves",
+    "A dust mask and cotton gloves",
+    "Ear plugs and a hard hat only",
+    "No protection in mild weather"
+   ],
+   "aciklama": "Liquid refrigerant can freeze skin and eyes at once.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c119",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What can form when a refrigerant with chlorine or fluorine touches an open flame?",
+   "sik": [
+    "Toxic acids and phosgene gas",
+    "Pure oxygen and water",
+    "Harmless salt crystals",
+    "Carbon and nitrogen only"
+   ],
+   "aciklama": "High heat breaks refrigerant down into hydrochloric and hydrofluoric acid and phosgene.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c120",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What is the maximum safe liquid fill of a recovery cylinder?",
+   "sik": [
+    "80%",
+    "50%",
+    "90%",
+    "100%"
+   ],
+   "aciklama": "The empty space lets the liquid expand as it warms up.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c121",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What happens if a cylinder is completely filled with liquid and then warms up?",
+   "sik": [
+    "Pressure can rise fast enough to burst it",
+    "The liquid changes back into pure oil",
+    "The pressure falls below atmospheric",
+    "Nothing, liquids do not expand"
+   ],
+   "aciklama": "Liquid cannot be compressed, so the pressure climbs very quickly.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c122",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What colors identify a standard recovery cylinder?",
+   "sik": [
+    "Gray body with a yellow top",
+    "Yellow body with a gray top",
+    "Green body with a white top",
+    "Red body with a blue top"
+   ],
+   "aciklama": "Gray with a yellow shoulder marks a cylinder for recovered refrigerant.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c123",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "How often must a refillable recovery cylinder be retested?",
+   "sik": [
+    "Every 5 years",
+    "Every year",
+    "Every 10 years",
+    "Only after a leak"
+   ],
+   "aciklama": "The date of the last test is stamped on the cylinder's shoulder.",
+   "kaynak": "49 CFR 173.304a, 178 and 180 (DOT cylinder rules); EPA test topics: Shipping"
+  },
+  {
+   "id": "c124",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "Can a disposable refrigerant cylinder be refilled with recovered refrigerant?",
+   "sik": [
+    "No, never",
+    "Yes, once",
+    "Yes, up to 80%",
+    "Yes, with the same type"
+   ],
+   "aciklama": "Disposable cylinders are single use. Refilling one is dangerous and illegal.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c125",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "Before a disposable cylinder is scrapped, you should",
+   "sik": [
+    "recover what is left and make it unusable",
+    "open the valve and let it vent outside",
+    "refill it with compressed air",
+    "heat it until the relief valve opens"
+   ],
+   "aciklama": "Recover the remaining refrigerant, then puncture or otherwise disable the empty cylinder before recycling the metal.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c126",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What gas should be used to pressurize a system for a leak test?",
+   "sik": [
+    "Dry nitrogen",
+    "Oxygen",
+    "Compressed air",
+    "Acetylene"
+   ],
+   "aciklama": "Nitrogen is dry and does not react with oil.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c127",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "Why must oxygen never be used to pressurize a system?",
+   "sik": [
+    "It can explode when mixed with oil",
+    "It freezes inside the expansion valve",
+    "It makes the leak detector too sensitive",
+    "It turns the refrigerant into water"
+   ],
+   "aciklama": "Oxygen or compressed air mixed with oil and refrigerant under pressure can explode.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c128",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What must be used with a nitrogen cylinder?",
+   "sik": [
+    "A pressure regulator and a relief valve",
+    "A vacuum pump and a sight glass",
+    "A heat blanket and a pressure switch",
+    "A check valve and a filter-drier only"
+   ],
+   "aciklama": "A full nitrogen cylinder holds about 2,000 psi, far more than a system can take.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c129",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "Where should the relief valve go when testing with nitrogen?",
+   "sik": [
+    "Downstream of the regulator",
+    "Upstream of the regulator",
+    "Inside the compressor",
+    "On the vacuum pump"
+   ],
+   "aciklama": "The relief valve protects the system if the regulator fails.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "c130",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "How should relief valves be installed when more than one is used?",
+   "sik": [
+    "In parallel, not in series",
+    "In series, one after the other",
+    "Capped to stop slow leaks",
+    "Only on the suction line"
+   ],
+   "aciklama": "Relief valves must not be installed in series.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "c131",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "Which statement about heating a refrigerant cylinder is correct?",
+   "sik": [
+    "Never use an open flame on it",
+    "A small torch flame is fine",
+    "Boiling water is always safe",
+    "Heat it until the relief valve opens"
+   ],
+   "aciklama": "Use warm water or a rated blanket. A flame can burst the cylinder.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c132",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What sets the maximum pressure for a leak test?",
+   "sik": [
+    "The low-side test pressure on the data plate",
+    "The pressure in the nitrogen cylinder",
+    "The outdoor temperature on that day",
+    "The rating of the gauge hose alone"
+   ],
+   "aciklama": "Never go above the low-side design or test pressure shown on the equipment.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "c133",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "How should refrigerant cylinders travel in a service vehicle?",
+   "sik": [
+    "Upright and secured",
+    "Lying loose on the floor",
+    "Upside down in a box",
+    "With the valve slightly open"
+   ],
+   "aciklama": "Keep them upright, secured and with valves closed and capped.",
+   "kaynak": "49 CFR 173.304a, 178 and 180 (DOT cylinder rules); EPA test topics: Shipping"
+  },
+  {
+   "id": "c134",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What must a used refrigerant cylinder have before it is shipped?",
+   "sik": [
+    "A label for the contents and a DOT hazard tag",
+    "A coat of green paint on the entire body",
+    "A signature from the building owner",
+    "A full charge of dry nitrogen inside"
+   ],
+   "aciklama": "The label names the refrigerant, and a DOT tag shows the hazard class.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c135",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "What is the main short-term risk of breathing refrigerant vapor in high concentrations?",
+   "sik": [
+    "Irregular heartbeat and passing out",
+    "A mild sunburn on the face",
+    "Stained teeth and gums",
+    "Stiff joints the next day"
+   ],
+   "aciklama": "High concentrations can affect the heart and cause loss of consciousness.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c136",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "Which document lists the health and handling hazards of a refrigerant?",
+   "sik": [
+    "Safety Data Sheet",
+    "Bill of lading",
+    "Equipment warranty",
+    "Pressure-temperature chart"
+   ],
+   "aciklama": "The SDS covers hazards, first aid and protective equipment.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "c137",
+   "grup": "core",
+   "konu": "safety",
+   "soru": "A relief valve has corrosion inside its body. What should you do?",
+   "sik": [
+    "Replace the valve",
+    "Clean it with oil",
+    "Tighten the cap",
+    "Set it to a higher pressure"
+   ],
+   "aciklama": "A corroded relief valve may not open when needed.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a1",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "What is a small appliance under Section 608?",
+   "sik": [
+    "Factory sealed, with 5 lb or less",
+    "Field charged, with 5 lb or less",
+    "Factory sealed, with 15 lb or less",
+    "Any unit that plugs into an outlet"
+   ],
+   "aciklama": "It is fully made, charged and hermetically sealed in a factory with 5 pounds or less of refrigerant.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "a2",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Which of these is a small appliance?",
+   "sik": [
+    "A window air conditioner",
+    "A residential split system",
+    "A car air conditioner",
+    "A rooftop package unit with 12 lb"
+   ],
+   "aciklama": "Window units are charged and sealed at the factory with less than 5 pounds.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "a3",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Which of these is NOT a small appliance?",
+   "sik": [
+    "A field-charged split system",
+    "A factory-sealed home freezer",
+    "A portable dehumidifier",
+    "An office drinking water cooler"
+   ],
+   "aciklama": "A system charged in the field is not a small appliance, even if it holds under 5 pounds.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "a4",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "With recovery equipment made after November 15, 1993 and a working compressor, you must recover",
+   "sik": [
+    "90% of the refrigerant",
+    "80% of the refrigerant",
+    "70% of the refrigerant",
+    "100% of the refrigerant"
+   ],
+   "aciklama": "It is 90% with a running compressor and 80% if the compressor does not run.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a5",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "With recovery equipment made after November 15, 1993 and a dead compressor, you must recover",
+   "sik": [
+    "80% of the refrigerant",
+    "90% of the refrigerant",
+    "50% of the refrigerant",
+    "100% of the refrigerant"
+   ],
+   "aciklama": "When the compressor does not run, the requirement falls to 80%.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a6",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "With recovery equipment made before November 15, 1993, how much must be recovered from a small appliance?",
+   "sik": [
+    "80%",
+    "90%",
+    "70%",
+    "95%"
+   ],
+   "aciklama": "Older equipment must recover 80%, whether or not the compressor runs.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a7",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Instead of meeting the 80% or 90% rule, a small appliance can be evacuated to",
+   "sik": [
+    "4 inches of mercury vacuum",
+    "10 inches of mercury vacuum",
+    "15 inches of mercury vacuum",
+    "0 psig"
+   ],
+   "aciklama": "A 4-inch vacuum also meets the requirement for small appliances.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a8",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Who must have Type I certification?",
+   "sik": [
+    "Someone who repairs a home refrigerator",
+    "Someone who sells new refrigerators",
+    "Someone who delivers a new freezer",
+    "Someone who cleans refrigerator coils"
+   ],
+   "aciklama": "Servicing the refrigerant circuit of a small appliance requires Type I or Universal.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "a9",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Does a scrap worker need certification to remove refrigerant from junk refrigerators?",
+   "sik": [
+    "No, but the recovery rules still apply",
+    "No, and the refrigerant can be vented",
+    "Yes, Type III certification",
+    "Yes, Universal certification"
+   ],
+   "aciklama": "Disposal of small appliances is exempt from certification. Refrigerant must still be recovered.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "a10",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "How long must a scrap yard keep signed statements that refrigerant was removed?",
+   "sik": [
+    "3 years",
+    "6 months",
+    "1 year",
+    "5 years"
+   ],
+   "aciklama": "Final processors keep the statements or contracts for three years.",
+   "kaynak": "40 CFR 82.155"
+  },
+  {
+   "id": "a11",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "What must a signed statement to a scrap yard include?",
+   "sik": [
+    "Who recovered the refrigerant and when",
+    "The purchase price of the appliance",
+    "The serial number of the compressor",
+    "The name of the first owner"
+   ],
+   "aciklama": "It gives the name and address of the person who recovered the refrigerant and the date.",
+   "kaynak": "40 CFR 82.155"
+  },
+  {
+   "id": "a12",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Which venting is allowed under federal rules?",
+   "sik": [
+    "R-600a from a household refrigerator",
+    "R-134a from a household refrigerator",
+    "R-410A from a window unit",
+    "R-22 from a dehumidifier"
+   ],
+   "aciklama": "EPA exempts isobutane in household refrigerators and freezers from the venting ban.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "a13",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "What feature must a small appliance with R-134a have so it can be serviced?",
+   "sik": [
+    "A process stub",
+    "A sight glass",
+    "A purge unit",
+    "A relief valve to the outdoors"
+   ],
+   "aciklama": "The process stub is a length of tubing that gives access to the refrigerant.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "a14",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Does EPA require a leak in a small appliance to be repaired?",
+   "sik": [
+    "No, but it is good practice",
+    "Yes, within 30 days",
+    "Yes, within 120 days",
+    "Yes, before the end of the year"
+   ],
+   "aciklama": "The leak repair rule covers only larger equipment, 50 pounds or more.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "a15",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Small cans of refrigerant sold to anyone are meant for",
+   "sik": [
+    "car air conditioners",
+    "window air conditioners",
+    "home refrigerators",
+    "vending machines"
+   ],
+   "aciklama": "The small-can exemption covers containers of 2 pounds or less intended for motor vehicle air conditioning.",
+   "kaynak": "40 CFR 82.154"
+  },
+  {
+   "id": "a16",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "A recovered charge of 9 oz came from a refrigerator with a 10 oz nameplate charge and a running compressor. Does this meet the 90% rule?",
+   "sik": [
+    "Yes, it is exactly 90%",
+    "No, it is only 80%",
+    "No, the rule is 100%",
+    "It cannot be calculated"
+   ],
+   "aciklama": "9 divided by 10 is 90%.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a17",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "What is the least refrigerant you must recover from a 20 oz charge when the compressor does not run?",
+   "sik": [
+    "16 oz",
+    "18 oz",
+    "10 oz",
+    "20 oz"
+   ],
+   "aciklama": "80% of 20 ounces is 16 ounces.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a18",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Which certification lets a technician service both a window unit and a low-pressure chiller?",
+   "sik": [
+    "Universal",
+    "Type I",
+    "Type II",
+    "Type III"
+   ],
+   "aciklama": "Window units need Type I and low-pressure chillers need Type III. Universal covers both.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "a19",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "A packaged terminal air conditioner (PTAC) with a 2 lb factory charge is",
+   "sik": [
+    "a small appliance",
+    "a low-pressure appliance",
+    "a motor vehicle unit",
+    "exempt from recovery"
+   ],
+   "aciklama": "Factory sealed with 5 pounds or less makes it a small appliance.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "a20",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Why must both sides be accessed when the compressor of a refrigerator does not run?",
+   "sik": [
+    "It speeds recovery and gets the full charge",
+    "It lets the refrigerant be vented safely",
+    "It keeps the oil from leaving the system",
+    "It is needed to restart the compressor"
+   ],
+   "aciklama": "With no compressor running, refrigerant is trapped on both sides of the metering device.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a21",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "With a working compressor, where is one access fitting usually enough for passive recovery?",
+   "sik": [
+    "On the high side",
+    "On the low side",
+    "On the oil sump",
+    "On the door frame"
+   ],
+   "aciklama": "The running compressor pushes the refrigerant to the high side.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a22",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "How can you free refrigerant trapped in the oil of a dead compressor?",
+   "sik": [
+    "Heat the compressor and tap it gently",
+    "Cool the compressor with ice water",
+    "Fill the compressor with oxygen",
+    "Tilt the unit onto its side"
+   ],
+   "aciklama": "Heating and light tapping with a rubber mallet help refrigerant boil out of the oil.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a23",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Why should a piercing valve not be left on a refrigerator?",
+   "sik": [
+    "It tends to leak over time",
+    "It makes the compressor louder",
+    "It cools the suction line too much",
+    "It changes the refrigerant type"
+   ],
+   "aciklama": "Piercing access valves are for temporary use. Seal the tube and remove the fitting when done.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a24",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "What should you do after installing a piercing valve on a system?",
+   "sik": [
+    "Leak test the valve",
+    "Paint the valve",
+    "Heat the valve with a torch",
+    "Leave the valve open"
+   ],
+   "aciklama": "Check the fitting for leaks before you start the recovery.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a25",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "You install an access fitting and the system reads 0 psig. What should you do?",
+   "sik": [
+    "Do not begin recovery",
+    "Start recovery right away",
+    "Add oxygen to the system",
+    "Run the compressor for an hour"
+   ],
+   "aciklama": "At 0 psig the charge has probably leaked out. Recovery would pull in air and contaminate the cylinder.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a26",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "A strong, sharp odor comes out while opening a system. What does this suggest?",
+   "sik": [
+    "The compressor motor burned out",
+    "The refrigerant is brand new",
+    "The charge is too low",
+    "The door gasket is worn"
+   ],
+   "aciklama": "A burnout breaks down refrigerant and oil into acids with a sharp smell.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a27",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "What should be done after recovering refrigerant from a burned-out system?",
+   "sik": [
+    "Check for acid and flush with nitrogen",
+    "Refill at once with the same charge",
+    "Leave the system open overnight",
+    "Add extra oil and restart it"
+   ],
+   "aciklama": "Acid and debris must be removed before a new compressor is installed.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a28",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "What is a non-pressurized recovery bag used for?",
+   "sik": [
+    "Passive recovery from small appliances",
+    "Storing refrigerant for a chiller",
+    "Shipping refrigerant by air freight",
+    "Active recovery from large systems"
+   ],
+   "aciklama": "A bag can hold the small charge of one appliance until it is moved to a cylinder.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a29",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "How do you check whether a recovered R-134a cylinder contains air?",
+   "sik": [
+    "Compare its pressure with a PT chart",
+    "Shake it and listen for bubbles",
+    "Open the valve and smell the gas",
+    "Weigh it before and after a day"
+   ],
+   "aciklama": "Let the cylinder reach room temperature. A pressure above the chart value means noncondensables.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a30",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "A cylinder of recovered R-134a sits at 80°F and reads 120 psig. The chart says 87 psig. What is likely?",
+   "sik": [
+    "Air is mixed in with the refrigerant",
+    "The cylinder is almost empty",
+    "The refrigerant is perfectly pure",
+    "The gauge cannot read above 87 psig"
+   ],
+   "aciklama": "Higher pressure than the chart points to air or another gas in the cylinder.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "a31",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Which refrigerant was most often used to replace R-12 in new household refrigerators in the 1990s?",
+   "sik": [
+    "R-134a",
+    "R-22",
+    "R-123",
+    "R-410A"
+   ],
+   "aciklama": "R-134a works at pressures close to R-12, but it needs a different oil.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a32",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Why can R-134a not simply be added to an R-12 refrigerator?",
+   "sik": [
+    "It does not mix with mineral oil",
+    "It has a much higher ODP",
+    "It is a solid at room temperature",
+    "It is a class A3 refrigerant"
+   ],
+   "aciklama": "R-12 systems use mineral oil. R-134a needs a synthetic oil such as POE.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a33",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Which appliances should NOT have their charge recovered with common recovery machines?",
+   "sik": [
+    "Old units with sulfur dioxide or methyl chloride",
+    "Units with an R-134a charge under a pound",
+    "Units with a working compressor",
+    "Units with a capillary tube"
+   ],
+   "aciklama": "Refrigerators built before about 1950 may hold these toxic refrigerants.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "a34",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "What is the purpose of a filter-drier in a sealed system?",
+   "sik": [
+    "Trap moisture and debris",
+    "Raise the evaporating pressure",
+    "Store extra refrigerant",
+    "Measure the refrigerant flow"
+   ],
+   "aciklama": "Replace the filter-drier whenever the system is opened for repair.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "a35",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "What usually meters refrigerant in a home refrigerator?",
+   "sik": [
+    "A capillary tube",
+    "A float valve",
+    "An electronic valve with a receiver",
+    "A purge unit"
+   ],
+   "aciklama": "A capillary tube is a simple, fixed metering device used in small sealed systems.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "a36",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Moisture in a capillary tube system can cause",
+   "sik": [
+    "ice that blocks the flow",
+    "a higher voltage at the motor",
+    "a faster cooling cycle",
+    "more oil in the condenser"
+   ],
+   "aciklama": "Water freezes at the outlet of the metering device and stops the refrigerant.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "a37",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "How is refrigerant best measured into a small sealed system?",
+   "sik": [
+    "By weight, with an accurate scale",
+    "By watching for frost on the door",
+    "By the sound of the compressor",
+    "By counting seconds of valve time"
+   ],
+   "aciklama": "Small systems need an exact charge, so weigh it to match the nameplate.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "a38",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "Why should hoses be kept short when working on small appliances?",
+   "sik": [
+    "Less refrigerant is lost or trapped in them",
+    "The gauges read in inches, not in psi",
+    "The compressor will start much faster",
+    "EPA bans hoses longer than one foot"
+   ],
+   "aciklama": "With a charge of only a few ounces, even the amount in a hose matters.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "a39",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "When is a passive recovery device allowed for a small appliance?",
+   "sik": [
+    "Always, if the required percentage is met",
+    "Never, only active recovery is legal",
+    "Only if the unit holds over 15 lb",
+    "Only when the unit uses ammonia"
+   ],
+   "aciklama": "System-dependent devices are allowed on appliances of 15 pounds or less.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "a40",
+   "grup": "type1",
+   "konu": "technique",
+   "soru": "What does heating the outside of a freezer do during recovery?",
+   "sik": [
+    "Raises pressure and speeds recovery",
+    "Lowers pressure and stops recovery",
+    "Turns the refrigerant into a solid",
+    "Separates the blend into parts"
+   ],
+   "aciklama": "Warming the system boils off the liquid refrigerant and moves it out faster.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a41",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What do red markings on a refrigerator's process tube warn about?",
+   "sik": [
+    "A flammable refrigerant",
+    "A very hot surface nearby",
+    "A high voltage wire",
+    "A missing or low charge"
+   ],
+   "aciklama": "Red marks at service points show that the unit holds a hydrocarbon such as R-600a.",
+   "kaynak": "EPA and ESCO Institute notes on the 2027 Section 608 exam update"
+  },
+  {
+   "id": "a42",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Which refrigerant is common in new household refrigerators?",
+   "sik": [
+    "R-600a",
+    "R-22",
+    "R-123",
+    "R-410A"
+   ],
+   "aciklama": "Many new refrigerators use isobutane (R-600a), an A3 refrigerant.",
+   "kaynak": "EPA and ESCO Institute notes on the 2027 Section 608 exam update"
+  },
+  {
+   "id": "a43",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What is the safest way to open the sealed system of an R-600a refrigerator?",
+   "sik": [
+    "Cut the tube with a tubing cutter",
+    "Unbraze the joint with a torch",
+    "Grind the tube open with a disc",
+    "Drill the tube with a power drill"
+   ],
+   "aciklama": "Cutting tools without heat or sparks avoid igniting leftover isobutane.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "a44",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "A technician wants to refill an R-134a refrigerator with propane to save money. This is",
+   "sik": [
+    "not allowed, the unit is not made for it",
+    "allowed if the charge is cut in half",
+    "allowed if a warning label is added",
+    "allowed for units over ten years old"
+   ],
+   "aciklama": "Hydrocarbons may be used only in new equipment designed for them, not as a retrofit.",
+   "kaynak": "EPA and ESCO Institute notes on the 2027 Section 608 exam update"
+  },
+  {
+   "id": "a45",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What toxic gas can form if R-22 or R-12 meets a very hot surface or flame?",
+   "sik": [
+    "Phosgene",
+    "Helium",
+    "Propane",
+    "Ozone"
+   ],
+   "aciklama": "These refrigerants break down into acids and phosgene at high temperature.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a46",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What should you do before using a torch on a small appliance?",
+   "sik": [
+    "Recover the refrigerant and ventilate",
+    "Add extra refrigerant to cool the tube",
+    "Seal the room to stop air movement",
+    "Fill the system with compressed air"
+   ],
+   "aciklama": "Heat breaks refrigerant down into toxic products, so remove it first.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a47",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Liquid R-134a splashes on your hand. What injury is most likely?",
+   "sik": [
+    "Frostbite",
+    "Electric shock",
+    "Sunburn",
+    "Acid burn from the air"
+   ],
+   "aciklama": "The liquid boils at a very low temperature and freezes the skin.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a48",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Where should a hydrocarbon refrigerator be serviced?",
+   "sik": [
+    "In an open, ventilated area",
+    "In a small closed storage room",
+    "Next to a running gas water heater",
+    "In a basement with the doors shut"
+   ],
+   "aciklama": "Moving air keeps the concentration below the level that can burn.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "a49",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Why are flammable refrigerant charges in home refrigerators kept so small?",
+   "sik": [
+    "To limit the fire risk if they leak",
+    "To make the units quieter at night",
+    "To meet the 5 lb disposal rule",
+    "To keep the compressor oil thin"
+   ],
+   "aciklama": "A small charge is less likely to reach a flammable concentration in a kitchen.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "a50",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "A refrigerator's label is missing. How can you identify the refrigerant?",
+   "sik": [
+    "Compare pressure and temperature to a chart",
+    "Judge by the color of the cabinet",
+    "Smell the gas at the process tube",
+    "Assume that it is R-12"
+   ],
+   "aciklama": "At rest with liquid present, the saturation pressure points to the refrigerant type.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "a51",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What should be attached after repairing a unit that uses a flammable refrigerant?",
+   "sik": [
+    "The original warning labels and red marks",
+    "A label for a nonflammable refrigerant",
+    "A yellow and gray paint stripe",
+    "A tag that shows the repair price"
+   ],
+   "aciklama": "The next technician must be able to see that the refrigerant is flammable.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "a52",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Which fire extinguisher is suitable for a refrigerant fire near live electrical parts?",
+   "sik": [
+    "Dry powder or CO2",
+    "Water",
+    "Water-based foam",
+    "A wet towel"
+   ],
+   "aciklama": "Water conducts electricity. Dry powder and CO2 are suited to flammable gas and electrical fires.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "h1",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "Which leak detection method best pinpoints the exact spot of a leak?",
+   "sik": [
+    "Soap bubbles",
+    "A wall thermometer",
+    "Checking the head pressure",
+    "Listening from across the room"
+   ],
+   "aciklama": "An electronic detector finds the general area. Bubbles show the exact spot.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h2",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "What does an electronic leak detector do best?",
+   "sik": [
+    "Finds the general area of a leak",
+    "Measures the total system charge",
+    "Shows the oil level in the compressor",
+    "Repairs very small pinhole leaks"
+   ],
+   "aciklama": "It is sensitive and quick, so use it first, then confirm with bubbles.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h3",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "What is a visible sign of a refrigerant leak on a system?",
+   "sik": [
+    "Traces of oil at a joint",
+    "Clean, dry fittings",
+    "A shiny copper surface",
+    "Dust on the condenser fan"
+   ],
+   "aciklama": "Oil travels with refrigerant and leaves a stain where it escapes.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h4",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "High superheat at the evaporator outlet on a running system can mean",
+   "sik": [
+    "a low refrigerant charge",
+    "too much refrigerant",
+    "a clean condenser coil",
+    "a full receiver"
+   ],
+   "aciklama": "With too little liquid in the evaporator, vapor picks up extra heat.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h5",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "What should be done to a system that has been opened, before it is charged?",
+   "sik": [
+    "Leak test it and evacuate it",
+    "Charge it and look for leaks later",
+    "Fill it with compressed air",
+    "Run the compressor empty"
+   ],
+   "aciklama": "A leak check with nitrogen comes before evacuation and charging.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h6",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "At what annual leak rate must a 100 lb R-22 comfort cooling system be repaired?",
+   "sik": [
+    "Over 10%",
+    "Over 20%",
+    "Over 30%",
+    "Over 50%"
+   ],
+   "aciklama": "Comfort cooling with 50 pounds or more of ozone-depleting refrigerant has a 10% limit.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h7",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "What annual leak rate triggers repair of R-22 commercial refrigeration holding 50 lb or more?",
+   "sik": [
+    "Over 20%",
+    "Over 10%",
+    "Over 30%",
+    "Over 35%"
+   ],
+   "aciklama": "The limits are 10% for comfort cooling, 20% for commercial refrigeration and 30% for industrial process.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h8",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "What annual leak rate triggers repair of R-22 industrial process refrigeration holding 50 lb or more?",
+   "sik": [
+    "Over 30%",
+    "Over 10%",
+    "Over 20%",
+    "Over 125%"
+   ],
+   "aciklama": "Industrial process refrigeration has the highest limit, 30%.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h9",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "How long does an owner normally have to repair a leak above the limit?",
+   "sik": [
+    "30 days",
+    "7 days",
+    "90 days",
+    "1 year"
+   ],
+   "aciklama": "It is 30 days, or 120 days if an industrial process must be shut down.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h10",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "How long does an owner have to repair a leak when an industrial process shutdown is needed?",
+   "sik": [
+    "120 days",
+    "30 days",
+    "60 days",
+    "365 days"
+   ],
+   "aciklama": "A required process shutdown extends the 30 days to 120 days.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h11",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "The Section 608 leak repair rule covers R-22 equipment with a full charge of at least",
+   "sik": [
+    "50 lb",
+    "5 lb",
+    "15 lb",
+    "200 lb"
+   ],
+   "aciklama": "The rule in 40 CFR 82.157 starts at a full charge of 50 pounds.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h12",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "When is the follow-up leak verification test due after a successful initial test?",
+   "sik": [
+    "Within 10 days",
+    "Within 60 days",
+    "Within 6 months",
+    "Within 1 year"
+   ],
+   "aciklama": "The initial test proves the repair, and the follow-up confirms it under normal operation within 10 days.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h13",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "A chronic leaker must be reported to EPA when it loses what share of its full charge in one year?",
+   "sik": [
+    "125% or more",
+    "50% or more",
+    "75% or more",
+    "100% or more"
+   ],
+   "aciklama": "The report is due by March 1 of the following year.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h14",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "Which system falls under the Section 608 leak repair rule?",
+   "sik": [
+    "A supermarket rack with 300 lb of R-22",
+    "A window unit with 2 lb of R-22",
+    "A split system with 9 lb of R-22",
+    "A freezer with 1 lb of R-12"
+   ],
+   "aciklama": "The rule covers appliances with 50 pounds or more of an ozone-depleting refrigerant.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h15",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "A system holds 200 lb. In the last 365 days, 30 lb was added. What is the leak rate?",
+   "sik": [
+    "15%",
+    "6%",
+    "30%",
+    "60%"
+   ],
+   "aciklama": "Rolling average: 30 divided by 200 is 15%.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "h16",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "A comfort cooling unit with 100 lb of R-22 lost 8 lb in the last year. Must the leak be repaired under EPA rules?",
+   "sik": [
+    "No, 8% is under the 10% limit",
+    "Yes, any leak at all must be repaired",
+    "Yes, 8% is over the 5% limit",
+    "No, comfort cooling has no limit"
+   ],
+   "aciklama": "8 divided by 100 is 8%, below the 10% limit. Fixing it is still good practice.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h17",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "How long must leak repair records be kept?",
+   "sik": [
+    "3 years",
+    "1 year",
+    "5 years",
+    "10 years"
+   ],
+   "aciklama": "Owners keep most records for at least three years.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "h18",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "What is the first step when a leak test with nitrogen finds a leak?",
+   "sik": [
+    "Release the nitrogen and fix the leak",
+    "Add refrigerant to hide the leak",
+    "Raise the pressure above the rating",
+    "Start the compressor to seal it"
+   ],
+   "aciklama": "Let the nitrogen out, repair the joint and test again before evacuating.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h19",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "Which part of an open-drive compressor is most likely to leak refrigerant?",
+   "sik": [
+    "The shaft seal",
+    "The nameplate",
+    "The fan guard",
+    "The contactor"
+   ],
+   "aciklama": "The shaft passes through the housing, so the seal is a common leak point, above all after long idle periods.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h20",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What vacuum is required for an R-22 system with 150 lb, using recovery equipment made after 1993?",
+   "sik": [
+    "0 inches (0 psig)",
+    "4 inches",
+    "10 inches",
+    "15 inches"
+   ],
+   "aciklama": "High-pressure appliances under 200 pounds are evacuated to 0 inches of mercury.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h21",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What vacuum is required for an R-22 system with 250 lb, using recovery equipment made after 1993?",
+   "sik": [
+    "10 inches",
+    "0 inches",
+    "4 inches",
+    "15 inches"
+   ],
+   "aciklama": "High-pressure appliances with 200 pounds or more need 10 inches.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h22",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What vacuum is required for an R-134a system with 100 lb, using recovery equipment made after 1993?",
+   "sik": [
+    "10 inches",
+    "0 inches",
+    "4 inches",
+    "15 inches"
+   ],
+   "aciklama": "R-134a is medium pressure. Under 200 pounds the level is 10 inches.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h23",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What vacuum is required for an R-134a system with 400 lb, using recovery equipment made after 1993?",
+   "sik": [
+    "15 inches",
+    "0 inches",
+    "4 inches",
+    "10 inches"
+   ],
+   "aciklama": "Medium-pressure appliances with 200 pounds or more need 15 inches.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h24",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What level is required for a very high-pressure appliance?",
+   "sik": [
+    "0 inches (0 psig)",
+    "4 inches",
+    "10 inches",
+    "15 inches"
+   ],
+   "aciklama": "Very high-pressure appliances are evacuated to 0 inches of mercury.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h25",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "Recovery equipment made before November 15, 1993 must evacuate a 250 lb R-22 system to",
+   "sik": [
+    "4 inches",
+    "0 inches",
+    "10 inches",
+    "15 inches"
+   ],
+   "aciklama": "Older equipment has a lower requirement of 4 inches for this size.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h26",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "Which repair counts as a major repair?",
+   "sik": [
+    "Replacing the compressor",
+    "Replacing a pressure switch",
+    "Replacing a contactor",
+    "Replacing a fan motor"
+   ],
+   "aciklama": "Removing the compressor, condenser, evaporator or auxiliary heat exchanger coil is major.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "h27",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "Which repair is NOT a major repair?",
+   "sik": [
+    "Replacing a filter-drier",
+    "Replacing the evaporator",
+    "Replacing the condenser",
+    "Replacing the compressor"
+   ],
+   "aciklama": "Only work on the main components, or a large opening for a long time, counts as major.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "h28",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "If leaks make it impossible to reach the required vacuum, you should evacuate to",
+   "sik": [
+    "0 psig",
+    "10 inches",
+    "4 inches",
+    "5 psig"
+   ],
+   "aciklama": "Leaking parts are evacuated to the lowest level possible without contaminating the refrigerant, and no higher than 0 psig.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h29",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What is the most refrigerant an appliance may hold if you use system-dependent recovery equipment?",
+   "sik": [
+    "15 lb",
+    "5 lb",
+    "50 lb",
+    "200 lb"
+   ],
+   "aciklama": "Passive recovery is not allowed above 15 pounds unless it is a permanently attached pump-out unit.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h30",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "Before a non-major repair that will not be followed by evacuation to the atmosphere, an R-22 system must be brought to",
+   "sik": [
+    "0 psig",
+    "4 inches",
+    "10 inches",
+    "15 inches"
+   ],
+   "aciklama": "For non-major work, medium- and high-pressure appliances are evacuated to 0 psig.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h31",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "At what pressure may the oil be drained from an R-22 compressor?",
+   "sik": [
+    "5 psig or less",
+    "15 psig or less",
+    "25 psig or less",
+    "50 psig or less"
+   ],
+   "aciklama": "Lowering the pressure to 5 psig or less limits the refrigerant that leaves with the oil.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h32",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "R-22 and R-410A appliances are classed as",
+   "sik": [
+    "high pressure",
+    "low pressure",
+    "medium pressure",
+    "non-pressure"
+   ],
+   "aciklama": "Both are named as examples of high-pressure refrigerants in the EPA definitions.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "h33",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "R-134a and R-12 appliances are classed as",
+   "sik": [
+    "medium pressure",
+    "low pressure",
+    "high pressure",
+    "very high pressure"
+   ],
+   "aciklama": "Their liquid pressure at 104°F falls between 45 and 170 psia.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "h34",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "At what temperature does EPA compare refrigerant pressures to set the pressure class?",
+   "sik": [
+    "104°F",
+    "32°F",
+    "75°F",
+    "212°F"
+   ],
+   "aciklama": "The classes are based on liquid saturation pressure at 104°F.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "h35",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "Which certification is needed to repair a supermarket system with R-134a?",
+   "sik": [
+    "Type II",
+    "Type I",
+    "Type III",
+    "Section 609"
+   ],
+   "aciklama": "Medium-, high- and very high-pressure appliances fall under Type II.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "h36",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "You only need to repair one component that can be isolated. What must be evacuated?",
+   "sik": [
+    "Just the isolated component",
+    "The entire building piping",
+    "The receiver only",
+    "Nothing, isolation is enough"
+   ],
+   "aciklama": "You may evacuate the isolated part to the required level and leave the rest charged.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h37",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "What must a technician do just before opening an appliance?",
+   "sik": [
+    "Confirm that the vacuum level was reached",
+    "Add nitrogen to raise the pressure",
+    "Call EPA to report the job",
+    "Replace the compressor oil"
+   ],
+   "aciklama": "The rule says the required evacuation level must be verified before opening.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h38",
+   "grup": "type2",
+   "konu": "levels",
+   "soru": "Who may put recovered R-22 into another building's system without reclaiming it?",
+   "sik": [
+    "The same owner of both systems",
+    "Any certified technician",
+    "Any owner in the same state",
+    "The refrigerant wholesaler"
+   ],
+   "aciklama": "Refrigerant may move between appliances with the same owner.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "h39",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "Why is liquid refrigerant recovered first?",
+   "sik": [
+    "It is faster than recovering vapor",
+    "It keeps the building warmer",
+    "It leaves more oil in the cylinder",
+    "It is required to test the fan"
+   ],
+   "aciklama": "Liquid holds far more refrigerant per volume, so most of the charge moves quickly.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h40",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "After reaching the required vacuum, why wait a few minutes before opening the system?",
+   "sik": [
+    "To see if the pressure rises",
+    "To let the oil change color",
+    "To let the vacuum pump cool",
+    "To recharge the gauge battery"
+   ],
+   "aciklama": "A rise means refrigerant is still boiling out of the oil, or that there is a leak.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h41",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "After recovery stops, the pressure climbs slowly and then levels off above the target. What is likely?",
+   "sik": [
+    "Refrigerant remains in the system",
+    "The gauge is upside down",
+    "The system is perfectly empty",
+    "The compressor is running"
+   ],
+   "aciklama": "Liquid or dissolved refrigerant is still boiling off. Continue the recovery.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h42",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "How can recovery from a large system be made faster?",
+   "sik": [
+    "Cool the recovery cylinder",
+    "Heat the recovery cylinder",
+    "Use the longest hoses available",
+    "Close the liquid valve halfway"
+   ],
+   "aciklama": "A cold cylinder has lower pressure, which draws refrigerant in.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h43",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "What does the push-pull method recover?",
+   "sik": [
+    "Large amounts of liquid",
+    "The last trace of vapor",
+    "Only the compressor oil",
+    "Only moisture and air"
+   ],
+   "aciklama": "Vapor pushed into the system drives the liquid out. Vapor recovery must still follow.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h44",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "What must be done after push-pull liquid recovery?",
+   "sik": [
+    "Recover the remaining vapor",
+    "Open the system right away",
+    "Vent what is left",
+    "Refill the system with liquid"
+   ],
+   "aciklama": "Push-pull moves only the liquid. The vapor must still be brought to the required level.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h45",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "How do you avoid contaminating the next job with a different refrigerant?",
+   "sik": [
+    "Clear the machine and change its filter",
+    "Leave the last refrigerant in the hoses",
+    "Use the same cylinder for every job",
+    "Raise the pressure in the machine"
+   ],
+   "aciklama": "Pump out the machine and hoses, change the filter and use a separate cylinder.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h46",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "From where should refrigerant be recovered on a system with a receiver to get liquid first?",
+   "sik": [
+    "The liquid line service valve",
+    "The suction line before the compressor",
+    "The oil drain plug",
+    "The condenser fan housing"
+   ],
+   "aciklama": "Liquid collects in the receiver and liquid line.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h47",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "Where should you start when a condenser is below the receiver?",
+   "sik": [
+    "At the condenser outlet",
+    "At the top of the evaporator",
+    "At the thermostat",
+    "At the compressor terminals"
+   ],
+   "aciklama": "Liquid drains to the lowest point, so begin where it collects.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h48",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "What is the risk of recovering into a cylinder with no scale?",
+   "sik": [
+    "Overfilling the cylinder",
+    "Losing the cylinder's color",
+    "Cooling the building too much",
+    "Mixing the oil with air"
+   ],
+   "aciklama": "The weight tells you when you have reached 80% of the cylinder's capacity.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h49",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "A recovery cylinder is marked WC 47.7. What does WC mean?",
+   "sik": [
+    "Water capacity",
+    "Working current",
+    "Weight certified",
+    "Wall coating"
+   ],
+   "aciklama": "Water capacity is the weight of water the cylinder can hold. It is used to work out the safe fill.",
+   "kaynak": "49 CFR 173.304a, 178 and 180 (DOT cylinder rules); EPA test topics: Shipping"
+  },
+  {
+   "id": "h50",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "What does TW mean on a recovery cylinder?",
+   "sik": [
+    "Tare weight",
+    "Total water",
+    "Test warning",
+    "Threaded wall"
+   ],
+   "aciklama": "Tare weight is the weight of the empty cylinder.",
+   "kaynak": "49 CFR 173.304a, 178 and 180 (DOT cylinder rules); EPA test topics: Shipping"
+  },
+  {
+   "id": "h51",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "Which condition slows vapor recovery the most?",
+   "sik": [
+    "A very cold system",
+    "A warm outdoor day",
+    "Short, wide hoses",
+    "Removed valve cores"
+   ],
+   "aciklama": "Cold refrigerant has low pressure and boils off slowly.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h52",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "Why are valve cores removed during recovery and evacuation?",
+   "sik": [
+    "They restrict the flow",
+    "They contain mercury",
+    "They measure pressure",
+    "They store refrigerant"
+   ],
+   "aciklama": "Removing the cores with a core tool lets gas move much faster.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h53",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "What should be checked on a recovery machine before use on an R-454B system?",
+   "sik": [
+    "That it is rated for A2L refrigerants",
+    "That it was built before 1993",
+    "That it has a gasoline engine",
+    "That it is painted red"
+   ],
+   "aciklama": "R-454B is mildly flammable, so the machine must be rated for it.",
+   "kaynak": "AHRI A2L best practices and manufacturer service guidance"
+  },
+  {
+   "id": "h54",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "Can R-410A and R-454B be recovered into the same cylinder?",
+   "sik": [
+    "No, keep each type separate",
+    "Yes, both contain R-32",
+    "Yes, if it stays under 50% full",
+    "Yes, if the cylinder is cooled"
+   ],
+   "aciklama": "Mixing refrigerants makes them hard or impossible to reclaim.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h55",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "What cools the refrigerant in most portable recovery machines?",
+   "sik": [
+    "An air-cooled condenser",
+    "A tank of liquid nitrogen",
+    "The building's cooling tower",
+    "A block of dry ice"
+   ],
+   "aciklama": "Recovery machines condense vapor to liquid, usually with a fan and coil.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h56",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Why should a hermetic compressor never run in a deep vacuum?",
+   "sik": [
+    "The motor windings can short out",
+    "The oil turns into a gas",
+    "The fan spins backward",
+    "The filter-drier will melt"
+   ],
+   "aciklama": "With no refrigerant to insulate and cool the windings, they can arc and burn.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h57",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Which part should be replaced whenever a sealed system is opened?",
+   "sik": [
+    "Filter-drier",
+    "Condenser coil",
+    "Compressor",
+    "Thermostat"
+   ],
+   "aciklama": "An open system takes in moisture. A new filter-drier removes what is left.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h58",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What does a moisture-indicating sight glass show by changing color?",
+   "sik": [
+    "Water in the refrigerant",
+    "Refrigerant type",
+    "Compressor speed",
+    "Outdoor temperature"
+   ],
+   "aciklama": "A change to the \"wet\" color means the drier must be replaced and the system may need evacuation.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h59",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What does a thermostatic expansion valve control?",
+   "sik": [
+    "Superheat at the evaporator",
+    "Speed of the condenser fan",
+    "Voltage at the compressor",
+    "Oil level in the crankcase"
+   ],
+   "aciklama": "It feeds just enough liquid to keep the superheat steady.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h60",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Bubbles in the liquid line sight glass of a running system may mean",
+   "sik": [
+    "a low charge",
+    "too much oil",
+    "a dry, full system",
+    "a locked compressor"
+   ],
+   "aciklama": "Bubbles can point to low charge or a restriction upstream.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h61",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Which chart value is used to work out superheat for a zeotropic blend?",
+   "sik": [
+    "Dew point",
+    "Bubble point",
+    "Freezing point",
+    "Flash point"
+   ],
+   "aciklama": "Use dew point for superheat and bubble point for subcooling.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h62",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Which chart value is used to work out subcooling for a zeotropic blend?",
+   "sik": [
+    "Bubble point",
+    "Dew point",
+    "Critical point",
+    "Ignition point"
+   ],
+   "aciklama": "Liquid leaving the condenser is compared with the bubble point.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h63",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "R-410A at 100°F has a pressure of about",
+   "sik": [
+    "318 psig",
+    "196 psig",
+    "124 psig",
+    "75 psig"
+   ],
+   "aciklama": "R-410A runs at a much higher pressure than R-22 (196) and R-134a (124).",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "h64",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Compared with R-22, the pressures of R-410A, R-32 and R-454B are",
+   "sik": [
+    "much higher",
+    "much lower",
+    "about the same",
+    "below atmospheric"
+   ],
+   "aciklama": "Tools, hoses and cylinders must be rated for the higher pressure.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "h65",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Which standard covers safety in refrigeration equipment rooms?",
+   "sik": [
+    "ASHRAE 15",
+    "AHRI 700",
+    "ASHRAE 62",
+    "UL 60"
+   ],
+   "aciklama": "ASHRAE Standard 15 sets rules for sensors, alarms and ventilation.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h66",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What must the refrigerant sensor in an equipment room do when it detects a leak?",
+   "sik": [
+    "Sound an alarm and start ventilation",
+    "Shut the doors and lock the room",
+    "Open the relief valve to the room",
+    "Send more refrigerant to the chiller"
+   ],
+   "aciklama": "The alarm warns people, and the fans clear the vapor.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h67",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What does ASHRAE 15 use to decide whether a room needs special safety steps?",
+   "sik": [
+    "How much refrigerant could fill the space",
+    "How old the building's roof is",
+    "How many windows the room has",
+    "How loud the compressor is"
+   ],
+   "aciklama": "The amount of refrigerant is compared with the size of the space it could leak into.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "h68",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "A suction pressure below normal with a frosted evaporator may point to",
+   "sik": [
+    "a low charge or poor airflow",
+    "a clean filter and a full charge",
+    "a condenser that is too large",
+    "a fan that runs too fast"
+   ],
+   "aciklama": "Low suction pressure lowers the coil temperature below freezing.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h69",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What can high head pressure with normal charge indicate?",
+   "sik": [
+    "Air in the system or a dirty condenser",
+    "An empty receiver and a clean coil",
+    "A slow leak at the evaporator",
+    "A thermostat set too high"
+   ],
+   "aciklama": "Anything that keeps the condenser from rejecting heat raises the head pressure.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h70",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "Why is a crankcase heater used?",
+   "sik": [
+    "To keep refrigerant out of the oil",
+    "To warm the building at night",
+    "To dry the filter-drier",
+    "To raise the discharge pressure"
+   ],
+   "aciklama": "Refrigerant moves to cold oil while the unit is off. Heat keeps it as vapor.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "h71",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What is a triple evacuation?",
+   "sik": [
+    "Three vacuums, broken with dry nitrogen",
+    "Three pumps connected to one system",
+    "Three hours of running the compressor",
+    "Three separate refrigerant charges"
+   ],
+   "aciklama": "The nitrogen picks up moisture, which the next vacuum removes.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h72",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "During evacuation, where should the micron gauge be connected?",
+   "sik": [
+    "On the system, away from the pump",
+    "Directly on the pump's inlet",
+    "On the nitrogen cylinder",
+    "On the yellow hose at the pump"
+   ],
+   "aciklama": "A reading at the pump can look good while the system is still wet.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h73",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What can happen if a vacuum pump that is too large is used on a wet system?",
+   "sik": [
+    "Water in the system can freeze",
+    "The refrigerant can catch fire",
+    "The oil can turn to mineral oil",
+    "The pipes can collapse at once"
+   ],
+   "aciklama": "If pressure falls too fast, water turns to ice and is hard to remove.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "h74",
+   "grup": "type2",
+   "konu": "system",
+   "soru": "What does a slow rise in vacuum that levels off suggest after the pump is isolated?",
+   "sik": [
+    "Moisture is still in the system",
+    "The system has a large leak",
+    "The pump is still running",
+    "The system is dry and tight"
+   ],
+   "aciklama": "Moisture makes the reading rise and then level off. A leak makes it keep rising.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l1",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "Where do most leaks in an operating low-pressure chiller let air go?",
+   "sik": [
+    "Into the system",
+    "Out to the room",
+    "Into the chilled water",
+    "Out through the oil pump"
+   ],
+   "aciklama": "Parts of the machine run below atmospheric pressure, so air is drawn in.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l2",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "What is the preferred way to raise pressure for a leak test on a charged low-pressure chiller?",
+   "sik": [
+    "Circulate controlled hot water",
+    "Add compressed air",
+    "Heat the shell with a torch",
+    "Add oxygen to 10 psig"
+   ],
+   "aciklama": "Hot water or a heating blanket raises the pressure without adding a noncondensable gas.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l3",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "What is the maximum pressure for leak testing a low-pressure chiller?",
+   "sik": [
+    "10 psig",
+    "5 psig",
+    "15 psig",
+    "25 psig"
+   ],
+   "aciklama": "Going higher could burst the rupture disc.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l4",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "At what pressure does the rupture disc on a low-pressure chiller typically open?",
+   "sik": [
+    "15 psig",
+    "5 psig",
+    "50 psig",
+    "100 psig"
+   ],
+   "aciklama": "The usual design burst pressure is 15 psig.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l5",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "Which part could fail if a low-pressure chiller is pressurized above 10 psig?",
+   "sik": [
+    "The rupture disc",
+    "The purge pump motor",
+    "The control panel fuse",
+    "The oil heater"
+   ],
+   "aciklama": "The disc opens at about 15 psig, so 10 psig is the safe limit.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l6",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "A purge unit that runs far more than normal is a sign of",
+   "sik": [
+    "an air leak into the chiller",
+    "too much refrigerant charge",
+    "a very clean condenser",
+    "a cold cooling tower"
+   ],
+   "aciklama": "The purge removes air. If it runs a lot, air keeps getting in.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l7",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "How can a leaking tube be located in a chiller barrel?",
+   "sik": [
+    "A hydrostatic tube test",
+    "A voltage test",
+    "A sight glass check",
+    "A wall thermometer"
+   ],
+   "aciklama": "A tube test kit pressurizes each tube with water to see which one leaks.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l8",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "Where should a leak detector probe go to check for a tube leak?",
+   "sik": [
+    "At the water box drain, once drained",
+    "Near the ceiling of the room",
+    "At the main electrical panel",
+    "At the cooling tower fan"
+   ],
+   "aciklama": "Refrigerant that leaks from a tube collects in the drained water box.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l9",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "What annual leak rate triggers repair of an R-123 comfort cooling chiller with 800 lb?",
+   "sik": [
+    "Over 10%",
+    "Over 20%",
+    "Over 30%",
+    "Over 35%"
+   ],
+   "aciklama": "Comfort cooling with 50 pounds or more of an ozone-depleting refrigerant has a 10% limit.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "l10",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "An R-123 chiller loses 130% of its charge in one calendar year. The owner must",
+   "sik": [
+    "report it to EPA by March 1",
+    "report it only if fined",
+    "wait until the next service",
+    "do nothing if it was refilled"
+   ],
+   "aciklama": "Appliances that leak 125% or more in a calendar year must be reported by March 1 of the next year.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "l11",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "During a standing vacuum test, pressure rises from 1 to over 2.5 mm Hg. What should be done?",
+   "sik": [
+    "Leak check the system",
+    "Charge it right away",
+    "Add oil to the compressor",
+    "Ignore it, this is normal"
+   ],
+   "aciklama": "A rise above 2.5 mm Hg points to a leak.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l12",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "Why should nitrogen not be the first choice to pressurize a charged R-123 chiller?",
+   "sik": [
+    "It must be purged and takes refrigerant with it",
+    "It reacts with R-123 and forms an acid",
+    "It freezes the water inside the tubes",
+    "It dissolves the gaskets in the shell"
+   ],
+   "aciklama": "Nitrogen is a noncondensable. Removing it later releases some refrigerant.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l13",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "Which locations are common leak points on a low-pressure chiller?",
+   "sik": [
+    "Gaskets and shaft seals",
+    "Painted steel panels",
+    "Thermometer labels",
+    "Concrete mounting pads"
+   ],
+   "aciklama": "Joints and moving seals are where air usually gets in.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l14",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "How long does the owner of an R-123 comfort chiller have to repair a leak above the limit?",
+   "sik": [
+    "30 days",
+    "10 days",
+    "180 days",
+    "365 days"
+   ],
+   "aciklama": "The standard deadline is 30 days from the refrigerant addition that showed the leak.",
+   "kaynak": "40 CFR 82.157"
+  },
+  {
+   "id": "l15",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "What evacuation level is required for a low-pressure appliance with recovery equipment made after 1993?",
+   "sik": [
+    "25 mm Hg absolute",
+    "10 inches of mercury",
+    "0 psig",
+    "500 microns"
+   ],
+   "aciklama": "Low-pressure appliances are evacuated to 25 millimeters of mercury absolute.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "l16",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "What should be removed first when recovering from a low-pressure chiller?",
+   "sik": [
+    "Liquid refrigerant",
+    "Vapor refrigerant",
+    "Oil from the sump",
+    "Water from the tubes"
+   ],
+   "aciklama": "Start with the liquid, then recover the vapor that remains.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l17",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "All liquid is out of an R-123 chiller and it sits at 0 psig. What is left inside?",
+   "sik": [
+    "A large amount of vapor",
+    "Nothing that matters",
+    "Only nitrogen",
+    "Only oil and water"
+   ],
+   "aciklama": "A 350-ton machine can still hold around 100 pounds of vapor, which must be recovered.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l18",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "Why is water circulated through the chiller tubes during refrigerant removal?",
+   "sik": [
+    "To keep the tubes from freezing",
+    "To clean the refrigerant",
+    "To raise the oil level",
+    "To cool the recovery drum"
+   ],
+   "aciklama": "As pressure falls, the refrigerant boils at a low temperature and could freeze still water.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l19",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "What is the high-pressure cutout setting of a recovery unit used on a low-pressure chiller?",
+   "sik": [
+    "10 psig",
+    "25 psig",
+    "50 psig",
+    "150 psig"
+   ],
+   "aciklama": "The low setting protects the recovery vessel and chiller.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l20",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "At what pressure does the rupture disc on a low-pressure recovery vessel relieve?",
+   "sik": [
+    "15 psig",
+    "5 psig",
+    "30 psig",
+    "75 psig"
+   ],
+   "aciklama": "Like the chiller's own disc, it opens at 15 psig.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l21",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "Why should chiller oil be heated to 130°F before it is drained?",
+   "sik": [
+    "Less refrigerant stays in the oil",
+    "The oil becomes a better cleaner",
+    "The oil will not smell as strong",
+    "The heat kills bacteria in the oil"
+   ],
+   "aciklama": "Warm oil holds less dissolved refrigerant, so less is released.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l22",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "What is the maximum pressure for draining oil from a low-pressure chiller?",
+   "sik": [
+    "5 psig",
+    "10 psig",
+    "15 psig",
+    "25 psig"
+   ],
+   "aciklama": "The system may be evacuated or pressurized to no more than 5 psig for an oil change.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "l23",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "Which repair on a chiller is a major repair?",
+   "sik": [
+    "Removing the evaporator",
+    "Changing the oil filter",
+    "Replacing a gauge",
+    "Replacing a purge filter"
+   ],
+   "aciklama": "Removing the compressor, condenser, evaporator or auxiliary coil is major.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "l24",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "For a non-major repair on an R-123 chiller, how is the system brought up to 0 psig?",
+   "sik": [
+    "With controlled heat",
+    "With compressed air",
+    "With dry oxygen",
+    "With shop vacuum exhaust"
+   ],
+   "aciklama": "Heat raises the pressure to atmospheric so that air is not drawn in when it is opened.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "l25",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "A chiller has reached 25 mm Hg absolute. What should you do before opening it?",
+   "sik": [
+    "Wait and see if the pressure rises",
+    "Add nitrogen to 25 psig at once",
+    "Drain the water from the tower",
+    "Turn on the compressor"
+   ],
+   "aciklama": "A rise in pressure means refrigerant is still in the machine and recovery must go on.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l26",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "Which certification is needed to recover R-1233zd(E) from a low-pressure chiller?",
+   "sik": [
+    "Type III",
+    "Type I",
+    "Type II",
+    "Section 609"
+   ],
+   "aciklama": "R-1233zd(E) boils at about 65°F, which makes it a low-pressure refrigerant.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "l27",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "Which refrigerant is used in low-pressure chillers?",
+   "sik": [
+    "R-123",
+    "R-22",
+    "R-410A",
+    "R-134a"
+   ],
+   "aciklama": "R-123 is low pressure. R-134a chillers are medium pressure and fall under Type II.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "l28",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "A chiller that uses R-134a is covered by which certification?",
+   "sik": [
+    "Type II",
+    "Type III",
+    "Type I",
+    "None of the types"
+   ],
+   "aciklama": "The refrigerant's pressure decides the type, not the word chiller.",
+   "kaynak": "40 CFR 82.161"
+  },
+  {
+   "id": "l29",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "A low-pressure appliance uses a refrigerant with a saturation pressure at 104°F of",
+   "sik": [
+    "below 45 psia",
+    "45 to 170 psia",
+    "170 to 355 psia",
+    "above 355 psia"
+   ],
+   "aciklama": "EPA defines low pressure as below 45 psia at 104°F.",
+   "kaynak": "40 CFR 82.152"
+  },
+  {
+   "id": "l30",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "Which leak condition allows a low-pressure chiller to be opened above 25 mm Hg absolute?",
+   "sik": [
+    "The level cannot be reached due to leaks",
+    "The owner needs the chiller back sooner",
+    "The outdoor air is below freezing",
+    "The refrigerant is under 5 years old"
+   ],
+   "aciklama": "With leaks, evacuate to the lowest level you can without badly contaminating the refrigerant.",
+   "kaynak": "40 CFR 82.156"
+  },
+  {
+   "id": "l31",
+   "grup": "type3",
+   "konu": "recovery",
+   "soru": "What is the recovery vessel for low-pressure refrigerant often called?",
+   "sik": [
+    "A drum",
+    "A bottle",
+    "A bag",
+    "A can"
+   ],
+   "aciklama": "R-123 is a liquid near room temperature and is commonly handled in drums.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l32",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "What is the main job of a purge unit?",
+   "sik": [
+    "Remove air and other noncondensables",
+    "Add refrigerant to the evaporator",
+    "Pump oil to the bearings",
+    "Heat the condenser water"
+   ],
+   "aciklama": "Air leaks into a machine that runs in a vacuum. The purge takes it out.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l33",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "Where does the purge unit draw its gas from?",
+   "sik": [
+    "The top of the condenser",
+    "The bottom of the evaporator",
+    "The oil sump",
+    "The chilled water line"
+   ],
+   "aciklama": "Noncondensable gases collect at the highest point of the condenser.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l34",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "Why is refrigerant vapor charged first into an evacuated low-pressure chiller?",
+   "sik": [
+    "To keep water in the tubes from freezing",
+    "To make the oil thicker for start-up",
+    "To test the starter and the control panel",
+    "To open the rupture disc slowly"
+   ],
+   "aciklama": "Liquid would flash at a very low temperature in the deep vacuum and freeze the water.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l35",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "When is it safe to begin charging liquid into an R-123 chiller?",
+   "sik": [
+    "When saturation temperature is above 32°F",
+    "When the machine is in a deep vacuum",
+    "When the purge unit has been removed",
+    "When the oil is below 50°F"
+   ],
+   "aciklama": "Vapor is added until the pressure matches a temperature above freezing, usually about 36°F.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l36",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "Through which connection is liquid refrigerant normally charged into a centrifugal chiller?",
+   "sik": [
+    "The evaporator charging valve",
+    "The purge outlet",
+    "The condenser water box",
+    "The relief line"
+   ],
+   "aciklama": "The charging valve is on the evaporator, the low point of the machine.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l37",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "What type of compressor is most common in low-pressure chillers?",
+   "sik": [
+    "Centrifugal",
+    "Rotary vane",
+    "Scroll",
+    "Reciprocating"
+   ],
+   "aciklama": "Centrifugal compressors move the large vapor volume of low-pressure refrigerants.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l38",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "What reading is normal in the evaporator of a running R-123 chiller?",
+   "sik": [
+    "A vacuum",
+    "About 70 psig",
+    "About 120 psig",
+    "About 200 psig"
+   ],
+   "aciklama": "R-123 at 40°F is well below atmospheric pressure, about 18 inches of vacuum.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "l39",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "Moisture gets into a low-pressure chiller most often through",
+   "sik": [
+    "air leaks",
+    "new refrigerant",
+    "the oil heater",
+    "the control wiring"
+   ],
+   "aciklama": "Air drawn in through leaks carries water vapor.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l40",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "What happens to head pressure when air collects in the condenser?",
+   "sik": [
+    "It rises",
+    "It falls",
+    "It stays exactly the same",
+    "It turns to vacuum"
+   ],
+   "aciklama": "Noncondensable gas takes up space and adds its own pressure.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l41",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "Why should a low-pressure chiller be kept slightly above atmospheric pressure when idle for a long time?",
+   "sik": [
+    "To keep air and moisture out",
+    "To cool the machine room",
+    "To charge the starter battery",
+    "To thicken the refrigerant"
+   ],
+   "aciklama": "A small positive pressure stops air from being pulled in.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l42",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "Which gas would a properly working high-efficiency purge unit release?",
+   "sik": [
+    "Mostly air, with little refrigerant",
+    "Mostly refrigerant, with little air",
+    "Pure oxygen from the water",
+    "Only oil vapor"
+   ],
+   "aciklama": "Good purge units condense and return the refrigerant and vent the air.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l43",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "How can you reduce the refrigerant lost through a purge unit?",
+   "sik": [
+    "Find and repair the air leaks",
+    "Plug the purge discharge",
+    "Run the purge without power",
+    "Add more refrigerant each week"
+   ],
+   "aciklama": "Less air in the system means less purging and less refrigerant lost with it.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l44",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "At 0 psig, R-123 boils at about",
+   "sik": [
+    "82°F",
+    "32°F",
+    "65°F",
+    "212°F"
+   ],
+   "aciklama": "R-123 is a liquid at normal room temperature and boils at about 82°F.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "l45",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "At 0 psig, R-1233zd(E) boils at about",
+   "sik": [
+    "65°F",
+    "15°F",
+    "32°F",
+    "212°F"
+   ],
+   "aciklama": "It boils a little below normal room temperature, about 65°F.",
+   "kaynak": "Pressure-temperature data (CoolProp reference equations)"
+  },
+  {
+   "id": "l46",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "What carries heat away from the condenser of most large chillers?",
+   "sik": [
+    "Water from a cooling tower",
+    "Air from the office space",
+    "Oil from the compressor",
+    "Nitrogen from a cylinder"
+   ],
+   "aciklama": "Most centrifugal chillers are water cooled.",
+   "kaynak": "Basic refrigeration theory; EPA Section 608 test topics: Refrigeration"
+  },
+  {
+   "id": "l47",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "What is a sign of water leaking from a tube into the refrigerant?",
+   "sik": [
+    "Extra water in the purge unit",
+    "Lower voltage at the starter",
+    "A quieter compressor motor",
+    "Cleaner oil in the oil sump"
+   ],
+   "aciklama": "The purge separates water. A lot of it points to a tube leak.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l48",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Which safety class is R-123 in?",
+   "sik": [
+    "B1",
+    "A1",
+    "A2L",
+    "A3"
+   ],
+   "aciklama": "R-123 has higher toxicity (B) and does not spread flame (1).",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "l49",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Which safety class is R-1233zd(E) in?",
+   "sik": [
+    "A1",
+    "B1",
+    "A3",
+    "B2L"
+   ],
+   "aciklama": "R-1233zd(E) is lower toxicity and nonflammable.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "l50",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "What must a machine room with an R-123 chiller have under ASHRAE 15?",
+   "sik": [
+    "A refrigerant sensor with an alarm",
+    "A window that is always open",
+    "A yellow line around the chiller",
+    "A second purge unit on standby"
+   ],
+   "aciklama": "The sensor sounds the alarm and starts the ventilation if refrigerant leaks.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l51",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Where should the rupture disc discharge be piped?",
+   "sik": [
+    "To the outdoors",
+    "Into the machine room",
+    "Into the floor drain",
+    "Back to the oil sump"
+   ],
+   "aciklama": "Piping it outside protects people in the machine room if the disc opens.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l52",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Where should refrigerant sensors be placed in a machine room with R-123?",
+   "sik": [
+    "Low, where vapor collects",
+    "At the highest point",
+    "Outside the building",
+    "Inside the control panel"
+   ],
+   "aciklama": "R-123 vapor is heavier than air and settles near the floor.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l53",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "You must enter a machine room after a large R-123 release. What do you need?",
+   "sik": [
+    "Self-contained breathing apparatus",
+    "A paper dust mask with two straps",
+    "A charcoal filter half mask",
+    "A wet cotton cover over the face"
+   ],
+   "aciklama": "Filters and masks do not supply oxygen. Only an air-supplying respirator is safe.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l54",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Which standard sorts refrigerants into groups such as A1 and B1?",
+   "sik": [
+    "ASHRAE 34",
+    "ASHRAE 15",
+    "AHRI 700",
+    "AHRI 740"
+   ],
+   "aciklama": "ASHRAE 34 gives safety groups. ASHRAE 15 covers safe use in buildings.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "l55",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Which refrigerant is NOT in safety class A1?",
+   "sik": [
+    "R-123",
+    "R-134a",
+    "R-1233zd(E)",
+    "R-410A"
+   ],
+   "aciklama": "R-123 is class B1 because of its higher toxicity.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "l56",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "When is a machine room sensor required by ASHRAE 15 for low-pressure refrigerants?",
+   "sik": [
+    "For all refrigerant types",
+    "Only for flammable types",
+    "Only for CFC refrigerants",
+    "Only above 5,000 lb"
+   ],
+   "aciklama": "Machine rooms need refrigerant detection whatever the safety group.",
+   "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
+  },
+  {
+   "id": "l57",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Why is air monitoring important with an R-123 chiller even though it is nonflammable?",
+   "sik": [
+    "Exposure limits for R-123 are low",
+    "It has a strong smell at 1 ppm",
+    "It explodes when mixed with water",
+    "It rusts steel within an hour"
+   ],
+   "aciklama": "R-123 is in the higher toxicity class, so exposure must be kept low.",
+   "kaynak": "ASHRAE Standard 34, refrigerant safety groups and data"
+  },
+  {
+   "id": "l58",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "What should you do first if the refrigerant alarm sounds in a machine room?",
+   "sik": [
+    "Leave the room and warn others",
+    "Silence the alarm and keep working",
+    "Open the chiller to find the leak",
+    "Turn off the ventilation fans"
+   ],
+   "aciklama": "Do not go back in without breathing equipment until the room is cleared.",
+   "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  }
+ ]
+}

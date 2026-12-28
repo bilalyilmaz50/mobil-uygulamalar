@@ -14,3 +14,4 @@ jobs:
       - run: cd gunluk-hesap && node --test
       - run: cd myk-deneme && node --test
       - run: cd cdl-prep && node --test
+      - run: cd epa-prep && npm ci --ignore-scripts && node --test

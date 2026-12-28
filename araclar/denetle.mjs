@@ -5,9 +5,10 @@ import { execFileSync } from 'node:child_process';
 import { dogrula as hesap } from '../gunluk-hesap/src/dogrula.js';
 import { dogrula as soru } from '../myk-deneme/src/dogrula.js';
 import { dogrula as cdl } from '../cdl-prep/src/dogrula.js';
+import { dogrula as epa } from '../epa-prep/src/dogrula.js';
 const oku = f => JSON.parse(readFileSync(new URL('../veri/' + f, import.meta.url)));
 const eski = (ref, f) => { try { return JSON.parse(execFileSync('git', ['show', `${ref}:veri/${f}`], { encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] })); } catch { return null; } };
-const h = oku('hesap.json'), c = oku('cdl.json'), sr = oku('sorular.json'), hata = [...hesap(h).map(x => 'hesap: ' + x), ...soru(sr).map(x => 'sorular: ' + x), ...cdl(c).map(x => 'cdl: ' + x)];
+const h = oku('hesap.json'), c = oku('cdl.json'), sr = oku('sorular.json'), ep = oku('epa.json'), hata = [...hesap(h).map(x => 'hesap: ' + x), ...soru(sr).map(x => 'sorular: ' + x), ...cdl(c).map(x => 'cdl: ' + x), ...epa(ep).map(x => 'epa: ' + x)];
 const ref = process.argv[2];
 if (ref) {
   const eh = eski(ref, 'hesap.json');
@@ -23,12 +24,13 @@ if (ref) {
     for (const [t, x] of eh.kidemTavan) if (!h.kidemTavan.some(([a, b]) => a === t && b === x)) hata.push(`hesap: geçmiş kıdem tavanı değişmiş ${t}`);
     for (const k of Object.keys(eh.oran)) if (Math.abs(h.oran[k] / eh.oran[k] - 1) > .5) hata.push(`hesap: ${k} oranı %50'den fazla değişmiş`);
   }
-  for (const [ad, s] of [['sorular', sr], ['cdl', c]]) {
+  for (const [ad, s] of [['sorular', sr], ['cdl', c], ['epa', ep]]) {
     const es = eski(ref, ad + '.json'); if (!es || !fark(es, s)) continue;
     if (!(s.surum > es.surum)) hata.push(ad + ': surum artmalı');
     const TOPLU = process.env.TOPLU === '1'; // yalnız elle yapılan büyük düzenlemeler için
     const n = new Map(s.sorular.map(q => [q.id, q])), e = new Map(es.sorular.map(q => [q.id, q]));
     const sil = es.sorular.filter(q => !n.has(q.id)).length, deg = es.sorular.filter(q => n.has(q.id) && fark(q, n.get(q.id))).length, yeni = s.sorular.filter(q => !e.has(q.id));
+    if (es.pt && !TOPLU && fark(es.pt, s.pt)) hata.push(ad + ': basınç tablosu günlük görevde değişmez');
     if (sil > 10) hata.push(`${ad}: tek seferde ${sil} soru silinmiş (en çok 10)`);
     if (!TOPLU && deg > 30) hata.push(`${ad}: tek seferde ${deg} soru değişmiş (en çok 30)`);
     if (!TOPLU && yeni.length > 10) hata.push(`${ad}: tek seferde ${yeni.length} soru eklenmiş (en çok 10)`);
@@ -48,4 +50,4 @@ if (ref) {
   }
 }
 if (hata.length) { console.error('HATALI\n- ' + hata.join('\n- ')); process.exit(1); }
-console.log(`UYGUN: hesap ${h.surum}, sorular ${sr.surum} (${sr.sorular.length} soru), cdl ${c.surum} (${c.sorular.length} soru)`);
+console.log(`UYGUN: hesap ${h.surum}, sorular ${sr.surum} (${sr.sorular.length} soru), cdl ${c.surum} (${c.sorular.length} soru), epa ${ep.surum} (${ep.sorular.length} soru)`);
