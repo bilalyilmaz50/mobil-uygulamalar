@@ -1,6 +1,6 @@
 {
- "surum": 2026122801,
- "tarih": "2026-12-28",
+ "surum": 2026122901,
+ "tarih": "2026-12-29",
  "testler": [
   {
    "id": "core",
@@ -5412,6 +5412,81 @@
    ],
    "aciklama": "Do not go back in without breathing equipment until the room is cleared.",
    "kaynak": "EPA Section 608 Technician Certification test topics (epa.gov)"
+  },
+  {
+   "id": "l59",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "When must the owner of a 600 lb R-123 chiller work out its leak rate?",
+   "sik": [
+    "Each time refrigerant is added",
+    "Only at the end of each year",
+    "Only when an alarm sounds",
+    "Only before the chiller is sold"
+   ],
+   "aciklama": "The leak rate is calculated at every addition, except after a retrofit, a new installation or a qualifying seasonal variance.",
+   "kaynak": "40 CFR 82.157(b)",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "l60",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "An R-123 comfort cooling chiller went over the 10% leak limit and was repaired. How often must it now be inspected for leaks?",
+   "sik": [
+    "Once per calendar year",
+    "Once every 2 years",
+    "Once every 3 years",
+    "Once every 5 years"
+   ],
+   "aciklama": "Yearly inspections go on until the leak rate has stayed within the limit for one year. Approved automatic leak monitoring can replace them.",
+   "kaynak": "40 CFR 82.157(g)",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "l61",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "An R-123 chiller is over the leak limit and the owner decides to retire it instead of repairing it. How soon must the retirement plan be written?",
+   "sik": [
+    "Within 30 days",
+    "Within 120 days",
+    "Within 6 months",
+    "Within 1 year"
+   ],
+   "aciklama": "The written plan is due within 30 days. The work itself must then be finished within one year of the plan date.",
+   "kaynak": "40 CFR 82.157(h)",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "h75",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "A supermarket rack with 1,000 lb of R-22 went over its leak limit and was repaired. How often must it now be inspected for leaks?",
+   "sik": [
+    "Every three months",
+    "Every six months",
+    "Once a year",
+    "Every two years"
+   ],
+   "aciklama": "Commercial refrigeration with 500 lb or more is inspected every three months until it stays within the limit for four quarters in a row.",
+   "kaynak": "40 CFR 82.157(g)",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "c138",
+   "grup": "core",
+   "konu": "cert",
+   "soru": "What score is needed to pass a mail-in Type I test?",
+   "sik": [
+    "84%",
+    "60%",
+    "70%",
+    "100%"
+   ],
+   "aciklama": "Mail-in Type I tests need 84%. Closed-book tests given by a proctor need 70%.",
+   "kaynak": "40 CFR Part 82, Subpart F, Appendix D",
+   "eklendi": "2026-12-29"
   }
  ]
 }

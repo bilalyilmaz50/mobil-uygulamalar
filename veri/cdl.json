@@ -1,6 +1,6 @@
 {
- "surum": 2026122801,
- "tarih": "2026-12-28",
+ "surum": 2026122901,
+ "tarih": "2026-12-29",
  "testler": [
   {
    "id": "general",
@@ -3626,8 +3626,8 @@
     "Any spill of less than a cup of water",
     "A spill of motor oil on your own driveway"
    ],
-   "aciklama": "Reports are also needed for deaths, hospital stays, evacuations of over an hour and damage above $50,000.",
-   "kaynak": "CDL Manual, Section 9.7"
+   "aciklama": "Calls are also needed when hazmat causes a death, a hospital admission or a public evacuation of an hour or more.",
+   "kaynak": "49 CFR 171.15"
   },
   {
    "id": "h52",
@@ -7470,6 +7470,81 @@
    "aciklama": "If you cannot drive safely, stop in a safe place and call a school administrator or the police to come for the student.",
    "kaynak": "CDL Manual, Section 10.5",
    "eklendi": "2026-12-28"
+  },
+  {
+   "id": "g145",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "What is the shortest legal time between your last alcoholic drink and going on duty?",
+   "sik": [
+    "4 hours",
+    "30 minutes",
+    "1 hour",
+    "2 hours"
+   ],
+   "aciklama": "Federal rules ban alcohol use within 4 hours before duty. You must also have no alcohol in your system while on duty.",
+   "kaynak": "49 CFR 392.5",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "g146",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "You are put out of service for alcohol. When must you report the order to your employer?",
+   "sik": [
+    "Within 24 hours",
+    "Within 3 days",
+    "Within 10 days",
+    "Within 30 days"
+   ],
+   "aciklama": "Tell your employer within 24 hours. You also have 30 days to report the order to the state that issued your license.",
+   "kaynak": "49 CFR 392.5",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "h76",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "A hazmat spill has closed a major road for two hours. What is the latest time to phone the National Response Center?",
+   "sik": [
+    "12 hours after the incident",
+    "24 hours after the incident",
+    "3 days after the incident",
+    "30 days after the incident"
+   ],
+   "aciklama": "The call must be made as soon as practical and no later than 12 hours after the incident.",
+   "kaynak": "49 CFR 171.15",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "h77",
+   "grup": "hazmat",
+   "konu": "emergencies",
+   "soru": "After a reportable hazmat incident, how soon is the written report due?",
+   "sik": [
+    "Within 30 days",
+    "Within 60 days",
+    "Within 90 days",
+    "Within 6 months"
+   ],
+   "aciklama": "The phone call comes first. The written report, DOT Form F 5800.1, is due within 30 days of discovering the incident.",
+   "kaynak": "49 CFR 171.16",
+   "eklendi": "2026-12-29"
+  },
+  {
+   "id": "s46",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "A small sign with a number hangs below the crossbuck at a railroad crossing. What does the number tell you?",
+   "sik": [
+    "How many tracks there are",
+    "How many trains pass each day",
+    "The speed limit for trains",
+    "The distance to the next crossing"
+   ],
+   "aciklama": "With more than one track, a second train may be hidden behind the first. Be sure every track is clear before you cross.",
+   "kaynak": "CDL Manual, Section 10.4",
+   "eklendi": "2026-12-29"
   }
  ]
 }
