@@ -1,6 +1,6 @@
 {
- "surum": 2026122901,
- "tarih": "2026-12-29",
+ "surum": 2026123001,
+ "tarih": "2026-12-30",
  "testler": [
   {
    "id": "core",
@@ -5487,6 +5487,81 @@
    "aciklama": "Mail-in Type I tests need 84%. Closed-book tests given by a proctor need 70%.",
    "kaynak": "40 CFR Part 82, Subpart F, Appendix D",
    "eklendi": "2026-12-29"
+  },
+  {
+   "id": "l62",
+   "grup": "type3",
+   "konu": "service",
+   "soru": "You open an R-123 chiller for a minor repair and cannot isolate the part. What must you do with the openings?",
+   "sik": [
+    "Cover them",
+    "Leave them open to dry",
+    "Blow shop air through them",
+    "Heat them with a torch"
+   ],
+   "aciklama": "The machine is first brought to no more than 0 psig. Covering the openings then limits the refrigerant that escapes.",
+   "kaynak": "40 CFR 82.156(a)(1)(ii)",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "c139",
+   "grup": "core",
+   "konu": "law",
+   "soru": "What is the most refrigerant a certified reclaimer may release during the reclaiming process?",
+   "sik": [
+    "1.5%",
+    "5%",
+    "10%",
+    "15%"
+   ],
+   "aciklama": "A reclaimer must certify to EPA that no more than 1.5% is released.",
+   "kaynak": "40 CFR 82.164(a)(3)",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "c140",
+   "grup": "core",
+   "konu": "law",
+   "soru": "A scrap yard accepts a signed recovery statement that it knows is false. This is",
+   "sik": [
+    "a violation of the EPA rules",
+    "legal if the paper is kept 3 years",
+    "legal if the unit held under 5 lb",
+    "a violation only by the supplier"
+   ],
+   "aciklama": "It is also a violation if the yard had reason to know the statement was false.",
+   "kaynak": "40 CFR 82.155(b)(2)",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "a53",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "An old refrigerator lost its whole charge in an accidental leak. What must the scrap yard get before it takes the unit?",
+   "sik": [
+    "A signed statement that it leaked out",
+    "A receipt for a new refrigerant charge",
+    "A leak repair report sent to EPA",
+    "Nothing, because the unit is empty"
+   ],
+   "aciklama": "This covers only unavoidable leaks. Cutting the lines on purpose is illegal venting.",
+   "kaynak": "40 CFR 82.155(b)(2)",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "a54",
+   "grup": "type1",
+   "konu": "rules",
+   "soru": "Instead of a signed statement for each unit, what can show a scrap yard that refrigerant was recovered?",
+   "sik": [
+    "A contract with the supplier",
+    "A phone call from the supplier",
+    "A photo of the appliance",
+    "The age of the appliance"
+   ],
+   "aciklama": "The contract must say that refrigerant is recovered before the appliances are delivered.",
+   "kaynak": "40 CFR 82.155(b)(2)",
+   "eklendi": "2026-12-30"
   }
  ]
 }

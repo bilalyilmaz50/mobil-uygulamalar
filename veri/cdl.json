@@ -1,6 +1,6 @@
 {
- "surum": 2026122901,
- "tarih": "2026-12-29",
+ "surum": 2026123001,
+ "tarih": "2026-12-30",
  "testler": [
   {
    "id": "general",
@@ -7545,6 +7545,81 @@
    "aciklama": "With more than one track, a second train may be hidden behind the first. Be sure every track is clear before you cross.",
    "kaynak": "CDL Manual, Section 10.4",
    "eklendi": "2026-12-29"
+  },
+  {
+   "id": "g147",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "Under federal rules, how long may you drive a truck after 10 hours in a row off duty, in normal conditions?",
+   "sik": [
+    "Up to 11 hours",
+    "Up to 9 hours",
+    "Up to 13 hours",
+    "Up to 15 hours"
+   ],
+   "aciklama": "The limit is 11 hours of driving, and all of it must fall within 14 hours of coming on duty.",
+   "kaynak": "49 CFR 395.3; FMCSA Summary of Hours of Service Regulations",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "g148",
+   "grup": "general",
+   "konu": "fitness",
+   "soru": "A long-haul truck driver must take a 30-minute break after how many hours of driving at the latest?",
+   "sik": [
+    "8 hours",
+    "5 hours",
+    "10 hours",
+    "11 hours"
+   ],
+   "aciklama": "Any 30 minutes in a row without driving counts as the break, even if you are on duty.",
+   "kaynak": "49 CFR 395.3; FMCSA Summary of Hours of Service Regulations",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "p43",
+   "grup": "passenger",
+   "konu": "road",
+   "soru": "Under federal rules, how long may you drive a bus after 8 hours in a row off duty, in normal conditions?",
+   "sik": [
+    "Up to 10 hours",
+    "Up to 12 hours",
+    "Up to 14 hours",
+    "Up to 15 hours"
+   ],
+   "aciklama": "Bus drivers get 10 hours of driving. The 11-hour limit is for trucks that carry property.",
+   "kaynak": "49 CFR 395.5; FMCSA Summary of Hours of Service Regulations",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "h78",
+   "grup": "hazmat",
+   "konu": "driving",
+   "soru": "You will haul Division 1.1 explosives. What must the carrier give you along with written emergency instructions?",
+   "sik": [
+    "A copy of the Part 397 driving rules",
+    "A copy of the carrier's insurance policy",
+    "A list of the carrier's past hazmat spills",
+    "A map of every weigh station on the way"
+   ],
+   "aciklama": "You sign a receipt for these papers. You must also carry the shipping papers and the written route plan.",
+   "kaynak": "49 CFR 397.19",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "id": "s47",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "The overhead inside mirror of a school bus does not show every seat. Which spot is hidden from it?",
+   "sik": [
+    "Right behind the driver's seat",
+    "The middle of the aisle",
+    "The last row of seats",
+    "The front seat across the aisle"
+   ],
+   "aciklama": "Know this blind spot when you watch students. The mirror also cannot show the area just behind the rear bumper.",
+   "kaynak": "CDL Manual, Section 10.1",
+   "eklendi": "2026-12-30"
   }
  ]
 }
