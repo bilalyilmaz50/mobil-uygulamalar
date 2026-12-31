@@ -1,0 +1,5 @@
+import { build } from 'esbuild'; import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+const js = (await build({ entryPoints: ['src/app.js'], bundle: true, minify: true, write: false, target: 'chrome70', format: 'iife' })).outputFiles[0].text.replace(/<\/script/g, '<\\/script');
+const font = [['latin-ext', 'U+0100-02BA,U+1E00-1E9F,U+20A0-20C0'], ['latin', 'U+0000-00FF,U+0131,U+2000-206F']].flatMap(([a, u]) => [500, 700].map(w => `@font-face{font-family:Rubik;font-weight:${w};unicode-range:${u};src:url(data:font/woff2;base64,${readFileSync(`node_modules/@fontsource/rubik/files/rubik-${a}-${w}-normal.woff2`).toString('base64')})}`)).join('');
+mkdirSync('www', { recursive: true });
+writeFileSync('www/index.html', `<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Deniz Feneri</title><meta name="description" content="Her satıra, sütuna ve bölgeye bir deniz feneri koyduğun mantık bulmacası."><style>${font}${readFileSync('src/stil.css', 'utf8')}</style></head><body><div id="oyun"></div><dialog id="yardim"></dialog><script>${js}</script></body></html>`);

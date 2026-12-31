@@ -1,0 +1,7 @@
+{
+  "name": "deniz-feneri",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "uret": "node uret.mjs", "build": "node build.mjs" },
+  "devDependencies": { "@fontsource/rubik": "^5.0.0", "esbuild": "^0.25.0" }
+}
