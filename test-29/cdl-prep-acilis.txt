@@ -1,0 +1,8 @@
+Starting: Intent { cmp=com.linkosgb.cdlprep.deneme/com.linkosgb.cdlprep.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.linkosgb.cdlprep.deneme/com.linkosgb.cdlprep.MainActivity
+TotalTime: 1516
+WaitTime: 1517
+Complete
+6762

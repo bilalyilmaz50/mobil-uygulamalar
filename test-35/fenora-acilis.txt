@@ -1,0 +1,8 @@
+Starting: Intent { cmp=com.linkosgb.fenora.deneme/com.linkosgb.fenora.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.linkosgb.fenora.deneme/com.linkosgb.fenora.MainActivity
+TotalTime: 1730
+WaitTime: 1732
+Complete
+5348

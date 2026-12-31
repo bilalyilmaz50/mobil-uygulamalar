@@ -1,0 +1,67 @@
+12-31 21:22:27.943   561   619 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 21:22:29.031   561  1977 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 21:22:29.662  4251  4251 D Capacitor: Starting BridgeActivity
+12-31 21:22:29.693  4251  4251 D Capacitor: Registering plugin instance: CapacitorCookies
+12-31 21:22:29.699  4251  4251 D Capacitor: Registering plugin instance: WebView
+12-31 21:22:29.701  4251  4251 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 21:22:29.707  4251  4251 D Capacitor: Registering plugin instance: SystemBars
+12-31 21:22:29.710  4251  4251 D Capacitor: Registering plugin instance: AdMob
+12-31 21:22:29.751  4251  4251 D Capacitor: Registering plugin instance: App
+12-31 21:22:29.794  4251  4251 W Capacitor: Unable to read file at path public/plugins
+12-31 21:22:29.821  4251  4251 D Capacitor: Loading app at https://localhost
+12-31 21:22:29.870  4251  4251 D Capacitor: App started
+12-31 21:22:29.880  4251  4251 D Capacitor/AppPlugin: Firing change: true
+12-31 21:22:29.880  4251  4251 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 21:22:29.880  4251  4251 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 21:22:29.880  4251  4251 D Capacitor: App resumed
+12-31 21:22:29.944  4251  4315 D Capacitor: Handling local request: https://localhost/
+12-31 21:22:30.559  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:30.574  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667144, pluginId: App, methodName: addListener
+12-31 21:22:30.578  4251  4251 V Capacitor: callback: 129667144, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 21:22:30.578  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:30.579  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:30.583  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667145, pluginId: AdMob, methodName: requestConsentInfo
+12-31 21:22:30.585  4251  4251 V Capacitor: callback: 129667145, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-31 21:22:30.586  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667146, pluginId: App, methodName: addListener
+12-31 21:22:30.588  4251  4251 V Capacitor: callback: 129667146, pluginId: App, methodName: addListener, methodData: {"eventName":"resume"}
+12-31 21:22:30.623  4251  4305 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-31 21:22:30.827  4251  4351 I CapacitorCookies: Getting cookies at: 'https://fundingchoicesmessages.google.com/a/consent'
+12-31 21:22:31.268  4251  4351 I CapacitorCookies: Getting cookies at: 'https://fundingchoicesmessages.google.com/um/AGSKWxW4eO5l-cD94NesZ2dsMZAhTaqo-7I5n_I3R48VD1rupCqAudG25FWTah0M7TKX4EjRXoNQnAqrJflVcjmb7n8sJHDGvJehZYeMlaodwUejL6dX_aiqG6vNrR_f3aBZ'
+12-31 21:22:31.319  4251  4251 I Capacitor/Console: File:  - Line 323 - Msg: {"status":"NOT_REQUIRED","isConsentFormAvailable":true,"canRequestAds":true,"privacyOptionsRequirementStatus":"REQUIRED"}
+12-31 21:22:31.319  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:31.419  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667147, pluginId: AdMob, methodName: initialize
+12-31 21:22:31.420  4251  4251 V Capacitor: callback: 129667147, pluginId: AdMob, methodName: initialize, methodData: {"initializeForTesting":true}
+12-31 21:22:32.778  4251  4384 I GoogleMobileAds: GMA(BG) 2: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-31 21:22:32.817  4251  4384 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-31 21:22:33.278  4251  4380 I GoogleMobileAds: GMA(BG) 1: The jsLoaded GMSG has been sent -- From line 1123 of https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-android.html
+12-31 21:22:34.020  4251  4251 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 21:22:34.020  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:34.020  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:34.020  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:34.021  4251  4251 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:22:34.021  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667148, pluginId: AdMob, methodName: addListener
+12-31 21:22:34.021  4251  4251 V Capacitor: callback: 129667148, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"bannerAdSizeChanged"}
+12-31 21:22:34.021  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667149, pluginId: AdMob, methodName: addListener
+12-31 21:22:34.021  4251  4251 V Capacitor: callback: 129667149, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"interstitialAdDismissed"}
+12-31 21:22:34.021  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667150, pluginId: AdMob, methodName: showBanner
+12-31 21:22:34.021  4251  4251 V Capacitor: callback: 129667150, pluginId: AdMob, methodName: showBanner, methodData: {"adId":"ca-app-pub-3940256099942544\/9214589741","adSize":"ADAPTIVE_BANNER","position":"BOTTOM_CENTER","margin":0,"isTesting":true}
+12-31 21:22:34.021  4251  4251 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 129667151, pluginId: AdMob, methodName: prepareInterstitial
+12-31 21:22:34.021  4251  4251 V Capacitor: callback: 129667151, pluginId: AdMob, methodName: prepareInterstitial, methodData: {"adId":"ca-app-pub-3940256099942544\/1033173712","isTesting":true}
+12-31 21:22:34.034  4251  4251 W Capacitor/AdMob|BannerExecutor: This device is registered as Testing Device. The real Ad Id will be used
+12-31 21:22:34.037  4251  4251 W Capacitor/AdMob|AdRewardExecutor: This device is registered as Testing Device. The real Ad Id will be used
+12-31 21:22:34.042  4251  4251 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 21:22:35.755   561  1796 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 21:22:36.181  1522  4559 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 21:22:36.290  4251  4251 I Capacitor/Console: File:  - Line 323 - Msg: {"adUnitId":"ca-app-pub-3940256099942544/1033173712"}
+12-31 21:22:36.295  4251  4380 V Capacitor/AdMob: Notifying listeners for event interstitialAdLoaded
+12-31 21:22:36.296  4251  4380 D Capacitor/AdMob: No listeners found for event interstitialAdLoaded
+12-31 21:22:36.537  4251  4251 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-31 21:22:36.549  4251  4251 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-31 21:22:36.550  4251  4251 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-31 21:22:36.821  4251  4251 I Capacitor/Console: File:  - Line 323 - Msg: {"width":392,"height":61}
+12-31 21:22:37.010  4251  4384 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-31 21:22:37.010  4251  4384 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-31 21:22:37.013  4251  4384 V Capacitor/AdMob: Notifying listeners for event bannerAdPaid
+12-31 21:22:37.013  4251  4384 D Capacitor/AdMob: No listeners found for event bannerAdPaid
+12-31 21:22:37.656   561  2356 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 21:22:42.932  1522  4558 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.

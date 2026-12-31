@@ -1,0 +1,8 @@
+Starting: Intent { cmp=com.linkosgb.epaprep.deneme/com.linkosgb.epaprep.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.linkosgb.epaprep.deneme/com.linkosgb.epaprep.MainActivity
+TotalTime: 1562
+WaitTime: 1565
+Complete
+5093

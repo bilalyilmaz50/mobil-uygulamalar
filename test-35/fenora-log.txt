@@ -1,0 +1,36 @@
+12-31 21:24:53.753   561   619 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 21:24:54.908   561  1173 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 21:24:55.229  5348  5348 D Capacitor: Starting BridgeActivity
+12-31 21:24:55.239  5348  5348 D Capacitor: Registering plugin instance: CapacitorCookies
+12-31 21:24:55.241  5348  5348 D Capacitor: Registering plugin instance: WebView
+12-31 21:24:55.242  5348  5348 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 21:24:55.243  5348  5348 D Capacitor: Registering plugin instance: SystemBars
+12-31 21:24:55.245  5348  5348 D Capacitor: Registering plugin instance: AdMob
+12-31 21:24:55.261  5348  5348 D Capacitor: Registering plugin instance: App
+12-31 21:24:55.264  5348  5348 D Capacitor: Registering plugin instance: NativePurchases
+12-31 21:24:55.266  5348  5348 D Capacitor: Registering plugin instance: Share
+12-31 21:24:55.287  5348  5348 W Capacitor: Unable to read file at path public/plugins
+12-31 21:24:55.301  5348  5348 D Capacitor: Loading app at https://localhost
+12-31 21:24:55.324  5348  5348 D Capacitor: App started
+12-31 21:24:55.327  5348  5348 D Capacitor/AppPlugin: Firing change: true
+12-31 21:24:55.328  5348  5348 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 21:24:55.328  5348  5348 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 21:24:55.328  5348  5348 D Capacitor: App resumed
+12-31 21:24:55.348  5348  5422 D Capacitor: Handling local request: https://localhost/
+12-31 21:24:55.619  5348  5348 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:55.620  5348  5348 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:55.620  5348  5348 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:55.669  5348  5422 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-31 21:24:55.672  5348  5348 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 59046049, pluginId: App, methodName: addListener
+12-31 21:24:55.674  5348  5348 V Capacitor: callback: 59046049, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 21:24:55.675  5348  5348 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 59046050, pluginId: App, methodName: addListener
+12-31 21:24:55.676  5348  5348 V Capacitor: callback: 59046050, pluginId: App, methodName: addListener, methodData: {"eventName":"resume"}
+12-31 21:24:55.677  5348  5348 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 59046051, pluginId: NativePurchases, methodName: getPurchases
+12-31 21:24:55.678  5348  5348 V Capacitor: callback: 59046051, pluginId: NativePurchases, methodName: getPurchases, methodData: {"productType":"inapp"}
+12-31 21:24:56.811  5348  5474 D Capacitor: Sending plugin error: {"save":false,"callbackId":"59046051","pluginId":"NativePurchases","methodName":"getPurchases","success":false,"error":{"message":"Billing is not available on this device.","code":"BILLING_SETUP_FAILED"}}
+12-31 21:24:56.814  5348  5348 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]
+12-31 21:24:56.814  5348  5348 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:56.815  5348  5348 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 59046052, pluginId: NativePurchases, methodName: getProducts
+12-31 21:24:56.815  5348  5348 V Capacitor: callback: 59046052, pluginId: NativePurchases, methodName: getProducts, methodData: {"productIdentifiers":["no_ads"],"productType":"inapp"}
+12-31 21:24:57.822  5348  5474 D Capacitor: Sending plugin error: {"save":false,"callbackId":"59046052","pluginId":"NativePurchases","methodName":"getProducts","success":false,"error":{"message":"Billing is not available on this device.","code":"BILLING_SETUP_FAILED"}}
+12-31 21:24:57.826  5348  5348 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]

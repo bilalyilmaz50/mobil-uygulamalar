@@ -1,0 +1,80 @@
+12-31 21:24:06.985  5093  5093 D Capacitor: Registering plugin instance: WebView
+12-31 21:24:06.987  5093  5093 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 21:24:06.990  5093  5093 D Capacitor: Registering plugin instance: SystemBars
+12-31 21:24:06.992  5093  5093 D Capacitor: Registering plugin instance: AdMob
+12-31 21:24:07.011  5093  5093 D Capacitor: Registering plugin instance: App
+12-31 21:24:07.012  5093  5093 D Capacitor: Registering plugin instance: NativePurchases
+12-31 21:24:07.035  5093  5093 W Capacitor: Unable to read file at path public/plugins
+12-31 21:24:07.047  5093  5093 D Capacitor: Loading app at https://localhost
+12-31 21:24:07.068  5093  5093 D Capacitor: App started
+12-31 21:24:07.071  5093  5093 D Capacitor/AppPlugin: Firing change: true
+12-31 21:24:07.071  5093  5093 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 21:24:07.071  5093  5093 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 21:24:07.071  5093  5093 D Capacitor: App resumed
+12-31 21:24:07.106  5093  5155 D Capacitor: Handling local request: https://localhost/
+12-31 21:24:07.526  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:07.527  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:07.527  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:07.528  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:07.530  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161427, pluginId: App, methodName: addListener
+12-31 21:24:07.530  5093  5093 V Capacitor: callback: 89161427, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 21:24:07.534  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161428, pluginId: App, methodName: addListener
+12-31 21:24:07.534  5093  5093 V Capacitor: callback: 89161428, pluginId: App, methodName: addListener, methodData: {"eventName":"resume"}
+12-31 21:24:07.535  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161429, pluginId: NativePurchases, methodName: getPurchases
+12-31 21:24:07.535  5093  5093 V Capacitor: callback: 89161429, pluginId: NativePurchases, methodName: getPurchases, methodData: {"productType":"subs"}
+12-31 21:24:07.535  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161430, pluginId: NativePurchases, methodName: getPurchases
+12-31 21:24:07.536  5093  5093 V Capacitor: callback: 89161430, pluginId: NativePurchases, methodName: getPurchases, methodData: {"productType":"inapp"}
+12-31 21:24:07.642  5093  5155 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-31 21:24:08.777  5093  5208 D Capacitor: Sending plugin error: {"save":false,"callbackId":"89161429","pluginId":"NativePurchases","methodName":"getPurchases","success":false,"error":{"message":"Billing is not available on this device.","code":"BILLING_SETUP_FAILED"}}
+12-31 21:24:08.806  5093  5093 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]
+12-31 21:24:08.807  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:08.851  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161431, pluginId: NativePurchases, methodName: getProducts
+12-31 21:24:08.852  5093  5093 V Capacitor: callback: 89161431, pluginId: NativePurchases, methodName: getProducts, methodData: {"productIdentifiers":["pro_monthly"],"productType":"subs"}
+12-31 21:24:09.785  5093  5208 D Capacitor: Sending plugin error: {"save":false,"callbackId":"89161430","pluginId":"NativePurchases","methodName":"getPurchases","success":false,"error":{"message":"Billing is not available on this device.","code":"BILLING_SETUP_FAILED"}}
+12-31 21:24:09.789  5093  5093 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]
+12-31 21:24:10.793  5093  5208 D Capacitor: Sending plugin error: {"save":false,"callbackId":"89161431","pluginId":"NativePurchases","methodName":"getProducts","success":false,"error":{"message":"Billing is not available on this device.","code":"BILLING_SETUP_FAILED"}}
+12-31 21:24:10.795  5093  5093 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]
+12-31 21:24:10.795  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:10.796  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161432, pluginId: NativePurchases, methodName: getProducts
+12-31 21:24:10.796  5093  5093 V Capacitor: callback: 89161432, pluginId: NativePurchases, methodName: getProducts, methodData: {"productIdentifiers":["pro_lifetime"],"productType":"inapp"}
+12-31 21:24:11.802  5093  5208 D Capacitor: Sending plugin error: {"save":false,"callbackId":"89161432","pluginId":"NativePurchases","methodName":"getProducts","success":false,"error":{"message":"Billing is not available on this device.","code":"BILLING_SETUP_FAILED"}}
+12-31 21:24:11.804  5093  5093 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]
+12-31 21:24:11.805  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:11.805  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161433, pluginId: AdMob, methodName: requestConsentInfo
+12-31 21:24:11.805  5093  5093 V Capacitor: callback: 89161433, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-31 21:24:11.819  5093  5216 I CapacitorCookies: Getting cookies at: 'https://fundingchoicesmessages.google.com/a/consent'
+12-31 21:24:12.471  5093  5216 I CapacitorCookies: Getting cookies at: 'https://fundingchoicesmessages.google.com/um/AGSKWxUlvkZAO3OIqtAaEN9stShYfj9gOaexlgNYwA_tWEnsUazCSTGbHY3SEftSTQv6Gu5D6XHlAmWoGmJthH8J4Ljfvf6t7fIXDTCjv_PV1Yl_Im8LeXfl7m2uqXsF54nf'
+12-31 21:24:12.521  5093  5093 I Capacitor/Console: File:  - Line 323 - Msg: {"status":"NOT_REQUIRED","isConsentFormAvailable":true,"canRequestAds":true,"privacyOptionsRequirementStatus":"REQUIRED"}
+12-31 21:24:12.521  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:12.523  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161434, pluginId: AdMob, methodName: initialize
+12-31 21:24:12.523  5093  5093 V Capacitor: callback: 89161434, pluginId: AdMob, methodName: initialize, methodData: {"initializeForTesting":true}
+12-31 21:24:12.831  5093  5228 I GoogleMobileAds: GMA(BG) 1: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-31 21:24:12.854  5093  5228 I GoogleMobileAds: GMA(BG) 1: This RequestConfiguration is configured as a test device.
+12-31 21:24:13.265  5093  5228 I GoogleMobileAds: GMA(BG) 1: The jsLoaded GMSG has been sent -- From line 1123 of https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-android.html
+12-31 21:24:13.571  5093  5093 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 21:24:13.572  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:13.572  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:13.572  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:13.573  5093  5093 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 21:24:13.573  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161435, pluginId: AdMob, methodName: addListener
+12-31 21:24:13.573  5093  5093 V Capacitor: callback: 89161435, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"bannerAdSizeChanged"}
+12-31 21:24:13.573  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161436, pluginId: AdMob, methodName: addListener
+12-31 21:24:13.573  5093  5093 V Capacitor: callback: 89161436, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"interstitialAdDismissed"}
+12-31 21:24:13.573  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161437, pluginId: AdMob, methodName: showBanner
+12-31 21:24:13.574  5093  5093 V Capacitor: callback: 89161437, pluginId: AdMob, methodName: showBanner, methodData: {"adId":"ca-app-pub-3940256099942544\/9214589741","adSize":"ADAPTIVE_BANNER","position":"BOTTOM_CENTER","margin":0,"isTesting":true}
+12-31 21:24:13.574  5093  5093 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 89161438, pluginId: AdMob, methodName: prepareInterstitial
+12-31 21:24:13.574  5093  5093 V Capacitor: callback: 89161438, pluginId: AdMob, methodName: prepareInterstitial, methodData: {"adId":"ca-app-pub-3940256099942544\/1033173712","isTesting":true}
+12-31 21:24:13.580  5093  5093 W Capacitor/AdMob|BannerExecutor: This device is registered as Testing Device. The real Ad Id will be used
+12-31 21:24:13.585  5093  5093 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 21:24:13.599  5093  5093 W Capacitor/AdMob|AdRewardExecutor: This device is registered as Testing Device. The real Ad Id will be used
+12-31 21:24:14.768  5093  5093 I Capacitor/Console: File:  - Line 323 - Msg: {"adUnitId":"ca-app-pub-3940256099942544/1033173712"}
+12-31 21:24:14.768  5093  5228 V Capacitor/AdMob: Notifying listeners for event interstitialAdLoaded
+12-31 21:24:14.769  5093  5228 D Capacitor/AdMob: No listeners found for event interstitialAdLoaded
+12-31 21:24:14.783  5093  5093 V Capacitor/AdMob: Notifying listeners for event bannerAdSizeChanged
+12-31 21:24:14.783  5093  5093 V Capacitor/AdMob: Notifying listeners for event bannerAdLoaded
+12-31 21:24:14.783  5093  5093 D Capacitor/AdMob: No listeners found for event bannerAdLoaded
+12-31 21:24:14.788  5093  5093 I Capacitor/Console: File:  - Line 323 - Msg: {"width":392,"height":61}
+12-31 21:24:14.997  5093  5230 V Capacitor/AdMob: Notifying listeners for event bannerAdImpression
+12-31 21:24:15.004  5093  5230 D Capacitor/AdMob: No listeners found for event bannerAdImpression
+12-31 21:24:15.005  5093  5230 V Capacitor/AdMob: Notifying listeners for event bannerAdPaid
+12-31 21:24:15.005  5093  5230 D Capacitor/AdMob: No listeners found for event bannerAdPaid
