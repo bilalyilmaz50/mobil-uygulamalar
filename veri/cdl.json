@@ -1,6 +1,6 @@
 {
- "surum": 2026123001,
- "tarih": "2026-12-30",
+ "surum": 2026123101,
+ "tarih": "2026-12-31",
  "testler": [
   {
    "id": "general",
@@ -2233,12 +2233,12 @@
    "id": "a32",
    "grup": "air",
    "konu": "driving",
-   "soru": "Total stopping distance with air brakes at 55 mph is over how many feet?",
+   "soru": "About how far does a vehicle with air brakes travel before it stops from 55 mph on dry road?",
    "sik": [
-    "450 feet",
-    "150 feet",
-    "250 feet",
-    "350 feet"
+    "Over 450 feet",
+    "About 150 feet",
+    "About 250 feet",
+    "About 350 feet"
    ],
    "aciklama": "Perception, reaction, brake lag and braking distance add up to over 450 feet.",
    "kaynak": "CDL Manual, Section 5.4"
@@ -7620,6 +7620,66 @@
    "aciklama": "Know this blind spot when you watch students. The mirror also cannot show the area just behind the rear bumper.",
    "kaynak": "CDL Manual, Section 10.1",
    "eklendi": "2026-12-30"
+  },
+  {
+   "id": "g149",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "You see a knot in one of the straps that hold your cargo. What is true?",
+   "sik": [
+    "Tie-downs must not have knots",
+    "One knot per strap is allowed",
+    "A knot is fine on short trips",
+    "A knot makes the strap stronger"
+   ],
+   "aciklama": "Use straps, chains or ropes that are the right length. Never shorten or join a tie-down with a knot.",
+   "kaynak": "49 CFR 393.104(f)(1)",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "g150",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "A strap runs over a sharp metal corner of the cargo. What must you use?",
+   "sik": [
+    "Edge protection under the strap",
+    "Extra air in the trailer tires",
+    "Grease on the metal corner",
+    "A second knot in the strap"
+   ],
+   "aciklama": "A sharp edge can cut or wear a tie-down. The protector must resist cutting, wear and crushing.",
+   "kaynak": "49 CFR 393.104(f)(4)",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "g151",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "You find a deep cut in a cargo strap before a trip. What should you do?",
+   "sik": [
+    "Do not use it in that condition",
+    "Use it, but only for light cargo",
+    "Place the cut part on the bottom",
+    "Pull it tighter than the others"
+   ],
+   "aciklama": "Tie-downs must be in good working order, with no cuts, cracks or weak parts that make them less effective.",
+   "kaynak": "49 CFR 393.104(b)",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "s48",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "How far sideways can the tail of a school bus swing when you turn?",
+   "sik": [
+    "Up to 3 feet",
+    "Up to 6 inches",
+    "Up to 10 feet",
+    "Up to 15 feet"
+   ],
+   "aciklama": "Check your mirrors before and during the turn, and watch for people, poles and parked cars near the rear.",
+   "kaynak": "CDL Manual, Section 10.7",
+   "eklendi": "2026-12-31"
   }
  ]
 }

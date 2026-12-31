@@ -1,6 +1,6 @@
 {
- "surum": 2026123001,
- "tarih": "2026-12-30",
+ "surum": 2026123101,
+ "tarih": "2026-12-31",
  "testler": [
   {
    "id": "core",
@@ -5562,6 +5562,81 @@
    "aciklama": "The contract must say that refrigerant is recovered before the appliances are delivered.",
    "kaynak": "40 CFR 82.155(b)(2)",
    "eklendi": "2026-12-30"
+  },
+  {
+   "id": "h76",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "A 100 lb R-22 system is over its leak limit, and the owner mothballs it. What happens to the repair deadline?",
+   "sik": [
+    "It pauses until refrigerant is added again",
+    "It is cut in half from that day on",
+    "It stays the same as for a running unit",
+    "It ends, and no repair is ever needed"
+   ],
+   "aciklama": "Mothballed means evacuated and shut down for a time. The clock starts again when the owner adds refrigerant back.",
+   "kaynak": "40 CFR 82.157 and 82.152",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "h77",
+   "grup": "type2",
+   "konu": "leak",
+   "soru": "How long must the owner keep the full charge record of a 100 lb R-22 system?",
+   "sik": [
+    "Until 3 years after the unit is retired",
+    "Until the first leak repair is finished",
+    "For 1 year after the unit is installed",
+    "For 30 days after each service visit"
+   ],
+   "aciklama": "The leak rate is figured from the full charge, so this record is kept for the whole life of the unit and 3 more years.",
+   "kaynak": "40 CFR 82.157(l)",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "l63",
+   "grup": "type3",
+   "konu": "leak",
+   "soru": "The owner of a leaking R-123 chiller wrote a plan to retire it. Without extra time from EPA, when must the work be done?",
+   "sik": [
+    "Within 1 year of the plan date",
+    "Within 10 days of the plan date",
+    "Within 3 years of the plan date",
+    "Within 5 years of the plan date"
+   ],
+   "aciklama": "The plan must hold a schedule of no more than one year. The owner can ask EPA for more time in some cases.",
+   "kaynak": "40 CFR 82.157(h)",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "l64",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Liquid R-123 splashes into your eyes. What should you do first?",
+   "sik": [
+    "Flush them with water for 15 minutes",
+    "Rub them with a clean, dry cloth",
+    "Keep them shut until the pain stops",
+    "Rinse them with a little mineral oil"
+   ],
+   "aciklama": "Use plenty of water for at least 15 minutes and lift the eyelids now and then. Get medical help if symptoms last.",
+   "kaynak": "R-123 Safety Data Sheet, Hudson Technologies, Section 4",
+   "eklendi": "2026-12-31"
+  },
+  {
+   "id": "l65",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "Liquid R-123 spills on the machine room floor. What must you NOT do with it?",
+   "sik": [
+    "Wash it into a drain or sewer",
+    "Hold it back with a barrier",
+    "Soak it up with absorbent",
+    "Collect it in a steel drum"
+   ],
+   "aciklama": "Ventilate the area, above all low spots where vapor collects. A large spill needs self-contained breathing apparatus.",
+   "kaynak": "R-123 Safety Data Sheet, Hudson Technologies, Section 6",
+   "eklendi": "2026-12-31"
   }
  ]
 }
