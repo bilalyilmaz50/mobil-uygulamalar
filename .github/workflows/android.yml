@@ -3,14 +3,14 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['gunluk-hesap/**', 'myk-deneme/**', 'cdl-prep/**', 'epa-prep/**', '.github/workflows/android.yml']
+    paths: ['gunluk-hesap/**', 'myk-deneme/**', 'cdl-prep/**', 'epa-prep/**', 'fenora/**', '.github/workflows/android.yml']
 permissions: { contents: read }
 jobs:
   derle:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      matrix: { uygulama: [gunluk-hesap, myk-deneme, cdl-prep, epa-prep] }
+      matrix: { uygulama: [gunluk-hesap, myk-deneme, cdl-prep, epa-prep, fenora] }
     defaults: { run: { working-directory: '${{ matrix.uygulama }}' } }
     env:
       SURUM_KODU: ${{ github.run_number }}
@@ -32,6 +32,7 @@ jobs:
       - name: Mağaza paketi (imzasız AAB)
         env: { YAYIN: '1' }
         run: |
+          if grep -q AYARLANMADI src/reklam-ayar.js; then echo 'AdMob birimleri henüz yok, mağaza paketi üretilmedi'; exit 0; fi
           npm run sync
           grep -q 'ca-app-pub-3818496549830386' www/index.html
           cd android && ./gradlew bundleRelease --no-daemon
@@ -81,6 +82,8 @@ jobs:
           cp /tmp/gelen/myk-deneme-deneme-apk/*.apk Usta-Sinav-deneme.apk
           cp /tmp/gelen/cdl-prep-deneme-apk/*.apk Exit-80-deneme.apk
           cp /tmp/gelen/epa-prep-deneme-apk/*.apk Low-Side-deneme.apk
+          cp /tmp/gelen/fenora-deneme-apk/*.apk Fenora-deneme.apk
+          cp /tmp/gelen/fenora-magaza-aab/*.aab Fenora-imzasiz.aab || true
           cp /tmp/gelen/gunluk-hesap-magaza-aab/*.aab Gunluk-Hesap-imzasiz.aab
           cp /tmp/gelen/myk-deneme-magaza-aab/*.aab Usta-Sinav-imzasiz.aab
           cp /tmp/gelen/cdl-prep-magaza-aab/*.aab Exit-80-imzasiz.aab

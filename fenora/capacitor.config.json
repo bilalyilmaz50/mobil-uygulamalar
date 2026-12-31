@@ -1,0 +1,7 @@
+{
+  "appId": "com.linkosgb.fenora",
+  "appName": "Fenora",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0b1a30" },
+  "plugins": { "SystemBars": { "style": "DARK" } }
+}

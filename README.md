@@ -3,6 +3,8 @@
 - `gunluk-hesap/` Günlük Hesap: maaş, kıdem ve ihbar, KDV, kredi (com.linkosgb.gunlukhesap)
 - `myk-deneme/` Usta Sınav: MYK deneme sınavı (com.linkosgb.ustasinav)
 - `cdl-prep/` Exit 80: ABD kamyon ve otobüs ehliyeti (CDL) bilgi sınavına hazırlık, İngilizce (com.linkosgb.cdlprep)
+- `epa-prep/` Low Side: ABD EPA 608 sınavına hazırlık, İngilizce (com.linkosgb.epaprep)
+- `fenora/` Fenora: mantık bulmacası, Türkçe ve İngilizce (com.linkosgb.fenora). Bölümler `node uret.mjs` ile üretilir; yayından sonra `src/bolumler.json` sırası değiştirilmez
 - `veri/` uygulamaların internetten aldığı güncel rakamlar ve sorular. Kurallar: `GUNCELLEME.md`
 - `magaza/` Play Store metinleri ve görseller, `docs/` gizlilik politikası
 
