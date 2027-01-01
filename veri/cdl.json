@@ -1,6 +1,6 @@
 {
- "surum": 2026123101,
- "tarih": "2026-12-31",
+ "surum": 2027010101,
+ "tarih": "2027-01-01",
  "testler": [
   {
    "id": "general",
@@ -7680,6 +7680,81 @@
    "aciklama": "Check your mirrors before and during the turn, and watch for people, poles and parked cars near the rear.",
    "kaynak": "CDL Manual, Section 10.7",
    "eklendi": "2026-12-31"
+  },
+  {
+   "id": "s49",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "It is dark at a bus stop. What should you do with the dome light while students get on?",
+   "sik": [
+    "Keep it on",
+    "Turn it off so you can see outside",
+    "Flash it to signal the students",
+    "Turn it on only after you drive away"
+   ],
+   "aciklama": "The light helps students board safely and helps you see them.",
+   "kaynak": "CDL Manual, Section 10.2",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "s50",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "About how far before a railroad crossing should you turn on the hazard lights of a school bus?",
+   "sik": [
+    "About 200 feet",
+    "About 20 feet",
+    "About 1,000 feet",
+    "About 2,000 feet"
+   ],
+   "aciklama": "Hazard lights warn drivers behind you that the bus will stop. Check the traffic behind you as well.",
+   "kaynak": "CDL Manual, Section 10.4",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "s51",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "You have to back up a school bus and have no lookout. What should you do first?",
+   "sik": [
+    "Secure the bus and walk to the rear to check",
+    "Sound the horn and then back up quickly",
+    "Ask a student to guide you from outside",
+    "Watch the rear window and start backing"
+   ],
+   "aciklama": "Set the parking brake, turn off the engine and take the key before you walk behind the bus. Back up only when there is no other safe way.",
+   "kaynak": "CDL Manual, Section 10.7",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "s52",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "You are already crossing the tracks in a school bus when the gate starts to come down. What should you do?",
+   "sik": [
+    "Keep going and clear the tracks",
+    "Stop and back up behind the gate",
+    "Stop on the tracks and call dispatch",
+    "Stop and let the students off"
+   ],
+   "aciklama": "Drive through, even if it means you break the gate. The bus must not stay on the tracks.",
+   "kaynak": "CDL Manual, Section 10.4",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "g152",
+   "grup": "general",
+   "konu": "inspection",
+   "soru": "Under federal rules, how often must a commercial vehicle pass a full periodic inspection at the least?",
+   "sik": [
+    "Once every 12 months",
+    "Once every 24 months",
+    "Once every 36 months",
+    "Once every 5 years"
+   ],
+   "aciklama": "In a combination, the tractor and each trailer need their own inspection. Proof of it must be on the vehicle.",
+   "kaynak": "49 CFR 396.17",
+   "eklendi": "2027-01-01"
   }
  ]
 }

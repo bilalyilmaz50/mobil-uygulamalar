@@ -1,6 +1,6 @@
 {
- "surum": 2026122501,
- "tarih": "2026-12-25",
+ "surum": 2027010101,
+ "tarih": "2027-01-01",
  "yillar": {
   "2026": {
    "durum": "kesin",
@@ -16,8 +16,8 @@
    ]
   },
   "2027": {
-   "durum": "tahmini",
-   "not": "Asgari ücret 25.12.2026 tarihli ve 33471 sayılı Resmî Gazete'de yayımlandı. 2027 vergi dilimleri henüz yayımlanmadı; %27,83 yeniden değerleme oranıyla tahmin edildi.",
+   "durum": "kesin",
+   "not": "",
    "asgariBrut": 42966,
    "sgkTavanKat": 9,
    "dilimler": [

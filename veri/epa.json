@@ -1,6 +1,6 @@
 {
- "surum": 2026123101,
- "tarih": "2026-12-31",
+ "surum": 2027010101,
+ "tarih": "2027-01-01",
  "testler": [
   {
    "id": "core",
@@ -5637,6 +5637,81 @@
    "aciklama": "Ventilate the area, above all low spots where vapor collects. A large spill needs self-contained breathing apparatus.",
    "kaynak": "R-123 Safety Data Sheet, Hudson Technologies, Section 6",
    "eklendi": "2026-12-31"
+  },
+  {
+   "id": "c141",
+   "grup": "core",
+   "konu": "law",
+   "soru": "Anyone may buy a small can of R-134a for a car air conditioner. What must the can have?",
+   "sik": [
+    "A self-sealing valve",
+    "A pressure gauge",
+    "A left-hand thread",
+    "A red band"
+   ],
+   "aciklama": "Cans of two pounds or less need a valve that seals itself, so that little refrigerant leaks out after use.",
+   "kaynak": "40 CFR 82.154(c)",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "a55",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Gas leaking from an R-600a cylinder is on fire. When should you put out the flame?",
+   "sik": [
+    "Only if the leak can be stopped safely",
+    "Always, before you do anything else",
+    "Only after the cylinder feels cold",
+    "As soon as the flame turns yellow"
+   ],
+   "aciklama": "If the flame goes out but the gas keeps leaking, the gas can build up and explode. Keep away and call the fire department.",
+   "kaynak": "R-600a Safety Data Sheet, Mastercool, Section 5",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "a56",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What is the lowest share of R-600a in the air that can burn?",
+   "sik": [
+    "About 2%",
+    "About 12%",
+    "About 25%",
+    "About 50%"
+   ],
+   "aciklama": "R-600a can burn from about 1.8% up to about 8.4% in air, so even a small leak in a closed space is dangerous.",
+   "kaynak": "R-600a Safety Data Sheet, Mastercool, Section 9",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "a57",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Liquid R-600a has frozen a patch of your skin. How should you warm it?",
+   "sik": [
+    "Slowly, with lukewarm water",
+    "Quickly, with very hot water",
+    "By rubbing it with a towel",
+    "With a heat gun on low"
+   ],
+   "aciklama": "Do not rub frozen skin. Get medical help.",
+   "kaynak": "R-600a Safety Data Sheet, Mastercool, Section 4",
+   "eklendi": "2027-01-01"
+  },
+  {
+   "id": "a58",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "What is the highest temperature an R-600a cylinder may reach in storage?",
+   "sik": [
+    "125°F",
+    "175°F",
+    "212°F",
+    "250°F"
+   ],
+   "aciklama": "Store it upright and secured in a cool, dry place with good airflow, away from sunlight, sparks and flames.",
+   "kaynak": "R-600a Safety Data Sheet, Mastercool, Section 7",
+   "eklendi": "2027-01-01"
   }
  ]
 }
