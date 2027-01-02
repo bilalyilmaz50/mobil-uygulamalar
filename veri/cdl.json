@@ -1,6 +1,6 @@
 {
- "surum": 2027010101,
- "tarih": "2027-01-01",
+ "surum": 2027010201,
+ "tarih": "2027-01-02",
  "testler": [
   {
    "id": "general",
@@ -7755,6 +7755,81 @@
    "aciklama": "In a combination, the tractor and each trailer need their own inspection. Proof of it must be on the vehicle.",
    "kaynak": "49 CFR 396.17",
    "eklendi": "2027-01-01"
+  },
+  {
+   "id": "s53",
+   "grup": "school",
+   "konu": "zones",
+   "soru": "Your school bus crossover mirrors are set correctly. Which tires can you see touching the ground?",
+   "sik": [
+    "Both front tires",
+    "Both rear tires",
+    "Only the left rear tire",
+    "Only the right rear tire"
+   ],
+   "aciklama": "You should also see the ground from the front bumper out and the area back to the service door.",
+   "kaynak": "CDL Manual, Section 10.1",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "s54",
+   "grup": "school",
+   "konu": "loading",
+   "soru": "Students are waiting as your school bus pulls up. Which way should they face?",
+   "sik": [
+    "Toward the bus",
+    "Away from the road",
+    "Toward the school",
+    "Away from the bus"
+   ],
+   "aciklama": "They wait in their set place, watch the bus arrive, and board only when you signal.",
+   "kaynak": "CDL Manual, Section 10.2",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "s55",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "A tornado is heading for your school bus and no building is close by. Where should you take the students?",
+   "sik": [
+    "To a nearby ditch or culvert",
+    "Under the parked school bus",
+    "To the back seats of the bus",
+    "Beneath the nearest large tree"
+   ],
+   "aciklama": "Have them lie face down and cover their heads, far enough away that the bus cannot tip onto them. Avoid places that can flood quickly.",
+   "kaynak": "CDL Manual, Section 10.3",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "s56",
+   "grup": "school",
+   "konu": "emergencies",
+   "soru": "A student may have a neck injury after a school bus crash. When should you move the student?",
+   "sik": [
+    "Only if the student's life is in immediate danger",
+    "As soon as the other students have left the bus",
+    "When the student says that the pain is gone",
+    "Right away, so that traffic can start moving again"
+   ],
+   "aciklama": "Moving someone with a neck or spinal injury can make it worse. Wait for trained help unless there is a threat such as fire.",
+   "kaynak": "CDL Manual, Section 10.3",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "g153",
+   "grup": "general",
+   "konu": "cargo",
+   "soru": "You must recheck your cargo every 3 hours or 150 miles. What else calls for a recheck on the way?",
+   "sik": [
+    "A change in your duty status",
+    "A change in the speed limit",
+    "Each stop at a red light",
+    "Each new county you enter"
+   ],
+   "aciklama": "Recheck at whichever comes first: a change of duty status, 3 hours of driving or 150 miles.",
+   "kaynak": "49 CFR 392.9",
+   "eklendi": "2027-01-02"
   }
  ]
 }

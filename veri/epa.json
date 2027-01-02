@@ -1,6 +1,6 @@
 {
- "surum": 2027010101,
- "tarih": "2027-01-01",
+ "surum": 2027010201,
+ "tarih": "2027-01-02",
  "testler": [
   {
    "id": "core",
@@ -3142,7 +3142,7 @@
     "Fill the compressor with oxygen",
     "Tilt the unit onto its side"
    ],
-   "aciklama": "Heating and light tapping with a rubber mallet help refrigerant boil out of the oil.",
+   "aciklama": "Heating and light tapping with a rubber mallet help refrigerant boil out of the oil. Never heat the compressor of a unit that uses a flammable refrigerant.",
    "kaynak": "ESCO Institute Section 608 Preparatory Manual; EPA test topics"
   },
   {
@@ -5712,6 +5712,81 @@
    "aciklama": "Store it upright and secured in a cool, dry place with good airflow, away from sunlight, sparks and flames.",
    "kaynak": "R-600a Safety Data Sheet, Mastercool, Section 7",
    "eklendi": "2027-01-01"
+  },
+  {
+   "id": "l66",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "R-1233zd(E) leaked into a machine room. Before people return without breathing gear, the air must contain at least how much oxygen?",
+   "sik": [
+    "19.5%",
+    "10%",
+    "12.5%",
+    "15%"
+   ],
+   "aciklama": "Refrigerant vapor pushes oxygen out of a room. Ventilate and test the air before anyone goes back in.",
+   "kaynak": "R-1233zd(E) Safety Data Sheet, National Refrigerants, Section 6",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "l67",
+   "grup": "type3",
+   "konu": "safety",
+   "soru": "A fire is burning near closed containers of R-1233zd(E). What should be done with the containers?",
+   "sik": [
+    "Cool them with water spray",
+    "Open their valves to empty them",
+    "Loosen the caps to vent them",
+    "Cover them with a plastic sheet"
+   ],
+   "aciklama": "Heat raises the pressure and can burst a container. Firefighters need self-contained breathing apparatus and full protective clothing.",
+   "kaynak": "R-1233zd(E) Safety Data Sheet, National Refrigerants, Section 5",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "h78",
+   "grup": "type2",
+   "konu": "recovery",
+   "soru": "Your recovery machine starts to knock while it pulls in liquid. What should you do?",
+   "sik": [
+    "Throttle the inlet",
+    "Open the inlet wider",
+    "Close the cylinder valve",
+    "Block the condenser fan"
+   ],
+   "aciklama": "Knocking means liquid is slugging the compressor. Cut back the flow until the noise stops.",
+   "kaynak": "Fieldpiece MR45 Operator's Manual, Direct Recovery",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "a59",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "Which leak detector should you use on an R-600a refrigerator?",
+   "sik": [
+    "One certified for combustible gas",
+    "One that uses a spark module",
+    "One that heats the gas with a flame",
+    "One made only for R-22 and R-12"
+   ],
+   "aciklama": "R-600a can ignite. A detector with a flame, an arc or a spark could set off a leak.",
+   "kaynak": "AHAM, Safe Servicing of Household Appliances with Flammable Refrigerants",
+   "eklendi": "2027-01-02"
+  },
+  {
+   "id": "a60",
+   "grup": "type1",
+   "konu": "safety",
+   "soru": "You are servicing an R-600a refrigerator in a kitchen. What should be done about the gas range?",
+   "sik": [
+    "Keep it off while you work",
+    "Use only the back burners",
+    "Leave one burner on low",
+    "Turn it on to warm the room"
+   ],
+   "aciklama": "A burner or a hot element can ignite leaking refrigerant. Keep toasters, dryers and other ignition sources off too.",
+   "kaynak": "AHAM, Safe Servicing of Household Appliances with Flammable Refrigerants",
+   "eklendi": "2027-01-02"
   }
  ]
 }
